@@ -139,6 +139,24 @@ def render(sekce: list[dict], od: dt.datetime, do: dt.datetime, archiv_odkaz: st
     return "\n".join(casti)
 
 
+def sloucit_se_dnem(sekce, od, do):
+    """Když už dnes jeden běh proběhl, přidá nové položky k těm dřívějším (nic nemaže)."""
+    soubor = KOREN / "data" / f"{do.astimezone(PRAHA).date().isoformat()}.json"
+    if not soubor.exists():
+        return sekce, od
+    drive = json.loads(soubor.read_text(encoding="utf-8"))
+    stare = {s["nazev"]: s for s in drive.get("sekce", [])}
+    for s in sekce:
+        st = stare.get(s["nazev"])
+        if not st:
+            continue
+        klice = {(p.get("odkaz"), p.get("titulek")) for p in s["polozky"]}
+        s["polozky"] = s["polozky"] + [p for p in st["polozky"] if (p.get("odkaz"), p.get("titulek")) not in klice]
+        s["varovani"] = list(dict.fromkeys(s["varovani"] + st.get("varovani", [])))
+    od_drive = dt.datetime.fromisoformat(drive["od"]) if drive.get("od") else od
+    return sekce, min(od, od_drive)
+
+
 def uloz_web(sekce, od, do) -> None:
     docs = KOREN / "docs"
     (docs / "archiv").mkdir(parents=True, exist_ok=True)
@@ -183,7 +201,8 @@ def main() -> int:
     od = dt.datetime.fromisoformat(posledni) if posledni else do - dt.timedelta(hours=24)
     od = max(od, do - dt.timedelta(days=4))  # po výpadku nejvýš 4 dny zpět
     sekce = sber(cfg, stav, od, do)
-    uloz_web(sekce, od, do)
+    sekce, od_dne = sloucit_se_dnem(sekce, od, do)
+    uloz_web(sekce, od_dne, do)
     if "--s-emailem" in sys.argv:
         try:
             posli_email(sekce, od, do)
