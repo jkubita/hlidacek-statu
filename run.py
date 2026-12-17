@@ -76,7 +76,7 @@ def sber(cfg: dict, stav: dict, od_vychozi: dt.datetime, do: dt.datetime) -> lis
 # ---------- výstup ----------
 
 CSS = """
-body{font-family:Georgia,'Times New Roman',serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#1a1a1a;background:#fbfaf7;line-height:1.45}
+body{overflow-wrap:anywhere;font-family:Georgia,'Times New Roman',serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#1a1a1a;background:#fbfaf7;line-height:1.45}
 h1{font-size:30px;margin:0}
 .sub{color:#666;font-family:Arial,sans-serif;font-size:14px;margin:4px 0 24px}
 h2{font-size:21px;border-top:3px solid #1a1a1a;padding-top:10px;margin-top:32px}
@@ -96,6 +96,16 @@ h2 .n{font-family:Arial,sans-serif;font-size:13px;color:#888;font-weight:normal}
 footer{margin-top:40px;font-family:Arial,sans-serif;font-size:12px;color:#888}
 footer a{color:#888}
 """
+
+
+def _srozumitelne(chyba: str) -> str:
+    if chyba.startswith(("ConnectTimeout", "ReadTimeout", "Timeout")):
+        return "server zdroje neodpovídá (vypršel čas)"
+    if chyba.startswith("SSLError"):
+        return "server zdroje má neplatný certifikát"
+    if chyba.startswith(("ConnectionError", "HTTPError")):
+        return "server zdroje vrátil chybu nebo není dostupný"
+    return chyba.split(":", 1)[0]
 
 
 def _cas(s: str | None) -> str:
@@ -121,7 +131,7 @@ def render(sekce: list[dict], od: dt.datetime, do: dt.datetime, archiv_odkaz: st
         casti.append(f"<h2>{e(s['nazev'])} <span class='n'>{len(s['polozky'])}</span></h2>"
                      f"<div class='popis'>{e(s['popis'])}</div>")
         if s["chyba"]:
-            casti.append(f"<div class='chyba'>Zdroj se nepodařilo načíst: {e(s['chyba'])}</div>")
+            casti.append(f"<div class='chyba'>Zdroj se nepodařilo načíst: {e(_srozumitelne(s['chyba']))}. Další běh to zkusí znovu a zmeškané doplní.</div>")
         for v in s["varovani"]:
             casti.append(f"<div class='var'>{e(v)}</div>")
         if not s["polozky"] and not s["chyba"]:
