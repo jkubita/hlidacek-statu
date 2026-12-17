@@ -136,7 +136,7 @@ def ustni(cfg: dict, stav: dict, do: dt.datetime) -> tuple[list[dict], list[str]
         for r in radky:
             if hotovy_den and r["stav"] == "zatím neprojednána":
                 r["stav"] = "stav psp.cz neuvádí"
-            info = [r["stav"], f"pořadí {r['poradi']}", f"{schuze}. schůze, {den.day}. {den.month}."]
+            info = [r["stav"], f"pořadí {r['poradi']}", f"{schuze}. schůze"]
             if r["prednesena"] and steno:
                 info.append("text ve stenozáznamu dne")
             polozky.append(item(

@@ -114,9 +114,22 @@ CSS = """
 body{overflow-wrap:anywhere;font-family:Georgia,'Times New Roman',serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#1a1a1a;background:#fbfaf7;line-height:1.45}
 h1{font-size:30px;margin:0}
 .sub{color:#666;font-family:Arial,sans-serif;font-size:14px;margin:4px 0 24px}
-h2{font-size:21px;border-top:3px solid #1a1a1a;padding-top:10px;margin-top:32px}
-h2 .n{font-family:Arial,sans-serif;font-size:13px;color:#888;font-weight:normal}
-.popis{font-family:Arial,sans-serif;font-size:13px;color:#777;margin:-6px 0 10px}
+details.sek{border-top:2px solid #1a1a1a}
+details.sek:last-of-type{border-bottom:2px solid #1a1a1a}
+summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:13px 2px;font-size:19px;font-weight:bold}
+summary::-webkit-details-marker{display:none}
+summary::before{content:'▸';font-size:14px;color:#8a6d1f;width:12px}
+details[open]>summary::before{content:'▾'}
+summary:hover .t{text-decoration:underline}
+summary .n{font-family:Arial,sans-serif;font-size:13px;color:#888;font-weight:normal;margin-left:auto}
+summary .c{font-family:Arial,sans-serif;font-size:12px;font-weight:normal;color:#fff;background:#c0392b;border-radius:10px;padding:1px 7px}
+summary .x{font-family:Arial,sans-serif;font-size:12px;font-weight:normal;color:#a33;background:#fbeaea;border-radius:10px;padding:1px 7px}
+details[open]>summary{border-bottom:1px solid #e4e1d8}
+details.sek>:last-child{margin-bottom:18px}
+.popis{font-family:Arial,sans-serif;font-size:13px;color:#777;margin:10px 0}
+.ovl{display:flex;gap:8px;margin:-12px 0 18px}
+.ovl button{font-family:Arial,sans-serif;font-size:12px;background:none;border:1px solid #bbb;border-radius:4px;padding:4px 10px;cursor:pointer;color:#555}
+.ovl button:hover{border-color:#1a1a1a;color:#1a1a1a}
 .it{padding:9px 0;border-bottom:1px solid #e4e1d8}
 .it a{color:#1a1a1a;text-decoration:none;font-weight:bold}
 .it a:hover{text-decoration:underline}
@@ -132,6 +145,23 @@ h2 .n{font-family:Arial,sans-serif;font-size:13px;color:#888;font-weight:normal}
 footer{margin-top:40px;font-family:Arial,sans-serif;font-size:12px;color:#888}
 footer a{color:#888}
 """
+
+
+JS = """
+function vse(o){document.querySelectorAll('details.sek').forEach(d=>d.open=o)}
+function zKotvy(){var d=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));
+ if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
+window.addEventListener('hashchange',zKotvy);zKotvy();
+document.querySelectorAll('details.sek').forEach(function(d){d.addEventListener('toggle',function(){
+ if(d.open&&history.replaceState)history.replaceState(null,'','#'+d.id)})});
+"""
+
+
+def _kotva(nazev: str) -> str:
+    """Krátká adresa kapitoly do odkazu (např. #snemovna-ustni-interpelace)."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", nazev.lower()).encode("ascii", "ignore").decode()
+    return "-".join(w for w in __import__("re").split(r"[^a-z0-9]+", t) if w)
 
 
 def _srozumitelne(chyba: str) -> str:
@@ -162,9 +192,15 @@ def render(sekce: list[dict], od: dt.datetime, do: dt.datetime, archiv_odkaz: st
              f"<meta name='viewport' content='width=device-width,initial-scale=1'>"
              f"<title>Hlídáček státu – {e(datum_cesky(dnes))}</title><style>{CSS}</style></head><body>",
              f"<h1>Hlídáček státu</h1><div class='sub'>Co stát zveřejnil od {e(_cas(od.isoformat()))} do "
-             f"{e(_cas(do.isoformat()))} · {e(datum_cesky(dnes))} · {celkem} položek</div>"]
+             f"{e(_cas(do.isoformat()))} · {e(datum_cesky(dnes))} · {celkem} položek</div>"
+             "<div class='ovl'><button type='button' onclick='vse(true)'>Rozbalit vše</button>"
+             "<button type='button' onclick='vse(false)'>Sbalit vše</button></div>"]
     for s in sekce:
-        casti.append(f"<h2>{e(s['nazev'])} <span class='n'>{len(s['polozky'])}</span></h2>"
+        cervene = sum(1 for p in s["polozky"] if p.get("priznak") == "pozor")
+        stitky = (f"<span class='c'>{cervene} ⚑</span>" if cervene else "") + \
+                 ("<span class='x'>chyba zdroje</span>" if s["chyba"] else "")
+        casti.append(f"<details class='sek' id='{_kotva(s['nazev'])}'><summary><span class='t'>{e(s['nazev'])}</span>"
+                     f"<span class='n'>{len(s['polozky'])}</span>{stitky}</summary>"
                      f"<div class='popis'>{e(s['popis'])}</div>")
         if s["chyba"]:
             casti.append(f"<div class='chyba'>Zdroj se nepodařilo načíst: {e(_srozumitelne(s['chyba']))}. Další běh to zkusí znovu a zmeškané doplní.</div>")
@@ -182,9 +218,10 @@ def render(sekce: list[dict], od: dt.datetime, do: dt.datetime, archiv_odkaz: st
                 nadpis += "".join(f"<div class='duvod'>▸ {e(d)}</div>" for d in p["proverit"])
             casti.append(f"<div class='{trida}'><div class='urad'>{e(p.get('urad') or '')}</div>{nadpis}"
                          + (f"<div class='meta'>{e(meta)}</div>" if meta else "") + "</div>")
+        casti.append("</details>")
     casti.append("<footer>Automatický přehled z otevřených dat státu: Věstník veřejných zakázek, registr smluv, "
                  "e-Sbírka, úřední desky (NKOD), RSS vlády, psp.cz (interpelace), RSS NKÚ. Před použitím ověřte u zdroje. "
-                 f"<a href='{archiv_odkaz}'>Archiv</a> · Jan Kubita s pomocí Claude AI</footer></body></html>")
+                 f"<a href='{archiv_odkaz}'>Archiv</a> · Jan Kubita s pomocí Claude AI</footer><script>{JS}</script></body></html>")
     return "\n".join(casti)
 
 
