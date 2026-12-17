@@ -1,0 +1,105 @@
+"""Offline test parserů s ukázkovými daty (bez sítě). Spuštění: python -m tests.test_offline"""
+import datetime as dt
+import io
+import json
+
+from hlidka import common, desky, smlouvy, zakazky, zakony
+from hlidka.common import PRAHA
+
+CFG = json.load(open("config.json", encoding="utf-8"))
+OD = dt.datetime(2026, 12, 16, 4, 0, tzinfo=PRAHA)
+DO = dt.datetime(2026, 12, 17, 4, 0, tzinfo=PRAHA)
+
+
+class R:
+    def __init__(self, text=None, js=None, content=None):
+        self.text = text or ""
+        self._js = js
+        self.content = content if content is not None else self.text.encode()
+
+    def json(self):
+        return self._js
+
+    def iter_content(self, n):
+        yield self.content
+
+
+VVZ = [
+    {"id": "a1", "data": {"zadavatele": [{"ico": "66003008", "nazev": "MD"}], "dodavatele": [{"nazev": "Firma s.r.o."}],
+                          "nazevZakazky": "Oprava mostu", "datumUverejneniVvz": "2026-12-17T01:00:01+01:00",
+                          "uzivatelskyNazevFormulare": "29 Oznámení o výsledku zadávacího řízení"}},
+    {"id": "a2", "data": {"zadavatele": [{"ico": "00290599", "nazev": "Obec"}], "nazevZakazky": "Obecní",
+                          "datumUverejneniVvz": "2026-12-17T01:00:01+01:00", "uzivatelskyNazevFormulare": "x"}},
+    {"id": "a3", "data": {"zadavatele": [{"ico": "60162694"}], "nazevZakazky": "Munice",
+                          "datumUverejneniVvz": "2026-12-16T20:00:01+01:00",
+                          "uzivatelskyNazevFormulare": "Oznámení o dobrovolné průhlednosti ex ante"}},
+    {"id": "a4", "data": {"zadavatele": [{"ico": "60162694"}], "nazevZakazky": "Stará",
+                          "datumUverejneniVvz": "2026-12-15T20:00:01+01:00", "uzivatelskyNazevFormulare": "x"}},
+]
+
+SML = """<?xml version="1.0"?><dump xmlns="http://portal.gov.cz/rejstriky/ISRS/1.2/">
+<zaznam><identifikator><idSmlouvy>111</idSmlouvy><idVerze>1</idVerze></identifikator><odkaz>https://smlouvy.gov.cz/smlouva/111</odkaz>
+<casZverejneni>2026-12-16T10:00:00</casZverejneni><smlouva><subjekt><nazev>MF</nazev><ico>00006947</ico></subjekt>
+<smluvniStrana><nazev>Velká IT a.s.</nazev><ico>12345678</ico></smluvniStrana><predmet>Provoz systému</predmet>
+<datumUzavreni>2026-12-10</datumUzavreni><hodnotaBezDph>150000000</hodnotaBezDph></smlouva></zaznam>
+<zaznam><identifikator><idSmlouvy>112</idSmlouvy></identifikator><odkaz>x</odkaz><casZverejneni>2026-12-16T10:00:00</casZverejneni>
+<smlouva><subjekt><ico>00006947</ico></subjekt><predmet>Malá</predmet><hodnotaBezDph>5000</hodnotaBezDph></smlouva></zaznam>
+</dump>"""
+
+INDEX = "<index><dump><odkaz>https://data.smlouvy.gov.cz/dump_2026_12.xml</odkaz></dump></index>"
+
+RSS = """<rss><channel><item><title>Výsledky jednání vlády 16. prosince 2026</title><link>https://vlada.gov.cz/a</link>
+<pubDate>16 Dec 2026 18:00:00 +0100</pubDate></item><item><title>Stará</title><link>b</link>
+<pubDate>10 Dec 2026 18:00:00 +0100</pubDate></item></channel></rss>"""
+
+DESKA = {"informace": [
+    {"iri": "x1", "url": "https://mf.gov.cz/d1", "název": {"cs": "Vyhláška o něčem"},
+     "vyvěšení": {"datum": "2026-12-16"}, "číslo_jednací": "MF-1/2026"},
+    {"iri": "x0", "url": "https://mf.gov.cz/d0", "název": {"cs": "Staré"}, "vyvěšení": {"datum": "2026-11-01"}},
+]}
+
+
+def fake_get(url, **kw):
+    if "vvz" in url:
+        return R(js=VVZ if kw["params"]["page"] == 1 else [])
+    if url.endswith("index.xml"):
+        return R(text=INDEX)
+    if "dump_" in url:
+        return R(content=SML.encode())
+    if "rss" in url:
+        return R(content=RSS.encode())
+    if "deska" in url:
+        return R(js=DESKA)
+    return R(js={"uplnaCitace": "Zákon č. 270/2026 Sb., o testu", "datumUcinnostiOd": "2027-01-01"})
+
+
+def fake_sparql(endpoint, q, timeout=120):
+    if "ofn.gov.cz" in q:
+        return [{"pub": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/00006947",
+                 "dl": "https://mf.gov.cz/deska.jsonld"}]
+    if "číslo-předpisu" in q:
+        return [{"c": "269", "cit": "269/2026 Sb."}, {"c": "270", "cit": "270/2026 Sb."}]
+    return [{"a": "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2026/250", "cit": "250/2026 Sb."}]
+
+
+for m in (common, desky, smlouvy, zakazky, zakony):
+    if hasattr(m, "get"):
+        m.get = fake_get
+    if hasattr(m, "sparql"):
+        m.sparql = fake_sparql
+zakony.time.sleep = lambda s: None
+
+z = zakazky.nacti(CFG, OD)
+assert [x["titulek"] for x in z] == ["Munice", "Oprava mostu"], z
+assert z[0]["priznak"] == "pozor"
+s = smlouvy.nacti(CFG, OD, DO)
+assert len(s) == 1 and s[0]["urad"] == "Ministerstvo financí" and "150,0 mil" in s[0]["detail"], s
+v = zakony.vlada(CFG, OD)
+assert len(v) == 1 and v[0]["priznak"] == "pozor", v
+stav = {"esbirka_posledni_2026": 269}
+n, _ = zakony.nove_vyhlasene(CFG, stav)
+assert len(n) == 1 and "270/2026" in n[0]["titulek"], n
+d, var = desky.nacti(CFG, OD, {})
+assert [x["titulek"] for x in d] == ["Vyhláška o něčem"], d
+print("Všechny offline testy prošly.")
+print(json.dumps(s, ensure_ascii=False, indent=1))

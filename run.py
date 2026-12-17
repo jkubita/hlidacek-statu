@@ -1,0 +1,200 @@
+"""Noční hlídka: projde zdroje, uloží přehled, vystaví web a pošle e-mail."""
+from __future__ import annotations
+
+import datetime as dt
+import html
+import json
+import os
+import sys
+import traceback
+from pathlib import Path
+
+from hlidka import desky, smlouvy, zakazky, zakony
+from hlidka.common import PRAHA, session
+
+KOREN = Path(__file__).parent
+STAV = KOREN / "state" / "state.json"
+DNY = ["pondělí", "úterý", "středa", "čtvrtek", "pátek", "sobota", "neděle"]
+MESICE = ["ledna", "února", "března", "dubna", "května", "června", "července",
+          "srpna", "září", "října", "listopadu", "prosince"]
+
+
+def datum_cesky(d: dt.date) -> str:
+    return f"{DNY[d.weekday()]} {d.day}. {MESICE[d.month - 1]} {d.year}"
+
+
+def nacti_stav() -> dict:
+    if STAV.exists():
+        return json.loads(STAV.read_text(encoding="utf-8"))
+    return {}
+
+
+def uloz_stav(stav: dict) -> None:
+    STAV.parent.mkdir(exist_ok=True)
+    STAV.write_text(json.dumps(stav, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def sber(cfg: dict, stav: dict, od_vychozi: dt.datetime, do: dt.datetime) -> list[dict]:
+    """Každý zdroj si pamatuje poslední úspěšný běh, takže po výpadku dožene zmeškané."""
+    sekce = []
+    uspech: dict = stav.setdefault("posledni_uspech", {})
+
+    def zkus(nazev, popis, fn):
+        s = {"nazev": nazev, "popis": popis, "polozky": [], "varovani": [], "chyba": None}
+        od = od_vychozi
+        if uspech.get(nazev):
+            od = max(dt.datetime.fromisoformat(uspech[nazev]), do - dt.timedelta(days=4))
+        try:
+            res = fn(od)
+            if isinstance(res, tuple):
+                s["polozky"], s["varovani"] = res
+            else:
+                s["polozky"] = res
+        except Exception as e:  # noqa: BLE001
+            s["chyba"] = f"{type(e).__name__}: {e}"[:300]
+            traceback.print_exc()
+        else:
+            uspech[nazev] = do.isoformat()
+        s["polozky"] = s["polozky"][: cfg["max_polozek_na_sekci"]]
+        sekce.append(s)
+
+    zkus("Vláda", "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+         lambda od: zakony.vlada(cfg, od))
+    zkus("Sbírka zákonů – nově vyhlášené", "Předpisy vyhlášené od posledního běhu.",
+         lambda od: zakony.nove_vyhlasene(cfg, stav))
+    zkus("Sbírka zákonů – dnes účinné", "Předpisy, kterým dnes začíná platit nové znění.",
+         lambda od: zakony.ucinne_dnes(cfg))
+    zkus("Velké smlouvy", f"Smlouvy hlídaných úřadů od {cfg['prah_smlouvy_kc'] / 1e6:.0f} mil. Kč zveřejněné v registru smluv.",
+         lambda od: smlouvy.nacti(cfg, od, do))
+    zkus("Veřejné zakázky", "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+         lambda od: zakazky.nacti(cfg, od))
+    zkus("Úřední desky", "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+         lambda od: desky.nacti(cfg, od, stav))
+    return sekce
+
+
+# ---------- výstup ----------
+
+CSS = """
+body{font-family:Georgia,'Times New Roman',serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#1a1a1a;background:#fbfaf7;line-height:1.45}
+h1{font-size:30px;margin:0}
+.sub{color:#666;font-family:Arial,sans-serif;font-size:14px;margin:4px 0 24px}
+h2{font-size:21px;border-top:3px solid #1a1a1a;padding-top:10px;margin-top:32px}
+h2 .n{font-family:Arial,sans-serif;font-size:13px;color:#888;font-weight:normal}
+.popis{font-family:Arial,sans-serif;font-size:13px;color:#777;margin:-6px 0 10px}
+.it{padding:9px 0;border-bottom:1px solid #e4e1d8}
+.it a{color:#1a1a1a;text-decoration:none;font-weight:bold}
+.it a:hover{text-decoration:underline}
+.meta{font-family:Arial,sans-serif;font-size:13px;color:#555;margin-top:2px}
+.urad{font-family:Arial,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#8a6d1f}
+.p-pozor{border-left:4px solid #c0392b;padding-left:9px}
+.p-velka{border-left:4px solid #8a6d1f;padding-left:9px}
+.p-nove{border-left:4px solid #2c6e49;padding-left:9px}
+.chyba{font-family:Arial,sans-serif;font-size:13px;color:#a33;background:#fbeaea;padding:8px;border-radius:4px}
+.var{font-family:Arial,sans-serif;font-size:12px;color:#8a6d1f}
+.nic{font-family:Arial,sans-serif;font-size:13px;color:#999;font-style:italic}
+footer{margin-top:40px;font-family:Arial,sans-serif;font-size:12px;color:#888}
+footer a{color:#888}
+"""
+
+
+def _cas(s: str | None) -> str:
+    if not s:
+        return ""
+    try:
+        x = dt.datetime.fromisoformat(s).astimezone(PRAHA)
+        return f"{x.day}. {x.month}. {x.hour}:{x.minute:02d}" if (x.hour or x.minute) else f"{x.day}. {x.month}."
+    except ValueError:
+        return ""
+
+
+def render(sekce: list[dict], od: dt.datetime, do: dt.datetime, archiv_odkaz: str = "archiv/") -> str:
+    e = html.escape
+    celkem = sum(len(s["polozky"]) for s in sekce)
+    dnes = do.astimezone(PRAHA).date()
+    casti = [f"<!DOCTYPE html><html lang='cs'><head><meta charset='utf-8'>"
+             f"<meta name='viewport' content='width=device-width,initial-scale=1'>"
+             f"<title>Noční hlídka – {e(datum_cesky(dnes))}</title><style>{CSS}</style></head><body>",
+             f"<h1>Noční hlídka</h1><div class='sub'>Co stát zveřejnil od {e(_cas(od.isoformat()))} do "
+             f"{e(_cas(do.isoformat()))} · {e(datum_cesky(dnes))} · {celkem} položek</div>"]
+    for s in sekce:
+        casti.append(f"<h2>{e(s['nazev'])} <span class='n'>{len(s['polozky'])}</span></h2>"
+                     f"<div class='popis'>{e(s['popis'])}</div>")
+        if s["chyba"]:
+            casti.append(f"<div class='chyba'>Zdroj se nepodařilo načíst: {e(s['chyba'])}</div>")
+        for v in s["varovani"]:
+            casti.append(f"<div class='var'>{e(v)}</div>")
+        if not s["polozky"] and not s["chyba"]:
+            casti.append("<div class='nic'>Nic nového.</div>")
+        for p in s["polozky"]:
+            trida = f"it p-{p['priznak']}" if p.get("priznak") else "it"
+            nadpis = (f"<a href='{e(p['odkaz'])}'>{e(p['titulek'])}</a>" if p.get("odkaz")
+                      else f"<b>{e(p['titulek'])}</b>")
+            meta = " · ".join(x for x in (_cas(p.get("cas")), p.get("detail") or "") if x)
+            casti.append(f"<div class='{trida}'><div class='urad'>{e(p.get('urad') or '')}</div>{nadpis}"
+                         + (f"<div class='meta'>{e(meta)}</div>" if meta else "") + "</div>")
+    casti.append("<footer>Automatický přehled z otevřených dat státu: Věstník veřejných zakázek, registr smluv, "
+                 "e-Sbírka, úřední desky (NKOD), RSS vlády. Před použitím ověřte u zdroje. "
+                 f"<a href='{archiv_odkaz}'>Archiv</a> · Jan Kubita s pomocí Claude AI</footer></body></html>")
+    return "\n".join(casti)
+
+
+def uloz_web(sekce, od, do) -> None:
+    docs = KOREN / "docs"
+    (docs / "archiv").mkdir(parents=True, exist_ok=True)
+    dnes = do.astimezone(PRAHA).date().isoformat()
+    (docs / "index.html").write_text(render(sekce, od, do), encoding="utf-8")
+    (docs / "archiv" / f"{dnes}.html").write_text(render(sekce, od, do, archiv_odkaz="./"), encoding="utf-8")
+    dny = sorted((p.stem for p in (docs / "archiv").glob("20*.html")), reverse=True)
+    odkazy = "".join(f"<div class='it'><a href='{d}.html'>{datum_cesky(dt.date.fromisoformat(d))}</a></div>" for d in dny)
+    (docs / "archiv" / "index.html").write_text(
+        f"<!DOCTYPE html><html lang='cs'><head><meta charset='utf-8'><meta name='viewport' "
+        f"content='width=device-width,initial-scale=1'><title>Noční hlídka – archiv</title><style>{CSS}</style>"
+        f"</head><body><h1>Noční hlídka – archiv</h1><div class='sub'><a href='../'>Dnešní přehled</a></div>"
+        f"{odkazy}</body></html>", encoding="utf-8")
+    data = KOREN / "data"
+    data.mkdir(exist_ok=True)
+    (data / f"{dnes}.json").write_text(json.dumps({"od": od.isoformat(), "do": do.isoformat(), "sekce": sekce},
+                                                  ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def posli_email(sekce, od, do) -> None:
+    klic, komu, od_koho = (os.environ.get(k) for k in ("BREVO_API_KEY", "EMAIL_TO", "EMAIL_FROM"))
+    if not (klic and komu and od_koho):
+        print("E-mail přeskočen: chybí BREVO_API_KEY, EMAIL_TO nebo EMAIL_FROM.")
+        return
+    dnes = do.astimezone(PRAHA).date()
+    celkem = sum(len(s["polozky"]) for s in sekce)
+    r = session.post("https://api.brevo.com/v3/smtp/email", timeout=60, headers={"api-key": klic}, json={
+        "sender": {"email": od_koho, "name": "Noční hlídka"},
+        "to": [{"email": a.strip()} for a in komu.split(",") if a.strip()],
+        "subject": f"Noční hlídka – {datum_cesky(dnes)} ({celkem})",
+        "htmlContent": render(sekce, od, do, archiv_odkaz=os.environ.get("ARCHIV_URL", "#")),
+    })
+    print("Brevo:", r.status_code, r.text[:200])
+    r.raise_for_status()
+
+
+def main() -> int:
+    cfg = json.loads((KOREN / "config.json").read_text(encoding="utf-8"))
+    stav = nacti_stav()
+    do = dt.datetime.now(PRAHA)
+    posledni = stav.get("posledni_beh")
+    od = dt.datetime.fromisoformat(posledni) if posledni else do - dt.timedelta(hours=24)
+    od = max(od, do - dt.timedelta(days=4))  # po výpadku nejvýš 4 dny zpět
+    sekce = sber(cfg, stav, od, do)
+    uloz_web(sekce, od, do)
+    if "--bez-emailu" not in sys.argv:
+        try:
+            posli_email(sekce, od, do)
+        except Exception:  # noqa: BLE001
+            traceback.print_exc()
+    stav["posledni_beh"] = do.isoformat()
+    uloz_stav(stav)
+    for s in sekce:
+        print(f"{s['nazev']}: {len(s['polozky'])} položek" + (f" – CHYBA {s['chyba']}" if s["chyba"] else ""))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

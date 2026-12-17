@@ -1,0 +1,40 @@
+{
+  "_poznamka": "Nastavení Noční hlídky. IČO úřadů, které se hlídají, a prahy. Úpravy dělejte zde.",
+  "prah_smlouvy_kc": 10000000,
+  "max_polozek_na_sekci": 60,
+  "urady": {
+    "00006599": "Úřad vlády",
+    "00006947": "Ministerstvo financí",
+    "00007064": "Ministerstvo vnitra",
+    "45769851": "Ministerstvo zahraničních věcí",
+    "60162694": "Ministerstvo obrany",
+    "00025429": "Ministerstvo spravedlnosti",
+    "00551023": "Ministerstvo práce a sociálních věcí",
+    "00024341": "Ministerstvo zdravotnictví",
+    "00022985": "Ministerstvo školství, mládeže a tělovýchovy",
+    "47609109": "Ministerstvo průmyslu a obchodu",
+    "66002222": "Ministerstvo pro místní rozvoj",
+    "00020478": "Ministerstvo zemědělství",
+    "00164801": "Ministerstvo životního prostředí",
+    "66003008": "Ministerstvo dopravy",
+    "00023671": "Ministerstvo kultury",
+    "17651921": "Digitální a informační agentura",
+    "72080043": "Generální finanční ředitelství",
+    "00025593": "Český statistický úřad",
+    "00025712": "Český úřad zeměměřický a katastrální",
+    "49370227": "Nejvyšší kontrolní úřad",
+    "65349423": "Úřad pro ochranu hospodářské soutěže",
+    "05553466": "Úřad pro dohled nad hospodařením politických stran a politických hnutí",
+    "72496991": "Úřad práce ČR",
+    "00023817": "Státní ústav pro kontrolu léčiv"
+  },
+  "zdroje": {
+    "vvz_api": "https://api.vvz.nipez.cz/api/submissions/search",
+    "smlouvy_index": "https://data.smlouvy.gov.cz/index.xml",
+    "smlouvy_base": "https://data.smlouvy.gov.cz/",
+    "nkod_sparql": "https://data.gov.cz/sparql",
+    "esbirka_sparql": "https://opendata.eselpoint.gov.cz/sparql",
+    "esbirka_detail": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/",
+    "vlada_rss": "https://vlada.gov.cz/cs/urad/RSS/rss.xml"
+  }
+}
