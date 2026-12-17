@@ -55,7 +55,8 @@ def sber(cfg: dict, stav: dict, od_vychozi: dt.datetime, do: dt.datetime) -> lis
             traceback.print_exc()
         else:
             uspech[nazev] = do.isoformat()
-        s["polozky"] = s["polozky"][: cfg["max_polozek_na_sekci"]]
+        hlavni = [p for p in s["polozky"] if not p.get("jen_proverit")][: cfg["max_polozek_na_sekci"]]
+        s["polozky"] = hlavni + [p for p in s["polozky"] if p.get("jen_proverit")]
         sekce.append(s)
 
     zkus("Vláda", "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
@@ -65,12 +66,36 @@ def sber(cfg: dict, stav: dict, od_vychozi: dt.datetime, do: dt.datetime) -> lis
     zkus("Sbírka zákonů – dnes účinné", "Předpisy, kterým dnes začíná platit nové znění.",
          lambda od: zakony.ucinne_dnes(cfg))
     zkus("Velké smlouvy", f"Smlouvy hlídaných úřadů od {cfg['prah_smlouvy_kc'] / 1e6:.0f} mil. Kč zveřejněné v registru smluv.",
-         lambda od: smlouvy.nacti(cfg, od, do))
+         lambda od: smlouvy.nacti(cfg, od, do, stav))
     zkus("Veřejné zakázky", "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
-         lambda od: zakazky.nacti(cfg, od))
+         lambda od: zakazky.nacti(cfg, od, stav))
     zkus("Úřední desky", "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
          lambda od: desky.nacti(cfg, od, stav))
-    return sekce
+    return [sestav_proverit(sekce)] + sekce
+
+
+ZDROJ_JMENO = {"Velké smlouvy": "Registr smluv", "Veřejné zakázky": "Věstník veřejných zakázek"}
+
+
+def sestav_proverit(sekce: list[dict]) -> dict:
+    """Rubrika K prověření: položky, které splnily některé pravidlo. Menší smlouvy, které se do
+    rubriky dostaly jen kvůli pravidlu, se z původní rubriky přesunou sem."""
+    polozky = []
+    for s in sekce:
+        zustava = []
+        for p in s["polozky"]:
+            if p.get("proverit"):
+                kopie = dict(p, zdroj=ZDROJ_JMENO.get(s["nazev"], s["nazev"]))
+                kopie.pop("jen_proverit", None)
+                polozky.append(kopie)
+            if not p.pop("jen_proverit", False):
+                zustava.append(p)
+        s["polozky"] = zustava
+    polozky.sort(key=lambda x: -len(x["proverit"]))
+    return {"nazev": "K prověření",
+            "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: "
+                     "pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel, zakázka bez uveřejnění.",
+            "polozky": polozky, "varovani": [], "chyba": None}
 
 
 # ---------- výstup ----------
@@ -92,6 +117,7 @@ h2 .n{font-family:Arial,sans-serif;font-size:13px;color:#888;font-weight:normal}
 .p-nove{border-left:4px solid #2c6e49;padding-left:9px}
 .chyba{font-family:Arial,sans-serif;font-size:13px;color:#a33;background:#fbeaea;padding:8px;border-radius:4px}
 .var{font-family:Arial,sans-serif;font-size:12px;color:#8a6d1f}
+.duvod{font-family:Arial,sans-serif;font-size:13px;color:#a3301f;margin-top:3px}
 .nic{font-family:Arial,sans-serif;font-size:13px;color:#999;font-style:italic}
 footer{margin-top:40px;font-family:Arial,sans-serif;font-size:12px;color:#888}
 footer a{color:#888}
@@ -141,6 +167,9 @@ def render(sekce: list[dict], od: dt.datetime, do: dt.datetime, archiv_odkaz: st
             nadpis = (f"<a href='{e(p['odkaz'])}'>{e(p['titulek'])}</a>" if p.get("odkaz")
                       else f"<b>{e(p['titulek'])}</b>")
             meta = " · ".join(x for x in (_cas(p.get("cas")), p.get("detail") or "") if x)
+            if p.get("proverit") and s["nazev"] == "K prověření":
+                meta = (f"{p.get('zdroj', '')}: " if p.get("zdroj") else "") + meta
+                nadpis += "".join(f"<div class='duvod'>▸ {e(d)}</div>" for d in p["proverit"])
             casti.append(f"<div class='{trida}'><div class='urad'>{e(p.get('urad') or '')}</div>{nadpis}"
                          + (f"<div class='meta'>{e(meta)}</div>" if meta else "") + "</div>")
     casti.append("<footer>Automatický přehled z otevřených dat státu: Věstník veřejných zakázek, registr smluv, "
@@ -206,7 +235,8 @@ def export_pro_moduly(dni: int = 7) -> None:
         "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních "
                  f"{dni} dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), "
                  "'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, "
-                 "nove = nově vyhlášený předpis.",
+                 "nove = nově vyhlášený předpis. Sekce 'K prověření' = položky, které splnily automatická pravidla; "
+                 "'proverit' = důvody, 'zdroj' = původní rubrika. Označení neznamená pochybení.",
         "vygenerovano": dt.datetime.now(PRAHA).isoformat(timespec="minutes"),
         "pocet": len(polozky),
         "polozky": polozky,

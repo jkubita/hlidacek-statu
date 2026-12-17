@@ -10,7 +10,7 @@ import re
 import tempfile
 import xml.etree.ElementTree as ET
 
-from .common import PRAHA, get, item, kc, parse_dt
+from .common import PRAHA, get, item, kc, nova_firma, parse_dt
 
 
 def _local(tag: str) -> str:
@@ -75,9 +75,14 @@ def _hodnota(sml) -> float | None:
     return None
 
 
-def nacti(cfg: dict, od: dt.datetime, do: dt.datetime) -> list[dict]:
+def nacti(cfg: dict, od: dt.datetime, do: dt.datetime, stav: dict | None = None) -> list[dict]:
+    """Smlouvy hlídaných úřadů. Položky nad prahem jdou do rubriky Velké smlouvy; menší smlouvy
+    (od proverit.prah_kc) se vracejí jen tehdy, když splní některé pravidlo pro K prověření."""
+    stav = stav if stav is not None else {}
     urady = cfg["urady"]
     prah = cfg["prah_smlouvy_kc"]
+    pr = cfg.get("proverit", {})
+    prah_pr = pr.get("prah_kc", prah)
     out: dict[str, dict] = {}
     dumpy = _vyber_dumpy(_odkazy_dumpu(cfg), od, do)
     if not dumpy:
@@ -102,23 +107,46 @@ def nacti(cfg: dict, od: dt.datetime, do: dt.datetime) -> list[dict]:
                 ico_stran = [_text(s, "ico").zfill(8) for s in strany]
                 hlidany = ico if ico in urady else next((i for i in ico_stran if i in urady), None)
                 hodnota = _hodnota(sml)
-                if hlidany and hodnota is not None and hodnota >= prah:
-                    ident = _child(el, "identifikator")
-                    id_sml = _text(ident, "idSmlouvy") if ident is not None else ""
-                    protistrany = [_text(s, "nazev") for s in strany if _text(s, "ico").zfill(8) != hlidany]
-                    detail = f"{kc(hodnota)} · protistrana: {', '.join(p for p in protistrany if p) or 'neuvedena'}"
-                    uzavreno = _text(sml, "datumUzavreni")
-                    if uzavreno:
-                        detail += f" · uzavřeno {uzavreno}"
-                    out[id_sml or _text(el, "odkaz")] = item(
-                        titulek=_text(sml, "predmet") or "(bez předmětu)",
-                        odkaz=_text(el, "odkaz") or (f"https://smlouvy.gov.cz/smlouva/{id_sml}" if id_sml else None),
-                        urad=urady[hlidany],
-                        detail=detail,
-                        cas=kdy.isoformat(),
-                        priznak="velka" if hodnota >= 100_000_000 else None,
-                    )
-                    out[id_sml or _text(el, "odkaz")]["_hodnota"] = hodnota
+                if not hlidany or hodnota is None or hodnota < prah_pr:
+                    el.clear()
+                    continue
+                ident = _child(el, "identifikator")
+                id_sml = _text(ident, "idSmlouvy") if ident is not None else ""
+                protistrany = [(_text(s, "nazev"), _text(s, "ico")) for s in strany
+                               if _text(s, "ico").zfill(8) != hlidany]
+                detail = f"{kc(hodnota)} · protistrana: {', '.join(n for n, _ in protistrany if n) or 'neuvedena'}"
+                uzavreno = _text(sml, "datumUzavreni")
+                if uzavreno:
+                    detail += f" · uzavřeno {uzavreno}"
+                # --- pravidla K prověření ---
+                duvody = []
+                d_uzavreni = parse_dt(uzavreno)
+                if d_uzavreni:
+                    zpozdeni = (kdy.date() - d_uzavreni.date()).days
+                    if zpozdeni > pr.get("pozde_zverejneno_dni", 30):
+                        duvody.append(f"zveřejněno {zpozdeni} dní po uzavření (zákon o registru smluv: do 30 dní, "
+                                      "jinak hrozí zrušení smlouvy)")
+                for _, ico_p in protistrany:
+                    if ico_p:
+                        d = nova_firma(ico_p, (d_uzavreni or kdy).date(), stav, pr.get("nova_firma_mesicu", 12))
+                        if d:
+                            duvody.append(d)
+                if hodnota < prah and not duvody:
+                    el.clear()
+                    continue
+                it = item(
+                    titulek=_text(sml, "predmet") or "(bez předmětu)",
+                    odkaz=_text(el, "odkaz") or (f"https://smlouvy.gov.cz/smlouva/{id_sml}" if id_sml else None),
+                    urad=urady[hlidany],
+                    detail=detail,
+                    cas=kdy.isoformat(),
+                    priznak="velka" if hodnota >= 100_000_000 else None,
+                )
+                it["_hodnota"] = hodnota
+                if duvody:
+                    it["proverit"] = duvody
+                if hodnota < prah:
+                    it["jen_proverit"] = True
+                out[id_sml or _text(el, "odkaz")] = it
                 el.clear()
-    res = sorted(out.values(), key=lambda x: -x.pop("_hodnota", 0))
-    return res
+    return sorted(out.values(), key=lambda x: -x.pop("_hodnota", 0))

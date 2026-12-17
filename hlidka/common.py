@@ -71,3 +71,35 @@ def item(titulek: str, odkaz: str | None = None, urad: str | None = None,
     """Jedna položka přehledu."""
     return {"titulek": titulek, "odkaz": odkaz, "urad": urad, "detail": detail,
             "cas": cas, "priznak": priznak}
+
+
+ARES = "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/"
+
+
+def ares_vznik(ico: str, stav: dict) -> dt.date | None:
+    """Datum vzniku firmy z ARES; výsledky se pamatují ve stavu, aby se ARES nedotazoval opakovaně."""
+    ico = (ico or "").strip().zfill(8)
+    if not ico.isdigit() or ico == "00000000":
+        return None
+    cache: dict = stav.setdefault("ares_vznik", {})
+    if ico not in cache:
+        try:
+            r = session.get(ARES + ico, timeout=20, headers={"Accept": "application/json"})
+            cache[ico] = r.json().get("datumVzniku") if r.status_code == 200 else None
+        except Exception:  # noqa: BLE001
+            return None  # nezapamatovat, zkusí se příště
+        time.sleep(0.15)
+    v = cache.get(ico)
+    try:
+        return dt.date.fromisoformat(v) if v else None
+    except ValueError:
+        return None
+
+
+def nova_firma(ico: str, k_datu: dt.date, stav: dict, mesicu: int) -> str | None:
+    """Vrátí důvod k prověření, pokud firma vznikla méně než `mesicu` měsíců před daným dnem."""
+    vznik = ares_vznik(ico, stav)
+    if vznik and dt.timedelta(0) <= (k_datu - vznik) <= dt.timedelta(days=round(mesicu * 30.4)):
+        dni = (k_datu - vznik).days
+        return f"dodavatel (IČO {ico.zfill(8)}) vznikl {vznik.day}. {vznik.month}. {vznik.year}, jen {dni} dní předtím"
+    return None

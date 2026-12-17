@@ -3,12 +3,14 @@ from __future__ import annotations
 
 import datetime as dt
 
-from .common import get, item, parse_dt
+from .common import PRAHA, get, item, nova_firma, parse_dt
 
 PODEZRELE = ("průhlednosti", "bez uveřejnění", "bez předchozího uveřejnění")
 
 
-def nacti(cfg: dict, od: dt.datetime) -> list[dict]:
+def nacti(cfg: dict, od: dt.datetime, stav: dict | None = None) -> list[dict]:
+    stav = stav if stav is not None else {}
+    pr = cfg.get("proverit", {})
     urady = cfg["urady"]
     url = cfg["zdroje"]["vvz_api"]
     out: list[dict] = []
@@ -42,6 +44,17 @@ def nacti(cfg: dict, od: dt.datetime) -> list[dict]:
             if d.get("zakazkaZrusena"):
                 detail += " · zakázka zrušena"
             priznak = "pozor" if any(p in nazev_form.lower() for p in PODEZRELE) else None
+            duvody = []
+            if priznak:
+                duvody.append("zakázka zadaná bez předchozího uveřejnění (oznámení o dobrovolné průhlednosti)")
+            if "změně závazku" in nazev_form.lower() or "změna závazku" in nazev_form.lower():
+                duvody.append("změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč")
+            for dod in d.get("dodavatele") or []:
+                if dod.get("ico"):
+                    duv = nova_firma(dod["ico"], (kdy or od).astimezone(PRAHA).date(), stav,
+                                     pr.get("nova_firma_mesicu", 12))
+                    if duv:
+                        duvody.append(duv.replace("dodavatel", f"dodavatel {dod.get('nazev', '')}".strip(), 1))
             out.append(item(
                 titulek=d.get("nazevZakazky") or "(bez názvu)",
                 odkaz=f"https://vvz.nipez.cz/vyhledat-formular/{f.get('id')}",
@@ -50,8 +63,10 @@ def nacti(cfg: dict, od: dt.datetime) -> list[dict]:
                 cas=kdy.isoformat() if kdy else None,
                 priznak=priznak,
             ))
+            if duvody:
+                out[-1]["proverit"] = duvody
         if starsi:
             break
-    # zakázky "s příznakem" nahoru
-    out.sort(key=lambda x: (x["priznak"] is None, x["urad"] or ""))
+    # zakázky k prověření nahoru
+    out.sort(key=lambda x: (not x.get("proverit"), x["priznak"] is None, x["urad"] or ""))
     return out

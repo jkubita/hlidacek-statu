@@ -1,6 +1,12 @@
 {
   "_poznamka": "Nastavení Hlídáčku státu. IČO úřadů, které se hlídají, a prahy. Úpravy dělejte zde.",
   "prah_smlouvy_kc": 10000000,
+  "proverit": {
+    "_poznamka": "Pravidla pro rubriku K prověření. Označení neznamená pochybení, jen důvod podívat se blíž.",
+    "prah_kc": 1000000,
+    "pozde_zverejneno_dni": 30,
+    "nova_firma_mesicu": 12
+  },
   "max_polozek_na_sekci": 60,
   "urady": {
     "00006599": "Úřad vlády",

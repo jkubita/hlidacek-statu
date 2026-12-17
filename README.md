@@ -8,7 +8,12 @@ Každou noc projde otevřená data státu a ráno pošle přehled toho, co úst�
 - **Veřejné zakázky** – formuláře ve Věstníku veřejných zakázek se zadavatelem z hlídaných úřadů
 - **Úřední desky** – nové dokumenty na deskách hlídaných úřadů (OFN Úřední desky, nalezené přes NKOD)
 
-Výstup: web na GitHub Pages (`docs/`, adresa jkubita.github.io/hlidacek-statu), archiv (`docs/archiv/`) a surová data (`data/`).
+**K prověření** – automaticky označené položky (neznamená pochybení, jen důvod podívat se blíž):
+  smlouva zveřejněná víc než 30 dní po uzavření, dodatek / změna závazku ze smlouvy, dodavatel založený méně
+  než 12 měsíců před smlouvou či zakázkou (ARES), zakázka zadaná bez uveřejnění. Pro tuto rubriku se sledují
+  smlouvy už od 1 mil. Kč. Prahy jsou v `config.json` → `proverit`.
+
+Výstup: web na GitHub Pages (`docs/`, adresa jkubita.github.io/hlidacek-statu), souhrn pro moduly `docs/data/posledni-dny.json`, archiv (`docs/archiv/`) a surová data (`data/`).
 E-mail přes Brevo je připravený, ale zatím vypnutý.
 
 ## Nastavení

@@ -33,6 +33,9 @@ VVZ = [
     {"id": "a3", "data": {"zadavatele": [{"ico": "60162694"}], "nazevZakazky": "Munice",
                           "datumUverejneniVvz": "2026-12-16T20:00:01+01:00",
                           "uzivatelskyNazevFormulare": "Oznámení o dobrovolné průhlednosti ex ante"}},
+    {"id": "a5", "data": {"zadavatele": [{"ico": "00006947"}], "dodavatele": [{"ico": "99999999", "nazev": "Nová s.r.o."}],
+                          "nazevZakazky": "Dodatek IT", "datumUverejneniVvz": "2026-12-17T02:00:01+01:00",
+                          "uzivatelskyNazevFormulare": "38 Oznámení o změně závazku ze smlouvy"}},
     {"id": "a4", "data": {"zadavatele": [{"ico": "60162694"}], "nazevZakazky": "Stará",
                           "datumUverejneniVvz": "2026-12-15T20:00:01+01:00", "uzivatelskyNazevFormulare": "x"}},
 ]
@@ -42,6 +45,10 @@ SML = """<?xml version="1.0"?><dump xmlns="http://portal.gov.cz/rejstriky/ISRS/1
 <casZverejneni>2026-12-16T10:00:00</casZverejneni><smlouva><subjekt><nazev>MF</nazev><ico>00006947</ico></subjekt>
 <smluvniStrana><nazev>Velká IT a.s.</nazev><ico>12345678</ico></smluvniStrana><predmet>Provoz systému</predmet>
 <datumUzavreni>2026-12-10</datumUzavreni><hodnotaBezDph>150000000</hodnotaBezDph></smlouva></zaznam>
+<zaznam><identifikator><idSmlouvy>113</idSmlouvy></identifikator><odkaz>https://smlouvy.gov.cz/smlouva/113</odkaz>
+<casZverejneni>2026-12-16T11:00:00</casZverejneni><smlouva><subjekt><ico>66003008</ico></subjekt>
+<smluvniStrana><nazev>Nová s.r.o.</nazev><ico>99999999</ico></smluvniStrana><predmet>Poradenství</predmet>
+<datumUzavreni>2026-10-01</datumUzavreni><hodnotaVcetneDph>2500000</hodnotaVcetneDph></smlouva></zaznam>
 <zaznam><identifikator><idSmlouvy>112</idSmlouvy></identifikator><odkaz>x</odkaz><casZverejneni>2026-12-16T10:00:00</casZverejneni>
 <smlouva><subjekt><ico>00006947</ico></subjekt><predmet>Malá</predmet><hodnotaBezDph>5000</hodnotaBezDph></smlouva></zaznam>
 </dump>"""
@@ -82,6 +89,16 @@ def fake_sparql(endpoint, q, timeout=120):
     return [{"a": "https://opendata.eselpoint.gov.cz/esel-esb/eli/cz/sb/2026/250", "cit": "250/2026 Sb."}]
 
 
+class FakeSession:
+    def get(self, url, **kw):
+        ico = url.rstrip("/").rsplit("/", 1)[-1]
+        r = R(js={"datumVzniku": "2026-08-01" if ico == "99999999" else "1995-01-01"})
+        r.status_code = 200
+        return r
+
+
+common.session = FakeSession()
+
 for m in (common, desky, smlouvy, zakazky, zakony):
     if hasattr(m, "get"):
         m.get = fake_get
@@ -90,10 +107,19 @@ for m in (common, desky, smlouvy, zakazky, zakony):
 zakony.time.sleep = lambda s: None
 
 z = zakazky.nacti(CFG, OD)
-assert [x["titulek"] for x in z] == ["Munice", "Oprava mostu"], z
-assert z[0]["priznak"] == "pozor"
-s = smlouvy.nacti(CFG, OD, DO)
-assert len(s) == 1 and s[0]["urad"] == "Ministerstvo financí" and "150,0 mil" in s[0]["detail"], s
+assert [x["titulek"] for x in z] == ["Munice", "Dodatek IT", "Oprava mostu"], [x["titulek"] for x in z]
+assert z[0]["priznak"] == "pozor" and z[0]["proverit"]
+assert len(z[1]["proverit"]) == 2, z[1]  # změna závazku + nová firma
+assert "proverit" not in z[2]
+s = smlouvy.nacti(CFG, OD, DO, {})
+assert len(s) == 2 and s[0]["urad"] == "Ministerstvo financí" and "150,0 mil" in s[0]["detail"], s
+assert s[1]["jen_proverit"] and len(s[1]["proverit"]) == 2, s[1]  # pozdě zveřejněno + nová firma
+import run
+sek = [{"nazev": "Velké smlouvy", "polozky": s, "varovani": [], "chyba": None, "popis": ""},
+       {"nazev": "Veřejné zakázky", "polozky": z, "varovani": [], "chyba": None, "popis": ""}]
+kp = run.sestav_proverit(sek)
+assert len(kp["polozky"]) == 3 and len(sek[0]["polozky"]) == 1, (kp, sek[0])
+open("/tmp/test_proverit.html", "w").write(run.render([kp] + sek, OD, DO))
 v = zakony.vlada(CFG, OD)
 assert len(v) == 1 and v[0]["priznak"] == "pozor", v
 stav = {"esbirka_posledni_2026": 269}
@@ -102,4 +128,4 @@ assert len(n) == 1 and "270/2026" in n[0]["titulek"], n
 d, var = desky.nacti(CFG, OD, {})
 assert [x["titulek"] for x in d] == ["Vyhláška o něčem"], d
 print("Všechny offline testy prošly.")
-print(json.dumps(s, ensure_ascii=False, indent=1))
+print(json.dumps(kp["polozky"], ensure_ascii=False, indent=1))
