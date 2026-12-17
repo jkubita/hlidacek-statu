@@ -1,25 +1,39 @@
 {
  "od": "2026-12-16T13:18:57.057087+01:00",
- "do": "2026-12-17T18:25:10.509594+01:00",
+ "do": "2026-12-17T18:41:32.756444+01:00",
  "sekce": [
   {
    "nazev": "K prověření",
-   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel, zakázka bez uveřejnění.",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
    "polozky": [
     {
      "titulek": "Těchonín - objekt č. 2 - rozšíření technologie výroby a rozvodu medicinálních plynů ",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/8d8c68fa-96fd-45dd-9aee-da99db4c770e",
      "urad": "Ministerstvo obrany",
-     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: BLOCK CRS a.s.",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: BLOCK CRS a.s. · cena 16,7 mil. Kč",
      "cas": "2026-12-17T14:20:01+01:00",
      "priznak": null,
      "proverit": [
       "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
      ],
      "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Dynamický nákupní systém na dodávky informačních a komunikačních technologií",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6e3b4063-8452-45cb-9186-718cd4c01441",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · zakázka zrušena · DNS - Bližší popis v zadávacích podmínkách uveřejněných na profilu zadavatele · nabídek: 1",
+     "cas": "2026-12-17T08:00:21+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
     }
    ],
-   "varovani": [],
+   "varovani": [
+    "Registr dotací nedostupný (Error), pravidlo o dotacích dnes nekontrolováno."
+   ],
    "chyba": null
   },
   {
@@ -62,7 +76,7 @@
      "titulek": "Jan Bureš → Andrej Babiš: Vládne u nás stále vláda Andreje Babiše?",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na premiéra",
-     "detail": "přednesena, odpověď na místě · pořadí 1 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 1 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -70,7 +84,7 @@
      "titulek": "Michaela Moricová → Andrej Babiš: Je Česká republika READY na kybernetické útoky využívající umělou inteligenci?",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na premiéra",
-     "detail": "přednesena, odpověď na místě · pořadí 2 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 2 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -78,7 +92,7 @@
      "titulek": "Martin Kupka → Andrej Babiš: Kybernetické fiasko vlády Andreje Babiše",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na premiéra",
-     "detail": "přednesena, odpověď na místě · pořadí 3 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 3 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -86,7 +100,7 @@
      "titulek": "Marian Jurečka → Andrej Babiš: Kybernetický útok na státní správu a osobní odpovědnost předsedy vlády za kybernetickou bezpečnost",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na premiéra",
-     "detail": "přednesena, odpověď na místě · pořadí 4 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 4 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -94,7 +108,7 @@
      "titulek": "Václav Pláteník → Andrej Babiš: Kdo vlastně řídí zdravotnictví ve vaší vládě?",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na premiéra",
-     "detail": "přednesena, odpověď na místě · pořadí 5 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 5 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -102,7 +116,7 @@
      "titulek": "Jiří Vojáček → Andrej Babiš: komunikace s ICC",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na premiéra",
-     "detail": "přednesena, odpověď na místě · pořadí 6 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 6 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -110,7 +124,7 @@
      "titulek": "Hana Ančincová → Andrej Babiš: Superdávka v praxi: méně pomoci, více problémů",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na premiéra",
-     "detail": "přednesena, odpověď na místě · pořadí 7 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 7 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -118,7 +132,7 @@
      "titulek": "Jana Bačíková → Andrej Babiš: Odpovědnost předsedy vlády za postup státu při vymáhání dotací od holdingu Agrofert",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na premiéra",
-     "detail": "přednesena, odpověď na místě · pořadí 8 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 8 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -126,7 +140,7 @@
      "titulek": "Petr Bendl → Andrej Babiš: Transparentnost příjemců veřejných dotací",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p9",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 9 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 9 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -134,7 +148,7 @@
      "titulek": "Vendula Svobodová → Andrej Babiš: Došlo ke střetu zájmů v souvislosti se zahraniční cestou do Izraele?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p10",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 10 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 10 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -142,7 +156,7 @@
      "titulek": "Štěpán Slovák → Andrej Babiš: Jak to bude s porodnicemi",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p11",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 11 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 11 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -150,7 +164,7 @@
      "titulek": "Petr Hladík → Andrej Babiš: Opravdu se musíme na českou přírodu dívat přes volant?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p12",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 12 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 12 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -158,7 +172,7 @@
      "titulek": "Olga Richterová → Andrej Babiš: Nevyplácení rodičovských příspěvků a dalších státních plateb lidem",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p13",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 13 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 13 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -166,7 +180,7 @@
      "titulek": "Jakub Janda → Andrej Babiš: Opakované výpadky digitálních služeb státu a jejich dopad na výkon petičního práva",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p14",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 14 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 14 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -174,7 +188,7 @@
      "titulek": "Martin Šmída → Andrej Babiš: Střet zájmů a 412 milionů",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p15",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 15 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 15 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -182,7 +196,7 @@
      "titulek": "Zdeněk Hřib → Andrej Babiš: Jaký máte plán pro zajištění kybernetické bezpečnosti státních webů, služeb a informačních systémů?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p16",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 16 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 16 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -190,7 +204,7 @@
      "titulek": "Libor Turek → Andrej Babiš: Koncepce vzniku státní banky a hypotéky",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p17",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 17 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 17 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -198,7 +212,7 @@
      "titulek": "Martin Kupka → Andrej Babiš: Rozklad rozpočtové a zahraniční politiky",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p18",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 18 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 18 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -206,7 +220,7 @@
      "titulek": "Marian Jurečka → Andrej Babiš: Dostupnost sociálních služeb a osobní asistence po prvním roce vlády",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p19",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 19 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 19 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -214,7 +228,7 @@
      "titulek": "Olga Richterová → Andrej Babiš: Jak budete garantovat individuální a respektující péči o rodičky v porodnicích, do kterých se přesune větší počet porodů? Nejdřív péče, potom škrty.",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p20",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 20 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 20 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -222,7 +236,7 @@
      "titulek": "Jana Bačíková → Andrej Babiš: Kdo ponese odpovědnost za oslabování obranyschopnosti ČR a ztrátu důvěry spojenců v NATO",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p21",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 21 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 21 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -230,7 +244,7 @@
      "titulek": "Štěpán Slovák → Andrej Babiš: Sloučení VoZP a ZPMV",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p22",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 22 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 22 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -238,7 +252,7 @@
      "titulek": "Martin Kupka → Andrej Babiš: Stále nevyřešený střet zájmů Andreje Babiše",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p23",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 23 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 23 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -246,7 +260,7 @@
      "titulek": "Marian Jurečka → Andrej Babiš: Dostupnost vlastního bydlení a rostoucí náklady na hypotéky pro mladé rodiny",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p24",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 24 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 24 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -254,7 +268,7 @@
      "titulek": "Štěpán Slovák → Andrej Babiš: Transformace českého zdravotnictví a nemocniční sítě",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p25",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 25 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 25 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -262,7 +276,7 @@
      "titulek": "Marian Jurečka → Andrej Babiš: Výsledky prvního roku vlády v boji proti drahotě a skutečné dopady na rodinné rozpočty",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p26",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 26 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 26 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -270,7 +284,7 @@
      "titulek": "Štěpán Slovák → Andrej Babiš: Kdo je ministr zdravotnictví v ČR?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#p27",
      "urad": "Interpelace na premiéra",
-     "detail": "nepřednesena – zrušena · pořadí 27 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 27 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -278,7 +292,7 @@
      "titulek": "Ester Weimerová → Oto Klempíř: zástupci MK na jednáních ke změně financování ČT a ČRo",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 1 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 1 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -286,7 +300,7 @@
      "titulek": "Martin Baxa → Oto Klempíř: Odvolání Kateřiny Churtajevy z čela Národního institutu pro kulturu.",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 2 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 2 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -294,7 +308,7 @@
      "titulek": "Zdeněk Hřib → Alena Schillerová: Kdy se dočkáme levnějších hypoték?",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 3 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 3 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -302,7 +316,7 @@
      "titulek": "Jakub Janda → Robert Plaga: Omezení financování školních sportovních soutěží a dopadů na sportování dětí",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 4 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 4 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -310,7 +324,7 @@
      "titulek": "Jan Bureš → Igor Červený: Aktuální stav a výzvy v oblasti ochrany ovzduší v České republice",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 5 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 5 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -318,7 +332,7 @@
      "titulek": "Jakub Krainer → Lubomír Metnar: Zrušení zpráv o extremismu",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 6 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 6 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -326,7 +340,7 @@
      "titulek": "Petr Hladík → Igor Červený: Vědecká rada ministra",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 7 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 7 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -334,7 +348,7 @@
      "titulek": "Hana Ančincová → Aleš Juchelka: Superdávka v praxi: méně pomoci, více problémů",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 8 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 8 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -342,7 +356,7 @@
      "titulek": "Samuel Volpe → Lubomír Metnar: Stát selhal, kdo to odnese?",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 9 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 9 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -350,7 +364,7 @@
      "titulek": "Marek Výborný → Martin Šebestyán: Dopad zvýšení poplatků z podzemní vody na některé oblasti zemědělského a potravinářského sektoru",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 10 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 10 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -358,7 +372,7 @@
      "titulek": "Ivan Adamec → Karel Havlíček: Situace ohledně akceleračních zón v ČR",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 11 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 11 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -366,7 +380,7 @@
      "titulek": "Jana Krutáková → Igor Červený: Zrušení vědecké rady ministra",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 14 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 14 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -374,7 +388,7 @@
      "titulek": "Marian Jurečka → Aleš Juchelka: Superdávka do konce listopadu. Kolika domácnostem ještě chybí peníze na nájem?",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 15 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 15 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -382,7 +396,7 @@
      "titulek": "Tom Philipp → Adam Vojtěch: redukce sítě porodnic",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 17 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 17 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -390,7 +404,7 @@
      "titulek": "Václav Pláteník → Lubomír Metnar: Zneužití policie v Brumově-Býlnici?",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 18 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 18 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -398,7 +412,7 @@
      "titulek": "Petr Bendl → Martin Šebestyán: OLAF a 412 milionů Kč z Národního plánu obnovy",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 19 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 19 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -406,7 +420,7 @@
      "titulek": "Eliška Olšáková → Jeroným Tejc: Lobbistické stopy u novely stavebního zákona",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 20 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 20 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -414,7 +428,7 @@
      "titulek": "Lucie Bartošová → Robert Plaga: Vládní návrh zákona o registrech ve vzdělávání",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 21 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena – odpoví písemně do 30 dní · pořadí 21 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -422,7 +436,7 @@
      "titulek": "Vítězslav Schrek → Adam Vojtěch: Rušení porodnic na Vysočině",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 22 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 22 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -430,7 +444,7 @@
      "titulek": "Olga Richterová → Adam Vojtěch: Jak budete garantovat individuální a respektující péči o rodičky v porodnicích, do kterých se přesune větší počet porodů? Nejdřív péče, potom škrty.",
      "odkaz": "https://www.psp.cz/eknih/2025ps/stenprot/037schuz/37-10.html#q1315",
      "urad": "Interpelace na člena vlády",
-     "detail": "přednesena, odpověď na místě · pořadí 26 · 37. schůze, 17. 12. · text ve stenozáznamu dne",
+     "detail": "přednesena, odpověď na místě · pořadí 26 · 37. schůze · text ve stenozáznamu dne",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -438,7 +452,7 @@
      "titulek": "Štěpán Slovák → Adam Vojtěch: Jak to bude s porodnicemi?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m12",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 12 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 12 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -446,7 +460,7 @@
      "titulek": "Benjamin Činčila → Karel Havlíček: Moderní trh práce",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m13",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 13 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 13 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -454,7 +468,7 @@
      "titulek": "Zdena Kašparová → Robert Plaga: Zajištění bezpečnosti výchovných ústavů",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m16",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 16 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 16 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -462,7 +476,7 @@
      "titulek": "Jana Černochová → Jaromír Zůna: Situace na ministerstvu obrany",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m23",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 23 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 23 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -470,7 +484,7 @@
      "titulek": "Barbora Pipášová → Aleš Juchelka: Superdávka ničí lidské životy. Co s tím, pane ministře, budete dělat?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m24",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 24 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 24 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -478,7 +492,7 @@
      "titulek": "Jana Bačíková → Martin Šebestyán: Zdanění zemědělské půdy: ochrana zemědělců, nebo výhoda pro agroholdingy?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m25",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 25 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 25 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -486,7 +500,7 @@
      "titulek": "Marian Jurečka → Aleš Juchelka: Fungování superdávky, její dopady na domácnosti a pokračování digitalizace agend MPSV",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m27",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 27 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 27 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -494,7 +508,7 @@
      "titulek": "Martin Baxa → Ivan Bednárik: Zajištění státem hrazené dálkové železniční dopravy v západních Čechách",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m28",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 28 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 28 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -502,7 +516,7 @@
      "titulek": "Petr Hladík → Igor Červený: Emisní povolenky",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m29",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 29 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 29 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -510,7 +524,7 @@
      "titulek": "Lucie Bartošová → Oto Klempíř: Budoucnost SFA",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m30",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 30 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 30 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -518,7 +532,7 @@
      "titulek": "Olga Richterová → Aleš Juchelka: Nevyplácení rodičovského příspěvku, nemocenské a superdávky vyhání lidi na ulici a před Vánoci nasvěcuje, že nezvládáte péči o lidi, kteří jsou na vás odkázaní",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m31",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 31 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 31 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -526,7 +540,7 @@
      "titulek": "Ester Weimerová → Adam Vojtěch: změny ve vzdělávání klinických psychologů",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m32",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 32 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 32 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -534,7 +548,7 @@
      "titulek": "Jana Bačíková → Martin Šebestyán: Postup Ministerstva zemědělství při vymáhání neoprávněně vyplacených dotací společnostem holdingu Agrofert",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m33",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 33 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 33 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -542,7 +556,7 @@
      "titulek": "Hana Ančincová → Aleš Juchelka: Konec ústavní péče o lidi se zdravotním postižením a rozvoj komunitních služeb",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m34",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 34 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 34 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -550,7 +564,7 @@
      "titulek": "Zdena Kašparová → Igor Červený: Zmatky na Ministerstvu životního prostředí",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m35",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 35 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – vzata zpět nebo propadla · pořadí 35 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -558,7 +572,7 @@
      "titulek": "Marek Výborný → Jeroným Tejc: Politický bič na justici",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m36",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 36 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 36 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -566,7 +580,7 @@
      "titulek": "Štěpán Slovák → Adam Vojtěch: Sloučení VoZP a ZPMV",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m37",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 37 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 37 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -574,7 +588,7 @@
      "titulek": "Petr Bendl → Igor Červený: Nevyplacené náhrady újmy za omezení hospodaření",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m38",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 38 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 38 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -582,7 +596,7 @@
      "titulek": "Jana Černochová → Jaromír Zůna: Aktuální situace na MO",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m39",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 39 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 39 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -590,7 +604,7 @@
      "titulek": "Václav Pláteník → Lubomír Metnar: Prověříte to? (Brumov-Býlnice)",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m40",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 40 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 40 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -598,7 +612,7 @@
      "titulek": "Jana Černochová → Jaromír Zůna: K aktuálním otázkám obrany",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m41",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 41 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 41 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -606,7 +620,7 @@
      "titulek": "Ester Weimerová → Adam Vojtěch: regulace reklamy na alkohol",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m42",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 42 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 42 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -614,7 +628,7 @@
      "titulek": "Olga Richterová → Alena Schillerová: 61 tisíc lidí čekalo na nemocenské dávky za listopad kvůli nedostatku peněz ve státním rozpočtu? Kdy budou všem dávky skutečně vyplaceny?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m43",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 43 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 43 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -622,7 +636,7 @@
      "titulek": "Václav Pláteník → Aleš Juchelka: RILSA - pečující děti",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m44",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 44 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 44 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -630,7 +644,7 @@
      "titulek": "Lucie Bartošová → Oto Klempíř: Budoucnost mediální legislativy",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m45",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 45 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 45 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -638,7 +652,7 @@
      "titulek": "Hana Ančincová → Aleš Juchelka: Nedostatek pracovníků v sociálních službách",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m46",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 46 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 46 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -646,7 +660,7 @@
      "titulek": "Petr Hladík → Igor Červený: SFŽP",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m47",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 47 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 47 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -654,7 +668,7 @@
      "titulek": "Marian Jurečka → Aleš Juchelka: Financování sociálních služeb v letech 2027–2029 a prostředky na rozšiřování jejich kapacit",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m48",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 48 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 48 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -662,7 +676,7 @@
      "titulek": "Martin Baxa → Oto Klempíř: Budoucí vývoj příspěvku MK pro NG a aktuální situace v přípravě projektu depozitáře NG v Jinonicích",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m49",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 49 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 49 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -670,7 +684,7 @@
      "titulek": "Marek Výborný → Robert Plaga: Financování dostavby tělocvičny DDŠ v Kostelci nad Orlicí",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m50",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 50 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 50 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -678,7 +692,7 @@
      "titulek": "Štěpán Slovák → Adam Vojtěch: Transformace českého zdravotnictví a nemocniční sítě",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m51",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 51 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 51 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -686,7 +700,7 @@
      "titulek": "Václav Pláteník → Aleš Juchelka: pečující děti RILSA",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m52",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 52 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 52 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -694,7 +708,7 @@
      "titulek": "Jana Černochová → Jaromír Zůna: K fungování rezortu obrany",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m53",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 53 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 53 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -702,7 +716,7 @@
      "titulek": "Marek Výborný → Igor Červený: Stává se protierozní vyhláška vyprázdněným dokumentem?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m54",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 54 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 54 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -710,7 +724,7 @@
      "titulek": "Marian Jurečka → Aleš Juchelka: Zajištění péče o ohrožené děti, pokračování transformace systému a podpora náhradní rodinné péče",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m55",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 55 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 55 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -718,7 +732,7 @@
      "titulek": "Lucie Bartošová → Oto Klempíř: Proč pohrdáte koalicí a výborem pro média a kulturu?",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m56",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 56 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 56 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -726,7 +740,7 @@
      "titulek": "Marek Výborný → Oto Klempíř: Když ti před Babišem dojde důvěra",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m57",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 57 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 57 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -734,7 +748,7 @@
      "titulek": "Marian Jurečka → Alena Schillerová: Efektivita vymáhání pohledávek státu, náklady na jejich vymáhání a objem nevymahatelných pohledávek",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m58",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 58 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 58 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -742,7 +756,7 @@
      "titulek": "Václav Pláteník → Aleš Juchelka: příspěvek na péči - soudy",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m59",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 59 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 59 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -750,7 +764,7 @@
      "titulek": "Marian Jurečka → Alena Schillerová: Konkrétní opatření ke konsolidaci veřejných financí v letech 2027 a 2028 a plnění zákonných rozpočtových pravidel",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m60",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 60 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 60 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -758,7 +772,7 @@
      "titulek": "Václav Pláteník → Adam Vojtěch: Nařízení SOHO",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m61",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 61 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 61 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -766,7 +780,7 @@
      "titulek": "Václav Pláteník → Adam Vojtěch: transformace hygienické služby",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m62",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 62 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 62 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -774,7 +788,7 @@
      "titulek": "Marian Jurečka → Karel Havlíček: Riziko vyčerpání zásobníků zemního plynu v únoru 2027 a reálné možnosti zajištění dodávek dovozem",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m63",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 63 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 63 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -782,7 +796,7 @@
      "titulek": "Marian Jurečka → Karel Havlíček: Odstranění legislativních a administrativních překážek pro instalaci a provoz balkonových fotovoltaických elektráren.",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m64",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 64 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 64 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -790,7 +804,7 @@
      "titulek": "Václav Pláteník → Adam Vojtěch: plán legislativních prací vlády",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m65",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 65 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 65 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -798,7 +812,7 @@
      "titulek": "Václav Pláteník → Adam Vojtěch: investiční komise MZD",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m66",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 66 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 66 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -806,7 +820,7 @@
      "titulek": "Marian Jurečka → Oto Klempíř: Příprava nového modelu financování České televize a Českého rozhlasu premiérem a ministryní financí a role ministra kultury",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m67",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 67 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 67 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -814,7 +828,7 @@
      "titulek": "Václav Pláteník → Adam Vojtěch: evropský rozpočet - zdravotnictví",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m68",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 68 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 68 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -822,7 +836,7 @@
      "titulek": "Marian Jurečka → Oto Klempíř: Garance nezávislosti, dlouhodobého financování a zachování regionálního vysílání veřejnoprávních médií",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m69",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 69 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 69 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -830,7 +844,7 @@
      "titulek": "Václav Pláteník → Adam Vojtěch: strategie pro elektronizaci zdravotnictvi a akcni plany",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m70",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 70 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 70 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -838,7 +852,7 @@
      "titulek": "Marian Jurečka → Boris Šťastný: Skutečné dopady navýšení dotací programu Můj klub 2027 na finanční dostupnost sportu pro rodiny s dětmi",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m71",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 71 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 71 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -846,7 +860,7 @@
      "titulek": "Marian Jurečka → Boris Šťastný: Podpora pohybových aktivit seniorů, prevence ztráty soběstačnosti a snižování budoucích nákladů na zdravotní a sociální péči",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m72",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 72 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 72 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -854,7 +868,7 @@
      "titulek": "Marian Jurečka → Jaromír Zůna: Plnění závazků České republiky v oblasti obranných výdajů vůči NATO v letech 2027 a 2028",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m73",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 73 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 73 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -862,7 +876,7 @@
      "titulek": "Marian Jurečka → Jaromír Zůna: Bezpečnostní prověrky náměstků ministra obrany, jejich aktuální stav a podmínky přístupu k utajovaným informacím",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m74",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 74 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 74 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -870,7 +884,7 @@
      "titulek": "Marian Jurečka → Jeroným Tejc: Důvody neprojednání novely trestního řádu, sněmovního tisku 355, celou Legislativní radou vlády a vypořádání odborných připomínek",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m75",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 75 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 75 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     },
@@ -878,7 +892,7 @@
      "titulek": "Marian Jurečka → Jeroným Tejc: Dopady novely trestního řádu na probíhající trestní řízení včetně kauzy Čapí hnízdo a možnost jejich vyloučení přechodným ustanovením",
      "odkaz": "https://www.psp.cz/sqw/interp.sqw?o=10&s=37&dx=20261217#m76",
      "urad": "Interpelace na člena vlády",
-     "detail": "nepřednesena – zrušena · pořadí 76 · 37. schůze, 17. 12.",
+     "detail": "nepřednesena – zrušena · pořadí 76 · 37. schůze",
      "cas": "2026-12-17",
      "priznak": null
     }
@@ -942,11 +956,22 @@
      "titulek": "Těchonín - objekt č. 2 - rozšíření technologie výroby a rozvodu medicinálních plynů ",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/8d8c68fa-96fd-45dd-9aee-da99db4c770e",
      "urad": "Ministerstvo obrany",
-     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: BLOCK CRS a.s.",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: BLOCK CRS a.s. · cena 16,7 mil. Kč",
      "cas": "2026-12-17T14:20:01+01:00",
      "priznak": null,
      "proverit": [
       "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Dynamický nákupní systém na dodávky informačních a komunikačních technologií",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6e3b4063-8452-45cb-9186-718cd4c01441",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · zakázka zrušena · DNS - Bližší popis v zadávacích podmínkách uveřejněných na profilu zadavatele · nabídek: 1",
+     "cas": "2026-12-17T08:00:21+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
      ]
     },
     {
@@ -969,7 +994,7 @@
      "titulek": "Spotřební materiál pro bezpilotní prostředky",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/b29fe913-e2d0-40dc-8644-00a3dc7243d7",
      "urad": "Ministerstvo obrany",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: IMS INVEST s.r.o.",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: IMS INVEST s.r.o. · Bližší popis v zadávacích podmínkách uveřejněných na profilu zadavatele · nabídek: 4 · cena 896 400 Kč",
      "cas": "2026-12-17T08:02:01+01:00",
      "priznak": null
     },
@@ -977,7 +1002,7 @@
      "titulek": "Komponenty pro vývoj UAV",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/15a72f1c-7e87-4818-8740-86959c5658e1",
      "urad": "Ministerstvo obrany",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: IMS INVEST s.r.o.",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: IMS INVEST s.r.o. · Bližší popis v zadávacích podmínkách uveřejněných na profilu zadavatele · nabídek: 3 · cena 902 700 Kč",
      "cas": "2026-12-17T08:01:37+01:00",
      "priznak": null
     },
@@ -985,7 +1010,7 @@
      "titulek": "Materiál pro UAS",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c9f3a343-70b9-4f8f-be01-6a007ea1ce0d",
      "urad": "Ministerstvo obrany",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: IMS INVEST s.r.o.",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: IMS INVEST s.r.o. · Bližší popis v zadávacích podmínkách uveřejněných na profilu zadavatele · nabídek: 4 · cena 1,5 mil. Kč",
      "cas": "2026-12-17T08:00:33+01:00",
      "priznak": null
     },
@@ -993,16 +1018,8 @@
      "titulek": "Kombinéza 2012 pro VP",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/a5142bfe-2014-4f21-869b-88a56db34e9a",
      "urad": "Ministerstvo obrany",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Koutný spol. s r.o.",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Koutný spol. s r.o. · nabídek: 2 · cena 4,0 mil. Kč",
      "cas": "2026-12-17T08:00:28+01:00",
-     "priznak": null
-    },
-    {
-     "titulek": "Dynamický nákupní systém na dodávky informačních a komunikačních technologií",
-     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6e3b4063-8452-45cb-9186-718cd4c01441",
-     "urad": "Ministerstvo obrany",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · zakázka zrušena",
-     "cas": "2026-12-17T08:00:21+01:00",
      "priznak": null
     },
     {
@@ -1017,7 +1034,7 @@
      "titulek": "(DE-64-M) IT delivery III",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/02a67623-281c-4460-8bce-dd8e3de08f52",
      "urad": "Ministerstvo práce a sociálních věcí",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Principal engineering s.r.o.",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Principal engineering s.r.o. · nabídek: 3 · cena 1,5 mil. Kč",
      "cas": "2026-12-17T08:01:09+01:00",
      "priznak": null
     },
@@ -1025,7 +1042,7 @@
      "titulek": "Rekonstrukce toalet MPSV – Na Poříčním právu 1 a Podskalská 19",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/03ce7ab7-ed1d-4eb8-a377-598528ac0158",
      "urad": "Ministerstvo práce a sociálních věcí",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Konstruktis Praha, spol. s r.o.",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Konstruktis Praha, spol. s r.o. · V souladu se ZZVZ - podlimitní režim. · nabídek: 15 · cena 28,3 mil. Kč",
      "cas": "2026-12-17T08:00:15+01:00",
      "priznak": null
     },
@@ -1033,7 +1050,7 @@
      "titulek": "Rámcová dohoda – Orientační testy na detekci omamných a psychotropních látek ze slin a potu ",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/05acb69e-4d4b-4c78-ab25-172b020345b4",
      "urad": "Ministerstvo vnitra",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka - testy OPL · zakázka zrušena",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka - testy OPL · zakázka zrušena · nabídek: 6",
      "cas": "2026-12-17T08:01:00+01:00",
      "priznak": null
     },
@@ -1049,7 +1066,7 @@
      "titulek": "Rekvalifikační kurzy pro Plzeňský kraj VIII.",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/b1ed197c-5396-464b-a629-f7267d5aeaed",
      "urad": "Úřad práce ČR",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Grafia, společnost s ručením omezeným, POE EDUCO, spol. s r. o.",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Grafia, společnost s ručením omezeným, POE EDUCO, spol. s r. o. · nabídek: 3, 3, 5, 5, 6, 5 · cena 44 184 Kč",
      "cas": "2026-12-17T08:01:40+01:00",
      "priznak": null
     }
