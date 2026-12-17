@@ -9,7 +9,7 @@ import sys
 import traceback
 from pathlib import Path
 
-from hlidka import desky, interpelace, nku, smlouvy, zakazky, zakony
+from hlidka import desky, dotace, interpelace, nku, smlouvy, zakazky, zakony
 from hlidka.common import PRAHA, session
 
 KOREN = Path(__file__).parent
@@ -102,10 +102,12 @@ def sestav_proverit(sekce: list[dict]) -> dict:
                 zustava.append(p)
         s["polozky"] = zustava
     polozky.sort(key=lambda x: -len(x["proverit"]))
+    varovani = [dotace.chyba] if dotace.chyba else []
     return {"nazev": "K prověření",
             "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: "
-                     "pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel, zakázka bez uveřejnění.",
-            "polozky": polozky, "varovani": [], "chyba": None}
+                     "zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, "
+                     "pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+            "polozky": polozky, "varovani": varovani, "chyba": None}
 
 
 # ---------- výstup ----------

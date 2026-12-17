@@ -14,7 +14,8 @@ Každou noc projde otevřená data státu a ráno pošle přehled toho, co úst�
 - **Úřední desky** – nové dokumenty na deskách hlídaných úřadů (OFN Úřední desky, nalezené přes NKOD)
 
 **K prověření** – automaticky označené položky (neznamená pochybení, jen důvod podívat se blíž):
-  smlouva zveřejněná víc než 30 dní po uzavření, dodatek / změna závazku ze smlouvy, dodavatel založený méně
+  zakázka bez soutěže (jednací řízení bez uveřejnění) nebo s jedinou nabídkou, dodavatel, který zároveň
+  dostal dotace (Registr dotací MF, index v `cache/`, obnovuje se jednou za 30 dní), smlouva zveřejněná víc než 30 dní po uzavření, dodatek / změna závazku ze smlouvy, dodavatel založený méně
   než 12 měsíců před smlouvou či zakázkou (ARES), zakázka zadaná bez uveřejnění. Pro tuto rubriku se sledují
   smlouvy už od 1 mil. Kč. Prahy jsou v `config.json` → `proverit`.
 

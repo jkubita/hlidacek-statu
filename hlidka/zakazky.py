@@ -3,9 +3,55 @@ from __future__ import annotations
 
 import datetime as dt
 
-from .common import PRAHA, get, item, nova_firma, parse_dt
+from . import dotace
+from .common import PRAHA, get, item, kc, nova_firma, parse_dt
 
 PODEZRELE = ("průhlednosti", "bez uveřejnění", "bez předchozího uveřejnění")
+API = "https://api.vvz.nipez.cz/api/submissions/children/search"
+HLAVICKY = {"Accept": "application/json", "Origin": "https://vvz.nipez.cz", "Referer": "https://vvz.nipez.cz/"}
+
+
+def _projdi(o, klic):
+    """Najde všechny hodnoty pod klíčem `klic` kdekoli ve vnořeném JSON (formuláře eForms)."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == klic:
+                yield v
+            yield from _projdi(v, klic)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _projdi(v, klic)
+
+
+def detail_formulare(id_: str, druh: str) -> dict:
+    """Druh řízení, počet nabídek a cena z plného formuláře (eForms). Prázdné, když nejde načíst."""
+    try:
+        r = get(API, params={"submission": id_, "form": f"vvz2-oznameni-{druh}"}, headers=HLAVICKY,
+                timeout=45, tries=2)
+        data = r.json()
+        root = data[0]["data"]["ND-Root"] if data else {}
+    except Exception:  # noqa: BLE001
+        return {}
+    out = {"druh_kod": next(_projdi(root, "BT-105-Procedure"), None),
+           "druh_text": next(_projdi(root, "BT-88-Procedure"), None)}
+    nabidky = []
+    for podani in _projdi(root, "ND-ReceivedSubmissions"):
+        for x in podani if isinstance(podani, list) else [podani]:
+            if isinstance(x, dict) and x.get("BT-760-LotResult") == "tenders":
+                try:
+                    nabidky.append(int(x.get("BT-759-LotResult")))
+                except (TypeError, ValueError):
+                    pass
+    out["nabidky"] = nabidky
+    ceny = []
+    for v in _projdi(root, "BT-720-Tender"):
+        try:
+            if isinstance(v, dict) and v.get("_currencyID", "CZK") == "CZK":
+                ceny.append(float(v["_value"]))
+        except (KeyError, TypeError, ValueError):
+            pass
+    out["cena"] = sum(ceny) if ceny else None
+    return out
 
 
 def nacti(cfg: dict, od: dt.datetime, stav: dict | None = None) -> list[dict]:
@@ -47,6 +93,26 @@ def nacti(cfg: dict, od: dt.datetime, stav: dict | None = None) -> list[dict]:
             duvody = []
             if priznak:
                 duvody.append("zakázka zadaná bez předchozího uveřejnění (oznámení o dobrovolné průhlednosti)")
+            det = detail_formulare(f.get("id"), d.get("druhFormulare") or "") if d.get("druhFormulare") else {}
+            druh_text = (det.get("druh_text") or "").strip()
+            if det.get("druh_kod") == "neg-wo-call" or "bez uveřejnění" in druh_text.lower():
+                if not priznak:
+                    duvody.append(f"zakázka bez soutěže: {druh_text or 'jednací řízení bez uveřejnění'}")
+                priznak = "pozor"
+            if det.get("nabidky") and min(det["nabidky"]) == 1:
+                duvody.append("přišla jediná nabídka – soutěž fakticky neproběhla")
+            if druh_text:
+                detail += f" · {druh_text}"
+            if det.get("nabidky"):
+                detail += f" · nabídek: {', '.join(str(n) for n in det['nabidky'])}"
+            if det.get("cena"):
+                detail += f" · cena {kc(det['cena'])}"
+            ico_uradu = (zad[0].get("ico") or "").zfill(8)
+            for dod in d.get("dodavatele") or []:
+                if dod.get("ico"):
+                    duv = dotace.duvod(cfg, dod["ico"], dod.get("nazev", ""), ico_uradu)
+                    if duv:
+                        duvody.append(duv)
             if "změně závazku" in nazev_form.lower() or "změna závazku" in nazev_form.lower():
                 duvody.append("změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč")
             for dod in d.get("dodavatele") or []:

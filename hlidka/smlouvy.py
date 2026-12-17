@@ -10,6 +10,7 @@ import re
 import tempfile
 import xml.etree.ElementTree as ET
 
+from . import dotace
 from .common import PRAHA, get, item, kc, nova_firma, parse_dt
 
 
@@ -126,9 +127,12 @@ def nacti(cfg: dict, od: dt.datetime, do: dt.datetime, stav: dict | None = None)
                     if zpozdeni > pr.get("pozde_zverejneno_dni", 30):
                         duvody.append(f"zveřejněno {zpozdeni} dní po uzavření (zákon o registru smluv: do 30 dní, "
                                       "jinak hrozí zrušení smlouvy)")
-                for _, ico_p in protistrany:
+                for nazev_p, ico_p in protistrany:
                     if ico_p:
                         d = nova_firma(ico_p, (d_uzavreni or kdy).date(), stav, pr.get("nova_firma_mesicu", 12))
+                        if d:
+                            duvody.append(d)
+                        d = dotace.duvod(cfg, ico_p, nazev_p, hlidany)
                         if d:
                             duvody.append(d)
                 if hodnota < prah and not duvody:

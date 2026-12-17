@@ -3,7 +3,7 @@ import datetime as dt
 import io
 import json
 
-from hlidka import common, desky, smlouvy, zakazky, zakony
+from hlidka import common, desky, dotace, smlouvy, zakazky, zakony
 from hlidka.common import PRAHA
 
 CFG = json.load(open("config.json", encoding="utf-8"))
@@ -25,7 +25,7 @@ class R:
 
 
 VVZ = [
-    {"id": "a1", "data": {"zadavatele": [{"ico": "66003008", "nazev": "MD"}], "dodavatele": [{"nazev": "Firma s.r.o."}],
+    {"id": "a1", "data": {"zadavatele": [{"ico": "66003008", "nazev": "MD"}], "dodavatele": [{"nazev": "Firma s.r.o.", "ico": "11111111"}], "druhFormulare": "29",
                           "nazevZakazky": "Oprava mostu", "datumUverejneniVvz": "2026-12-17T01:00:01+01:00",
                           "uzivatelskyNazevFormulare": "29 Oznámení o výsledku zadávacího řízení"}},
     {"id": "a2", "data": {"zadavatele": [{"ico": "00290599", "nazev": "Obec"}], "nazevZakazky": "Obecní",
@@ -66,7 +66,16 @@ DESKA = {"informace": [
 ]}
 
 
+EFORMS = [{"data": {"ND-Root": {
+    "ND-ProcedureTenderingProcess": {"BT-88-Procedure": "Jednací řízení bez uveřejnění", "BT-105-Procedure": "neg-wo-call"},
+    "ND-RootExtension": {"ND-NoticeResult": {
+        "ND-LotResult": [{"ND-ReceivedSubmissions": [{"BT-759-LotResult": "1", "BT-760-LotResult": "tenders"}]}],
+        "ND-LotTender": [{"BT-720-Tender": {"_value": 12500000, "_currencyID": "CZK"}}]}}}}}]
+
+
 def fake_get(url, **kw):
+    if "children" in url:
+        return R(js=EFORMS if kw["params"]["submission"] == "a1" else [])
     if "vvz" in url:
         return R(js=VVZ if kw["params"]["page"] == 1 else [])
     if url.endswith("index.xml"):
@@ -105,12 +114,17 @@ for m in (common, desky, smlouvy, zakazky, zakony):
     if hasattr(m, "sparql"):
         m.sparql = fake_sparql
 zakony.time.sleep = lambda s: None
+dotace._index = {"11111111": {"c": 30_000_000, "p": {"66003008": ["Ministerstvo dopravy", 20_000_000, 3],
+                                                     "00006947": ["Ministerstvo financí", 10_000_000, 1]}}}
 
 z = zakazky.nacti(CFG, OD)
-assert [x["titulek"] for x in z] == ["Munice", "Dodatek IT", "Oprava mostu"], [x["titulek"] for x in z]
-assert z[0]["priznak"] == "pozor" and z[0]["proverit"]
-assert len(z[1]["proverit"]) == 2, z[1]  # změna závazku + nová firma
-assert "proverit" not in z[2]
+tit = [x["titulek"] for x in z]
+assert set(tit) == {"Munice", "Dodatek IT", "Oprava mostu"}, tit
+most = next(x for x in z if x["titulek"] == "Oprava mostu")
+assert most["priznak"] == "pozor" and len(most["proverit"]) == 3, most  # JŘBU + jediná nabídka + dotace
+assert "stejného úřadu 20,0 mil" in most["proverit"][2] and "cena 12,5 mil" in most["detail"], most
+dod = next(x for x in z if x["titulek"] == "Dodatek IT")
+assert len(dod["proverit"]) == 2, dod  # změna závazku + nová firma
 s = smlouvy.nacti(CFG, OD, DO, {})
 assert len(s) == 2 and s[0]["urad"] == "Ministerstvo financí" and "150,0 mil" in s[0]["detail"], s
 assert s[1]["jen_proverit"] and len(s[1]["proverit"]) == 2, s[1]  # pozdě zveřejněno + nová firma
@@ -118,7 +132,7 @@ import run
 sek = [{"nazev": "Velké smlouvy", "polozky": s, "varovani": [], "chyba": None, "popis": ""},
        {"nazev": "Veřejné zakázky", "polozky": z, "varovani": [], "chyba": None, "popis": ""}]
 kp = run.sestav_proverit(sek)
-assert len(kp["polozky"]) == 3 and len(sek[0]["polozky"]) == 1, (kp, sek[0])
+assert len(kp["polozky"]) == 4 and len(sek[0]["polozky"]) == 1, (kp, sek[0])
 open("/tmp/test_proverit.html", "w").write(run.render([kp] + sek, OD, DO))
 v = zakony.vlada(CFG, OD)
 assert len(v) == 1 and v[0]["priznak"] == "pozor", v
