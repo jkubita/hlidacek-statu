@@ -10,6 +10,8 @@ import datetime as dt
 import gzip
 import io
 import json
+import sys
+import traceback
 import tempfile
 import zipfile
 from pathlib import Path
@@ -17,6 +19,8 @@ from pathlib import Path
 from .common import PRAHA, get, kc
 
 CACHE = Path(__file__).resolve().parent.parent / "cache" / "dotace_index.json.gz"
+csv.field_size_limit(sys.maxsize)  # některé popisy projektů jsou velmi dlouhé
+
 URL = "https://monitor.statnipokladna.gov.cz/data/extrakty/csv/RED/{rok}_12_Data_RED.zip"
 
 # sloupce CSV (pořadí podle hlavičky souboru)
@@ -99,6 +103,7 @@ def index(cfg: dict) -> dict:
             ensure_ascii=False, separators=(",", ":")).encode()))
         _index = prijemci
     except Exception as e:  # noqa: BLE001
+        traceback.print_exc()
         chyba = f"Registr dotací nedostupný ({type(e).__name__}), pravidlo o dotacích dnes nekontrolováno."
         if CACHE.exists():  # radši starý index než žádný
             try:
