@@ -184,6 +184,33 @@ def uloz_web(sekce, od, do) -> None:
     data.mkdir(exist_ok=True)
     (data / f"{dnes}.json").write_text(json.dumps({"od": od.isoformat(), "do": do.isoformat(), "sekce": sekce},
                                                   ensure_ascii=False, indent=1), encoding="utf-8")
+    export_pro_moduly()
+
+
+def export_pro_moduly(dni: int = 7) -> None:
+    """docs/data/posledni-dny.json: ploché položky za posledních N dní pro Modul pro zprávy a Modul pro glosy."""
+    cil = KOREN / "docs" / "data"
+    cil.mkdir(parents=True, exist_ok=True)
+    soubory = sorted((KOREN / "data").glob("20*.json"), reverse=True)[:dni]
+    polozky, videno = [], set()
+    for f in soubory:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for s in d.get("sekce", []):
+            for p in s.get("polozky", []):
+                klic = (p.get("odkaz"), p.get("titulek"))
+                if klic in videno:
+                    continue
+                videno.add(klic)
+                polozky.append({"den": f.stem, "sekce": s["nazev"], **p})
+    (cil / "posledni-dny.json").write_text(json.dumps({
+        "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních "
+                 f"{dni} dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), "
+                 "'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, "
+                 "nove = nově vyhlášený předpis.",
+        "vygenerovano": dt.datetime.now(PRAHA).isoformat(timespec="minutes"),
+        "pocet": len(polozky),
+        "polozky": polozky,
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def posli_email(sekce, od, do) -> None:
