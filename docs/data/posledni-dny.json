@@ -1,6 +1,6 @@
 {
  "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních 7 dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), 'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, nove = nově vyhlášený předpis. Sekce 'K prověření' = položky, které splnily automatická pravidla; 'proverit' = důvody, 'zdroj' = původní rubrika. Označení neznamená pochybení.",
- "vygenerovano": "2026-12-17T18:42+01:00",
+ "vygenerovano": "2026-12-17T18:44+01:00",
  "pocet": 121,
  "polozky": [
   {
@@ -28,6 +28,20 @@
    "priznak": null,
    "proverit": [
     "přišla jediná nabídka – soutěž fakticky neproběhla"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-17",
+   "sekce": "K prověření",
+   "titulek": "(DE-64-M) IT delivery III",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/02a67623-281c-4460-8bce-dd8e3de08f52",
+   "urad": "Ministerstvo práce a sociálních věcí",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Principal engineering s.r.o. · nabídek: 3 · cena 1,5 mil. Kč",
+   "cas": "2026-12-17T08:01:09+01:00",
+   "priznak": null,
+   "proverit": [
+    "dodavatel Principal engineering s.r.o. (IČO 26775794) zároveň dostal dotace za 16,0 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (16,0 mil. Kč)"
    ],
    "zdroj": "Věstník veřejných zakázek"
   },
@@ -1169,16 +1183,6 @@
    "urad": "Ministerstvo práce a sociálních věcí",
    "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
    "cas": "2026-12-17T08:01:54+01:00",
-   "priznak": null
-  },
-  {
-   "den": "2026-12-17",
-   "sekce": "Veřejné zakázky",
-   "titulek": "(DE-64-M) IT delivery III",
-   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/02a67623-281c-4460-8bce-dd8e3de08f52",
-   "urad": "Ministerstvo práce a sociálních věcí",
-   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Principal engineering s.r.o. · nabídek: 3 · cena 1,5 mil. Kč",
-   "cas": "2026-12-17T08:01:09+01:00",
    "priznak": null
   },
   {

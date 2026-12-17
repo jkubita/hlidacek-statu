@@ -1,6 +1,6 @@
 {
  "od": "2026-12-16T13:18:57.057087+01:00",
- "do": "2026-12-17T18:41:32.756444+01:00",
+ "do": "2026-12-17T18:43:43.236556+01:00",
  "sekce": [
   {
    "nazev": "K prověření",
@@ -27,6 +27,18 @@
      "priznak": null,
      "proverit": [
       "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "(DE-64-M) IT delivery III",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/02a67623-281c-4460-8bce-dd8e3de08f52",
+     "urad": "Ministerstvo práce a sociálních věcí",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Principal engineering s.r.o. · nabídek: 3 · cena 1,5 mil. Kč",
+     "cas": "2026-12-17T08:01:09+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel Principal engineering s.r.o. (IČO 26775794) zároveň dostal dotace za 16,0 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (16,0 mil. Kč)"
      ],
      "zdroj": "Věstník veřejných zakázek"
     }
@@ -975,6 +987,17 @@
      ]
     },
     {
+     "titulek": "(DE-64-M) IT delivery III",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/02a67623-281c-4460-8bce-dd8e3de08f52",
+     "urad": "Ministerstvo práce a sociálních věcí",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Principal engineering s.r.o. · nabídek: 3 · cena 1,5 mil. Kč",
+     "cas": "2026-12-17T08:01:09+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel Principal engineering s.r.o. (IČO 26775794) zároveň dostal dotace za 16,0 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (16,0 mil. Kč)"
+     ]
+    },
+    {
      "titulek": "TŘINECKÉ ŽELEZÁRNY, a.s. – sanace koryta řeky Líštnice",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/572c5413-8bf4-4c8c-b953-2ba38678091e",
      "urad": "Ministerstvo financí",
@@ -1028,14 +1051,6 @@
      "urad": "Ministerstvo práce a sociálních věcí",
      "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
      "cas": "2026-12-17T08:01:54+01:00",
-     "priznak": null
-    },
-    {
-     "titulek": "(DE-64-M) IT delivery III",
-     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/02a67623-281c-4460-8bce-dd8e3de08f52",
-     "urad": "Ministerstvo práce a sociálních věcí",
-     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Principal engineering s.r.o. · nabídek: 3 · cena 1,5 mil. Kč",
-     "cas": "2026-12-17T08:01:09+01:00",
      "priznak": null
     },
     {
