@@ -240,7 +240,7 @@ def sloucit_se_dnem(sekce, od, do):
             continue
         klice = {(p.get("odkaz"), p.get("titulek")) for p in s["polozky"]}
         s["polozky"] = s["polozky"] + [p for p in st["polozky"] if (p.get("odkaz"), p.get("titulek")) not in klice]
-        s["varovani"] = list(dict.fromkeys(s["varovani"] + st.get("varovani", [])))
+        # varování platí jen pro aktuální běh, starší se nepřenášejí
     od_drive = dt.datetime.fromisoformat(drive["od"]) if drive.get("od") else od
     return sekce, min(od, od_drive)
 
