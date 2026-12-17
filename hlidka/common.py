@@ -1,4 +1,4 @@
-"""Společné pomocné funkce Noční hlídky."""
+"""Společné pomocné funkce Hlídáčku státu."""
 from __future__ import annotations
 
 import datetime as dt
@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 PRAHA = ZoneInfo("Europe/Prague")
-UA = "NocniHlidka/1.0 (novinarska rubrika; kontakt viz github.com/jkubita/nocni-hlidka)"
+UA = "HlidacekStatu/1.0 (novinarsky projekt; github.com/jkubita/hlidacek-statu)"
 
 session = requests.Session()
 session.headers.update({"User-Agent": UA})

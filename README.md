@@ -1,4 +1,4 @@
-# Noční hlídka
+# Hlídáček státu
 
 Každou noc projde otevřená data státu a ráno pošle přehled toho, co ústřední úřady zveřejnily:
 
@@ -8,21 +8,20 @@ Každou noc projde otevřená data státu a ráno pošle přehled toho, co úst�
 - **Veřejné zakázky** – formuláře ve Věstníku veřejných zakázek se zadavatelem z hlídaných úřadů
 - **Úřední desky** – nové dokumenty na deskách hlídaných úřadů (OFN Úřední desky, nalezené přes NKOD)
 
-Výstup: web na GitHub Pages (`docs/`), archiv (`docs/archiv/`), surová data (`data/`) a e-mail přes Brevo.
+Výstup: web na GitHub Pages (`docs/`, adresa jkubita.github.io/hlidacek-statu), archiv (`docs/archiv/`) a surová data (`data/`).
+E-mail přes Brevo je připravený, ale zatím vypnutý.
 
 ## Nastavení
 
 - `config.json` – seznam hlídaných úřadů (IČO), práh pro smlouvy, adresy zdrojů.
-- Tajné hodnoty v *Settings → Secrets and variables → Actions*:
-  - `BREVO_API_KEY` – API klíč z Brevo
-  - `EMAIL_TO` – kam posílat (víc adres oddělte čárkou)
-  - `EMAIL_FROM` – ověřený odesílatel v Brevo (např. adresa na novinarna.cz)
+- E-mail (až bude potřeba): do *Settings → Secrets and variables → Actions* přidat `BREVO_API_KEY`,
+  `EMAIL_TO` a `EMAIL_FROM`, předat je ve workflow kroku jako `env` a spouštět `python run.py --s-emailem`.
 - Web: *Settings → Pages → Deploy from a branch → main / docs*.
 
 ## Spuštění
 
-Automaticky každou noc (workflow `Noční hlídka`), ručně přes *Actions → Noční hlídka → Run workflow*.
-Lokálně: `pip install -r requirements.txt && python run.py --bez-emailu`. Test bez sítě: `python -m tests.test_offline`.
+Automaticky každou noc (workflow `Hlídáček státu`, 4:41 v zimě), ručně přes *Actions → Hlídáček státu → Run workflow*.
+Lokálně: `pip install -r requirements.txt && python run.py`. Test bez sítě: `python -m tests.test_offline`.
 
 Každý zdroj si pamatuje poslední úspěšný běh (`state/state.json`), takže po výpadku zdroje dožene zmeškané (nejvýš 4 dny).
 Přehled je tip pro novinářskou práci, ne hotový text: vše ověřujte u zdroje.

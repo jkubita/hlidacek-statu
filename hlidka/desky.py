@@ -49,7 +49,14 @@ def nacti(cfg: dict, od: dt.datetime, stav: dict) -> tuple[list[dict], list[str]
     urady = cfg["urady"]
     videno: dict = stav.setdefault("desky_videno", {})
     out, varovani = [], []
-    desky = najdi_desky(cfg)
+    try:
+        desky = najdi_desky(cfg)
+        stav["desky_adresy"] = desky  # záloha pro dny, kdy katalog NKOD nefunguje
+    except Exception as e:  # noqa: BLE001
+        desky = stav.get("desky_adresy")
+        if not desky:
+            raise
+        varovani.append(f"Katalog NKOD nedostupný ({type(e).__name__}), použity naposledy známé adresy desek.")
     chybi = [urady[i] for i in urady if i not in desky]
     if chybi:
         varovani.append("Úřední deska v NKOD nenalezena: " + ", ".join(chybi))

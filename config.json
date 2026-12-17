@@ -1,5 +1,5 @@
 {
-  "_poznamka": "Nastavení Noční hlídky. IČO úřadů, které se hlídají, a prahy. Úpravy dělejte zde.",
+  "_poznamka": "Nastavení Hlídáčku státu. IČO úřadů, které se hlídají, a prahy. Úpravy dělejte zde.",
   "prah_smlouvy_kc": 10000000,
   "max_polozek_na_sekci": 60,
   "urady": {

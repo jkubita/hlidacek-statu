@@ -1,4 +1,4 @@
-"""Noční hlídka: projde zdroje, uloží přehled, vystaví web a pošle e-mail."""
+"""Hlídáček státu: projde zdroje, uloží přehled a vystaví web (e-mail je volitelný a zatím vypnutý)."""
 from __future__ import annotations
 
 import datetime as dt
@@ -114,8 +114,8 @@ def render(sekce: list[dict], od: dt.datetime, do: dt.datetime, archiv_odkaz: st
     dnes = do.astimezone(PRAHA).date()
     casti = [f"<!DOCTYPE html><html lang='cs'><head><meta charset='utf-8'>"
              f"<meta name='viewport' content='width=device-width,initial-scale=1'>"
-             f"<title>Noční hlídka – {e(datum_cesky(dnes))}</title><style>{CSS}</style></head><body>",
-             f"<h1>Noční hlídka</h1><div class='sub'>Co stát zveřejnil od {e(_cas(od.isoformat()))} do "
+             f"<title>Hlídáček státu – {e(datum_cesky(dnes))}</title><style>{CSS}</style></head><body>",
+             f"<h1>Hlídáček státu</h1><div class='sub'>Co stát zveřejnil od {e(_cas(od.isoformat()))} do "
              f"{e(_cas(do.isoformat()))} · {e(datum_cesky(dnes))} · {celkem} položek</div>"]
     for s in sekce:
         casti.append(f"<h2>{e(s['nazev'])} <span class='n'>{len(s['polozky'])}</span></h2>"
@@ -149,8 +149,8 @@ def uloz_web(sekce, od, do) -> None:
     odkazy = "".join(f"<div class='it'><a href='{d}.html'>{datum_cesky(dt.date.fromisoformat(d))}</a></div>" for d in dny)
     (docs / "archiv" / "index.html").write_text(
         f"<!DOCTYPE html><html lang='cs'><head><meta charset='utf-8'><meta name='viewport' "
-        f"content='width=device-width,initial-scale=1'><title>Noční hlídka – archiv</title><style>{CSS}</style>"
-        f"</head><body><h1>Noční hlídka – archiv</h1><div class='sub'><a href='../'>Dnešní přehled</a></div>"
+        f"content='width=device-width,initial-scale=1'><title>Hlídáček státu – archiv</title><style>{CSS}</style>"
+        f"</head><body><h1>Hlídáček státu – archiv</h1><div class='sub'><a href='../'>Dnešní přehled</a></div>"
         f"{odkazy}</body></html>", encoding="utf-8")
     data = KOREN / "data"
     data.mkdir(exist_ok=True)
@@ -166,9 +166,9 @@ def posli_email(sekce, od, do) -> None:
     dnes = do.astimezone(PRAHA).date()
     celkem = sum(len(s["polozky"]) for s in sekce)
     r = session.post("https://api.brevo.com/v3/smtp/email", timeout=60, headers={"api-key": klic}, json={
-        "sender": {"email": od_koho, "name": "Noční hlídka"},
+        "sender": {"email": od_koho, "name": "Hlídáček státu"},
         "to": [{"email": a.strip()} for a in komu.split(",") if a.strip()],
-        "subject": f"Noční hlídka – {datum_cesky(dnes)} ({celkem})",
+        "subject": f"Hlídáček státu – {datum_cesky(dnes)} ({celkem})",
         "htmlContent": render(sekce, od, do, archiv_odkaz=os.environ.get("ARCHIV_URL", "#")),
     })
     print("Brevo:", r.status_code, r.text[:200])
@@ -184,7 +184,7 @@ def main() -> int:
     od = max(od, do - dt.timedelta(days=4))  # po výpadku nejvýš 4 dny zpět
     sekce = sber(cfg, stav, od, do)
     uloz_web(sekce, od, do)
-    if "--bez-emailu" not in sys.argv:
+    if "--s-emailem" in sys.argv:
         try:
             posli_email(sekce, od, do)
         except Exception:  # noqa: BLE001
