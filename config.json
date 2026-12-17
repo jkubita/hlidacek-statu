@@ -41,6 +41,11 @@
     "nkod_sparql": "https://data.gov.cz/sparql",
     "esbirka_sparql": "https://opendata.eselpoint.gov.cz/sparql",
     "esbirka_detail": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/",
-    "vlada_rss": "https://vlada.gov.cz/cs/urad/RSS/rss.xml"
-  }
+    "vlada_rss": "https://vlada.gov.cz/cs/urad/RSS/rss.xml",
+    "psp_sqw": "https://www.psp.cz/sqw/",
+    "nku_rss": "https://www.nku.cz/cz/rss.xml"
+  },
+  "psp_obdobi": 10,
+  "psp_steno": "2025ps",
+  "max_interpelaci": 200
 }

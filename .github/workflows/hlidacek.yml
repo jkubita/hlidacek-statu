@@ -4,6 +4,8 @@ on:
   schedule:
     # 03:41 UTC = 04:41 v zimě, 05:41 v létě (pražský čas)
     - cron: "41 3 * * *"
+    # čtvrtek 10:23 UTC = 11:23 v zimě: po ranním losování ústních interpelací (náhled, na co se poslanci budou ptát)
+    - cron: "23 10 * * 4"
   workflow_dispatch:
 
 permissions:

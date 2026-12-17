@@ -9,7 +9,7 @@ import sys
 import traceback
 from pathlib import Path
 
-from hlidka import desky, smlouvy, zakazky, zakony
+from hlidka import desky, interpelace, nku, smlouvy, zakazky, zakony
 from hlidka.common import PRAHA, session
 
 KOREN = Path(__file__).parent
@@ -39,7 +39,7 @@ def sber(cfg: dict, stav: dict, od_vychozi: dt.datetime, do: dt.datetime) -> lis
     sekce = []
     uspech: dict = stav.setdefault("posledni_uspech", {})
 
-    def zkus(nazev, popis, fn):
+    def zkus(nazev, popis, fn, limit=None):
         s = {"nazev": nazev, "popis": popis, "polozky": [], "varovani": [], "chyba": None}
         od = od_vychozi
         if uspech.get(nazev):
@@ -55,12 +55,22 @@ def sber(cfg: dict, stav: dict, od_vychozi: dt.datetime, do: dt.datetime) -> lis
             traceback.print_exc()
         else:
             uspech[nazev] = do.isoformat()
-        hlavni = [p for p in s["polozky"] if not p.get("jen_proverit")][: cfg["max_polozek_na_sekci"]]
+        hlavni = [p for p in s["polozky"] if not p.get("jen_proverit")][: limit or cfg["max_polozek_na_sekci"]]
         s["polozky"] = hlavni + [p for p in s["polozky"] if p.get("jen_proverit")]
         sekce.append(s)
 
     zkus("Vláda", "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
          lambda od: zakony.vlada(cfg, od))
+    zkus("Sněmovna – ústní interpelace",
+         "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí "
+         "a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+         lambda od: interpelace.ustni(cfg, stav, do), limit=cfg.get("max_interpelaci", 200))
+    zkus("Sněmovna – písemné interpelace",
+         "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+         lambda od: interpelace.pisemne(cfg, stav))
+    zkus("NKÚ", "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), "
+         "zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+         lambda od: nku.nacti(cfg, stav, do))
     zkus("Sbírka zákonů – nově vyhlášené", "Předpisy vyhlášené od posledního běhu.",
          lambda od: zakony.nove_vyhlasene(cfg, stav))
     zkus("Sbírka zákonů – dnes účinné", "Předpisy, kterým dnes začíná platit nové znění.",
@@ -173,7 +183,7 @@ def render(sekce: list[dict], od: dt.datetime, do: dt.datetime, archiv_odkaz: st
             casti.append(f"<div class='{trida}'><div class='urad'>{e(p.get('urad') or '')}</div>{nadpis}"
                          + (f"<div class='meta'>{e(meta)}</div>" if meta else "") + "</div>")
     casti.append("<footer>Automatický přehled z otevřených dat státu: Věstník veřejných zakázek, registr smluv, "
-                 "e-Sbírka, úřední desky (NKOD), RSS vlády. Před použitím ověřte u zdroje. "
+                 "e-Sbírka, úřední desky (NKOD), RSS vlády, psp.cz (interpelace), RSS NKÚ. Před použitím ověřte u zdroje. "
                  f"<a href='{archiv_odkaz}'>Archiv</a> · Jan Kubita s pomocí Claude AI</footer></body></html>")
     return "\n".join(casti)
 
