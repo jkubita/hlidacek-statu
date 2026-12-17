@@ -1,7 +1,27 @@
 {
  "od": "2026-12-16T13:18:57.057087+01:00",
- "do": "2026-12-17T13:24:25.966707+01:00",
+ "do": "2026-12-17T14:27:21.479577+01:00",
  "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel, zakázka bez uveřejnění.",
+   "polozky": [
+    {
+     "titulek": "Těchonín - objekt č. 2 - rozšíření technologie výroby a rozvodu medicinálních plynů ",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/8d8c68fa-96fd-45dd-9aee-da99db4c770e",
+     "urad": "Ministerstvo obrany",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: BLOCK CRS a.s.",
+     "cas": "2026-12-17T14:20:01+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
   {
    "nazev": "Vláda",
    "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
@@ -47,12 +67,23 @@
    "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
    "polozky": [],
    "varovani": [],
-   "chyba": "ConnectTimeout: HTTPSConnectionPool(host='data.smlouvy.gov.cz', port=443): Max retries exceeded with url: /index.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.smlouvy.gov.cz', port=443) at 0x7a71be34c650>, 'Connection to data.smlouvy.gov.cz timed out. (connect timeout=60)'))"
+   "chyba": "ConnectTimeout: HTTPSConnectionPool(host='data.smlouvy.gov.cz', port=443): Max retries exceeded with url: /index.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.smlouvy.gov.cz', port=443) at 0x7b095595ef60>, 'Connection to data.smlouvy.gov.cz timed out. (connect timeout=60)'))"
   },
   {
    "nazev": "Veřejné zakázky",
    "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
    "polozky": [
+    {
+     "titulek": "Těchonín - objekt č. 2 - rozšíření technologie výroby a rozvodu medicinálních plynů ",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/8d8c68fa-96fd-45dd-9aee-da99db4c770e",
+     "urad": "Ministerstvo obrany",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: BLOCK CRS a.s.",
+     "cas": "2026-12-17T14:20:01+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
     {
      "titulek": "TŘINECKÉ ŽELEZÁRNY, a.s. – sanace koryta řeky Líštnice",
      "odkaz": "https://vvz.nipez.cz/vyhledat-formular/572c5413-8bf4-4c8c-b953-2ba38678091e",

@@ -1,8 +1,22 @@
 {
- "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních 7 dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), 'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, nove = nově vyhlášený předpis.",
- "vygenerovano": "2026-12-17T13:33+01:00",
- "pocet": 15,
+ "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních 7 dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), 'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, nove = nově vyhlášený předpis. Sekce 'K prověření' = položky, které splnily automatická pravidla; 'proverit' = důvody, 'zdroj' = původní rubrika. Označení neznamená pochybení.",
+ "vygenerovano": "2026-12-17T14:30+01:00",
+ "pocet": 16,
  "polozky": [
+  {
+   "den": "2026-12-17",
+   "sekce": "K prověření",
+   "titulek": "Těchonín - objekt č. 2 - rozšíření technologie výroby a rozvodu medicinálních plynů ",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/8d8c68fa-96fd-45dd-9aee-da99db4c770e",
+   "urad": "Ministerstvo obrany",
+   "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: BLOCK CRS a.s.",
+   "cas": "2026-12-17T14:20:01+01:00",
+   "priznak": null,
+   "proverit": [
+    "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
   {
    "den": "2026-12-17",
    "sekce": "Vláda",
