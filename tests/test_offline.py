@@ -141,5 +141,18 @@ n, _ = zakony.nove_vyhlasene(CFG, stav)
 assert len(n) == 1 and "270/2026" in n[0]["titulek"], n
 d, var = desky.nacti(CFG, OD, {})
 assert [x["titulek"] for x in d] == ["Vyhláška o něčem"], d
+from hlidka import interpelace as ip
+_html = ('<a name="q9"></a><b>195. Ústní interpelace</b><br><a href="s1.htm#r2">Místopředseda PSP X</a>'
+         '<a href="s1.htm#r3">Poslanec Jan Bureš</a><a href="s1.htm#r5">Předseda vlády ČR A</a>'
+         '<a href="s2.htm#r2">Poslanec Jan Bureš</a><a href="s2.htm#r4">Předseda vlády ČR A</a>'
+         '<a href="s2.htm#r6">Poslankyně Eva Nová</a><a href="s3.htm#r1">Ministr B</a>'
+         '<a href="s3.htm#r3">Poslanec Jan Bureš</a><b>43. Další bod</b><a href="s9.htm#r1">Poslanec Jan Bureš</a>')
+_k, _rec = ip.parsuj_recniky(_html)
+assert _k == "q9" and len(_rec) == 8, (_k, _rec)
+_rows = [{"premier": True, "poradi": "1", "poslanec": "Jan Bureš", "prednesena": True},
+         {"premier": False, "poradi": "2", "poslanec": "Jan Bureš", "prednesena": True},
+         {"premier": True, "poradi": "2", "poslanec": "Eva Nová", "prednesena": True},
+         {"premier": False, "poradi": "1", "poslanec": "Karel Málo", "prednesena": False}]
+assert ip.prirad_vystoupeni(_rows, _rec) == {0: "s1.htm#r3", 2: "s2.htm#r6", 1: "s3.htm#r3"}, ip.prirad_vystoupeni(_rows, _rec)
 print("Všechny offline testy prošly.")
 print(json.dumps(kp["polozky"], ensure_ascii=False, indent=1))

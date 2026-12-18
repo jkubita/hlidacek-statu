@@ -86,6 +86,42 @@ def parsuj_steno(text: str) -> dict[str, str]:
     return out
 
 
+def parsuj_recniky(text: str) -> tuple[str | None, list[tuple[str, str]]]:
+    """Ze stránky stenozáznamu jednoho dne: kotva začátku bloku „Ústní interpelace“ a seznam
+    vystoupení v něm v pořadí, jak zazněla: [(řečník, odkaz na jeho vystoupení), ...]."""
+    m = re.search(r"<b>\s*\d+\.\s*Ústní interpelace\s*</b>", text)
+    if not m:
+        return None, []
+    kotvy = re.findall(r'name="(q\d+)"', text[:m.start()])
+    blok = text[m.end():]
+    konec = re.search(r"<b>", blok)
+    blok = blok[:konec.start()] if konec else blok
+    recnici = [(_cist(jm), href) for href, jm in re.findall(r'<a href="(s\d+\.htm#r\d+)">(.*?)</a>', blok, re.S)]
+    return (kotvy[-1] if kotvy else None), recnici
+
+
+def prirad_vystoupeni(radky: list[dict], recnici: list[tuple[str, str]]) -> dict[int, str]:
+    """Přednesené interpelace (v pořadí projednání: nejdřív na premiéra, pak na ministry) spáruje
+    s prvním vystoupením tazatele ve stenozáznamu. Vrací {index řádku: odkaz na vystoupení}."""
+    poradi = sorted((i for i, r in enumerate(radky) if r["prednesena"]),
+                    key=lambda i: (not radky[i]["premier"],
+                                   int(radky[i]["poradi"]) if radky[i]["poradi"].isdigit() else 999))
+
+    def jmeno(recnik: str) -> str:
+        return re.sub(r"^(Poslanec|Poslankyně)\s+", "", recnik).strip()
+
+    out, kurzor = {}, 0
+    for i in poradi:
+        hledany = radky[i]["poslanec"]
+        for j in range(kurzor, len(recnici)):
+            if recnici[j][0].startswith(("Poslanec", "Poslankyně")) and jmeno(recnici[j][0]) == hledany:
+                out[i] = recnici[j][1]
+                # doplňující otázka téhož poslance hned po odpovědi už k této interpelaci patří
+                kurzor = j + 3 if j + 2 < len(recnici) and jmeno(recnici[j + 2][0]) == hledany else j + 1
+                break
+    return out
+
+
 def ustni(cfg: dict, stav: dict, do: dt.datetime) -> tuple[list[dict], list[str]]:
     """Ústní interpelace z posledních dní. Dnešní (po ranním losování) se ukážou jako náhled,
     po skončení interpelačního dne se vypíšou s konečným stavem a den se označí jako hotový."""
@@ -104,11 +140,15 @@ def ustni(cfg: dict, stav: dict, do: dt.datetime) -> tuple[list[dict], list[str]
             continue
         url = f"{base}interp.sqw?o={obdobi}&s={schuze}&dx={dx}"
         radky = parsuj_losovani(_stahni(url))
-        steno = ""
+        steno, vystoupeni = "", {}
         try:
             idx = f"https://www.psp.cz/eknih/{cfg['psp_steno']}/stenprot/{int(schuze):03d}schuz/"
             h = parsuj_steno(_stahni(idx + "index.htm")).get(den.isoformat())
-            steno = idx + h if h else ""
+            if h:
+                stranka = idx + h.split("#")[0]
+                kotva, recnici = parsuj_recniky(_stahni(stranka))
+                steno = stranka + (f"#{kotva}" if kotva else "")
+                vystoupeni = {k: idx + v for k, v in prirad_vystoupeni(radky, recnici).items()}
         except Exception:  # noqa: BLE001  stenozáznam je jen bonus
             pass
         hotovy_den = den < dnes
@@ -130,6 +170,8 @@ def ustni(cfg: dict, stav: dict, do: dt.datetime) -> tuple[list[dict], list[str]
             detail = "Na premiéra 14:30–16:00, na ministry do 18:00. Stav se doplní po skončení."
         polozky.append(item(titulek=souhrn, odkaz=steno or url, urad="Poslanecká sněmovna",
                             detail=detail, cas=den.isoformat(), priznak="pozor" if nepritomni else None))
+        for k, r in enumerate(radky):
+            r["vystoupeni"] = vystoupeni.get(k)
         radky.sort(key=lambda r: (not r["premier"], not r["prednesena"],
                                   0 if r["prednesena"] or r["stav"] == "zatím neprojednána" else 1,
                                   int(r["poradi"]) if r["poradi"].isdigit() else 999))
@@ -137,11 +179,14 @@ def ustni(cfg: dict, stav: dict, do: dt.datetime) -> tuple[list[dict], list[str]
             if hotovy_den and r["stav"] == "zatím neprojednána":
                 r["stav"] = "stav psp.cz neuvádí"
             info = [r["stav"], f"pořadí {r['poradi']}", f"{schuze}. schůze"]
-            if r["prednesena"] and steno:
+            if r["prednesena"] and r.get("vystoupeni"):
+                info.append("odkaz vede na vystoupení ve stenozáznamu")
+            elif r["prednesena"] and steno:
                 info.append("text ve stenozáznamu dne")
+            odkaz = r.get("vystoupeni") or (steno if r["prednesena"] and steno else None)
             polozky.append(item(
                 titulek=f"{r['poslanec']} → {r['clen']}: {r['vec']}",
-                odkaz=steno if r["prednesena"] and steno else url + f"#{'p' if r['premier'] else 'm'}{r['poradi']}",
+                odkaz=odkaz or url + f"#{'p' if r['premier'] else 'm'}{r['poradi']}",
                 urad="Interpelace na premiéra" if r["premier"] else "Interpelace na člena vlády",
                 detail=" · ".join(info), cas=den.isoformat(), priznak=r["priznak"]))
     stav["interpelace_hotovo"] = hotovo[-60:]
