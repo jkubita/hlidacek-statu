@@ -1,0 +1,192 @@
+{
+ "od": "2026-12-18T10:59:38.794734+01:00",
+ "do": "2026-12-19T10:36:21.201269+01:00",
+ "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+   "polozky": [
+    {
+     "titulek": "Boletice – zdroje vody a sociální zařízení - výstavba",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/d688396d-7c1f-441f-8bbf-8a4f34228a5c",
+     "urad": "Ministerstvo obrany",
+     "detail": "31 Oznámení o výsledku zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: SPIE BTA Czechia s.r.o. · Veřejná zakázka na služby „Boletice - zdroje vody a sociální zařízení - výstavba“  \n(dále jen „VZ“) je zadávána “) je zadávána ve zjednodušeném podlimitním řízení dle § 53 \nzákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších  \npředpisů (dále jen „zákon“), ve spojení s ustanovením § 187 zákona jako veřejná zakázka  \nv oblasti obrany nebo bezpečnosti podle zvláštního postupu části deváté tohoto  \nzákona, a to zveřejněním na profilu zadavatele, tj. Národní elektronický  \nnástroj - https://nen.nipez.cz/ (dále jen „NEN“), pod systémovým číslem: N006/26/V00011282. · nabídek: 1 · cena 2,0 mil. Kč",
+     "cas": "2026-12-18T11:00:01+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Vláda",
+   "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+   "polozky": [
+    {
+     "titulek": "21. prosince 2026: Schůze vlády ČR",
+     "odkaz": "https://vlada.gov.cz/cz/media-centrum/ocekavane-udalosti/21--prosince-2026-schuze-vlady-cr-230781/",
+     "urad": "Vláda ČR",
+     "detail": "V pondělí 21. prosince 2026 již od 9.00 hodin se ve Strakově akademii uskuteční poslední plánované zasedání vlády Andreje Babiše v roce 2026.",
+     "cas": "2026-12-18T12:02:45+01:00",
+     "priznak": "pozor"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – ústní interpelace",
+   "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – písemné interpelace",
+   "popis": "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+   "polozky": [
+    {
+     "titulek": "poslance Matěje Ondřeje Havla → ministra zdravotnictví Adama Vojtěcha: zrušení výživových norem ve školním stravování („spotřebního koše“)",
+     "odkaz": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=389&CT1=0",
+     "urad": "Písemná interpelace",
+     "detail": "sněmovní tisk 389 – odpověď člena vlády zařazená k projednání ve Sněmovně (čtvrtky 9–11 h)",
+     "cas": null,
+     "priznak": null
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "NKÚ",
+   "popis": "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – nově vyhlášené",
+   "popis": "Předpisy vyhlášené od posledního běhu.",
+   "polozky": [
+    {
+     "titulek": "Sdělení Ministerstva práce a sociálních věcí č. 275/2026 Sb., o vyhlášení výše platové základny pro určení platu a některých náhrad výdajů představitelů podle zákona č. 236/1995 Sb., o platu a dalších náležitostech spojených s výkonem funkce představitelů státní moci a některých státních orgánů a soudců a poslanců Evropského parlamentu, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/275",
+     "urad": "Sbírka zákonů",
+     "detail": null,
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Sdělení Ministerstva práce a sociálních věcí č. 276/2026 Sb., o vyhlášení výše platové základny pro určení platu a některých náhrad výdajů soudců podle zákona č. 236/1995 Sb., o platu a dalších náležitostech spojených s výkonem funkce představitelů státní moci a některých státních orgánů a soudců a poslanců Evropského parlamentu, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/276",
+     "urad": "Sbírka zákonů",
+     "detail": null,
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Sdělení Ministerstva práce a sociálních věcí č. 277/2026 Sb., o vyhlášení výše platové základny pro určení platu státních zástupců podle zákona č. 201/1997 Sb., o platu a některých dalších náležitostech státních zástupců, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/277",
+     "urad": "Sbírka zákonů",
+     "detail": null,
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Sdělení Ministerstva práce a sociálních věcí č. 278/2026 Sb., o vyhlášení průměrné mzdy v národním hospodářství za první až třetí čtvrtletí roku 2026 pro účely zákona o zaměstnanosti",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/278",
+     "urad": "Sbírka zákonů",
+     "detail": null,
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Sdělení Ministerstva práce a sociálních věcí č. 279/2026 Sb., o vyhlášení průměrné mzdy v národním hospodářství za první až třetí čtvrtletí roku 2026 pro účely zákoníku práce",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/279",
+     "urad": "Sbírka zákonů",
+     "detail": null,
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Sdělení Ministerstva práce a sociálních věcí č. 280/2026 Sb., o vyhlášení výše jedné stočtyřiasedmdesátiny průměrné mzdy v národním hospodářství na přepočtené počty zaměstnanců za první až třetí čtvrtletí roku 2026 pro účely § 203a zákoníku práce",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/280",
+     "urad": "Sbírka zákonů",
+     "detail": null,
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 281/2026 Sb., kterou se mění vyhláška č. 194/2009 Sb., o stanovení podrobností užívání a provozování informačního systému datových schránek, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/281",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 282/2026 Sb., kterou se mění vyhláška č. 553/2020 Sb., o seznamu obecních úřadů a úřadů městských částí nebo městských obvodů, které jsou kontaktními místy veřejné správy, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/282",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 283/2026 Sb., o stanovení výše základních sazeb zahraničního stravného pro rok 2027",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/283",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – dnes účinné",
+   "popis": "Předpisy, kterým dnes začíná platit nové znění.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Velké smlouvy",
+   "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Veřejné zakázky",
+   "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+   "polozky": [
+    {
+     "titulek": "Boletice – zdroje vody a sociální zařízení - výstavba",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/d688396d-7c1f-441f-8bbf-8a4f34228a5c",
+     "urad": "Ministerstvo obrany",
+     "detail": "31 Oznámení o výsledku zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: SPIE BTA Czechia s.r.o. · Veřejná zakázka na služby „Boletice - zdroje vody a sociální zařízení - výstavba“  \n(dále jen „VZ“) je zadávána “) je zadávána ve zjednodušeném podlimitním řízení dle § 53 \nzákona č. 134/2016 Sb., o zadávání veřejných zakázek, ve znění pozdějších  \npředpisů (dále jen „zákon“), ve spojení s ustanovením § 187 zákona jako veřejná zakázka  \nv oblasti obrany nebo bezpečnosti podle zvláštního postupu části deváté tohoto  \nzákona, a to zveřejněním na profilu zadavatele, tj. Národní elektronický  \nnástroj - https://nen.nipez.cz/ (dále jen „NEN“), pod systémovým číslem: N006/26/V00011282. · nabídek: 1 · cena 2,0 mil. Kč",
+     "cas": "2026-12-18T11:00:01+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Úřední desky",
+   "popis": "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": "HTTPError: HTTP 504"
+  }
+ ]
+}
