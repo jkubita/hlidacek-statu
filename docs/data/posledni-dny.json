@@ -1,8 +1,324 @@
 {
  "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních 7 dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), 'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, nove = nově vyhlášený předpis. Sekce 'K prověření' = položky, které splnily automatická pravidla; 'proverit' = důvody, 'zdroj' = původní rubrika. Označení neznamená pochybení.",
- "vygenerovano": "2026-12-20T10:45+01:00",
- "pocet": 155,
+ "vygenerovano": "2026-12-21T12:10+01:00",
+ "pocet": 183,
  "polozky": [
+  {
+   "den": "2026-12-21",
+   "sekce": "K prověření",
+   "titulek": "Ženijní kolový nakladač č. 2",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/f1f21043-cfd9-46d3-b91e-de1b9d4b764e",
+   "urad": "Ministerstvo obrany",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: CIME, s.r.o. · nabídek: 1 · cena 90,0 mil. Kč",
+   "cas": "2026-12-21T02:01:38+01:00",
+   "priznak": "pozor",
+   "proverit": [
+    "zakázka bez soutěže: jednací řízení bez uveřejnění",
+    "přišla jediná nabídka – soutěž fakticky neproběhla",
+    "dodavatel CIME, s.r.o. (IČO 60850671) zároveň dostal dotace za 2,6 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (1,4 mil. Kč)"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "K prověření",
+   "titulek": "Chocerady, Edukační centrum, budova č. 7 - rekonstrukce",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/da77f690-c5b8-4025-8498-178a358b922f",
+   "urad": "Ministerstvo obrany",
+   "detail": "E6 Oznámení o změně závazku ze smlouvy – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: GEOSAN GROUP a.s., NEPRO stavební a.s.",
+   "cas": "2026-12-21T02:00:42+01:00",
+   "priznak": null,
+   "proverit": [
+    "dodavatel NEPRO stavební a.s. (IČO 27342093) zároveň dostal dotace za 6,1 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (6,1 mil. Kč)",
+    "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "K prověření",
+   "titulek": "Realizace, udržitelnost a rozvoj systému operačního dispečinku LS - RD",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/969be712-444d-43c5-819c-0a1a1d93f073",
+   "urad": "Ministerstvo vnitra",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: GINA Software s.r.o. · nabídek: 1 · cena 520 000 Kč",
+   "cas": "2026-12-21T02:00:48+01:00",
+   "priznak": null,
+   "proverit": [
+    "přišla jediná nabídka – soutěž fakticky neproběhla",
+    "dodavatel GINA Software s.r.o. (IČO 29254191) zároveň dostal dotace za 9,5 mil. Kč (za poslední 3 roky), nejvíc od: Technologická agentura České republiky (8,5 mil. Kč)"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "K prověření",
+   "titulek": "Náhradní díly pro LOV IVECO 2027-2030",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/7e516783-20cd-472e-a66b-beb04d0f0d6a",
+   "urad": "Ministerstvo obrany",
+   "detail": "31 Oznámení o výsledku zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: PRAGA-Export s.r.o. · §199 Jednací řízení s uveřejněním · nabídek: 1",
+   "cas": "2026-12-21T02:02:52+01:00",
+   "priznak": null,
+   "proverit": [
+    "přišla jediná nabídka – soutěž fakticky neproběhla"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "K prověření",
+   "titulek": "Technická podpora definovaných prvků IT prostředí PP ČR – Rámcová dohoda",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/476bf798-7a43-4c39-9fa2-ee912ed77fda",
+   "urad": "Ministerstvo vnitra",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Be a Future s.r.o. · nabídek: 1 · cena 198 950 Kč",
+   "cas": "2026-12-21T02:02:18+01:00",
+   "priznak": null,
+   "proverit": [
+    "přišla jediná nabídka – soutěž fakticky neproběhla"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "K prověření",
+   "titulek": "Nákup UPS - Rámcová dohoda",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6d4626a3-165f-41f7-b190-643a375c2ecb",
+   "urad": "Ministerstvo vnitra",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: UPS Servis spol. s r.o. · nabídek: 1 · cena 90 300 Kč",
+   "cas": "2026-12-21T02:01:41+01:00",
+   "priznak": null,
+   "proverit": [
+    "přišla jediná nabídka – soutěž fakticky neproběhla"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "K prověření",
+   "titulek": "DNS – Odborné kapacity pro projekty elektronizace zdravotnictví",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/7a3c6360-3d1f-4407-bc99-45898883a3ad",
+   "urad": "Ministerstvo zdravotnictví",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka - Výzva k podání nabídek č. 3 · dodavatel: s-boost s.r.o. · Zadávání veřejné zakázky v DNS dle § 141 ZZVZ. · nabídek: 1 · cena 4,3 mil. Kč",
+   "cas": "2026-12-21T02:02:30+01:00",
+   "priznak": null,
+   "proverit": [
+    "přišla jediná nabídka – soutěž fakticky neproběhla"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "K prověření",
+   "titulek": "Nákup spotřebního materiálu do tiskáren a multifunkčních tiskových zařízení",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/3efff4b4-40a1-4fc6-94b1-478057fdd358",
+   "urad": "Úřad práce ČR",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: CSF, s.r.o. · nabídek: 2 · cena 58,9 mil. Kč",
+   "cas": "2026-12-21T02:02:43+01:00",
+   "priznak": null,
+   "proverit": [
+    "dodavatel CSF, s.r.o. (IČO 25289462) zároveň dostal dotace za 3,4 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (3,4 mil. Kč)"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Vláda",
+   "titulek": "Program schůze vlády dne",
+   "odkaz": "https://www.odok.cz/portal/zvlady/jednani-detail/2026-12-21",
+   "urad": "Vláda ČR",
+   "detail": null,
+   "cas": "2026-12-21T02:00:00+01:00",
+   "priznak": "pozor"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Vláda",
+   "titulek": "Dodatek č. 1 programu schůze vlády dne",
+   "odkaz": "https://www.odok.cz/portal/zvlady/jednani-detail/2026-12-21",
+   "urad": "Vláda ČR",
+   "detail": null,
+   "cas": "2026-12-21T02:00:00+01:00",
+   "priznak": "pozor"
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "NKÚ",
+   "titulek": "Přesun lidí se zdravotním postižením z ústavů do komunit vázne. MPSV za 13 let nezajistilo ucelenou podporu těm, kteří o své blízké pečují doma",
+   "odkaz": "https://www.nku.cz/cz/pro-media/tiskove-zpravy/presun-lidi-se-zdravotnim-postizenim-z-ustavu-do-komunit-vazne--mpsv-za-13-let-nezajistilo-ucelenou-podporu-tem--kteri-o-sve-blizke-pecuji-doma-id16179/",
+   "urad": "Nejvyšší kontrolní úřad",
+   "detail": "výsledek kontroly / tisková zpráva · Přesun péče o osoby se zdravotním postižením z velkých ústavů do menších komunitních zařízení, kde mohou žít v prostředí podobném běžnému domovu, postupuje v Česku velmi pomalu. Na přeměnu 1 848 ústavních lůžek na komunitní bylo schváleno 5,5 miliardy korun. Za deset let se však podařilo nově vybudo…",
+   "cas": "2026-12-21",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Prodloužení podpory HW Huawei na rok 2027",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/bae77c83-38e4-4773-826a-d0947a1b932e",
+   "urad": "Digitální a informační agentura",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:01:46+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Sanace, rekultivace a revitalizace území po těžbě štěrkopísku u Hlučína – II. etapa\n",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/5c98b786-567d-4ba9-9bdf-086a750573e4",
+   "urad": "Ministerstvo financí",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:02:36+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "SEZ - Sanace bývalé Divize 500 v Dolní oblasti společnosti VÍTKOVICE, a.s.",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/0667fc3f-8c63-45f7-a88d-641c3a473861",
+   "urad": "Ministerstvo financí",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:00:14+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "ZD13/2027-KA Terestrický skener",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/d8bca549-687e-40da-8869-b82249271199",
+   "urad": "Ministerstvo obrany",
+   "detail": "7 Předběžné oznámení použité za účelem zkrácení lhůty pro podání nabídek – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:02:51+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Zajištění provozu systémů VZT na roky 2027 - 2029",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6158e98a-0fb5-4d5a-b93f-2e0e4b138cb7",
+   "urad": "Ministerstvo obrany",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Ing. Pavel Medek, Jaroslav Fišer - \"KLIMAMONT\" · zakázka zrušena · nabídek: 4, 2, 5, 3, 2, 5, 5, 2, 3, 3 · cena 27,1 mil. Kč",
+   "cas": "2026-12-21T02:02:31+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "ZD12/2027-KA Mobilní SLAM skener",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/01342aa7-f60f-4e8f-910f-5049107eaff1",
+   "urad": "Ministerstvo obrany",
+   "detail": "7 Předběžné oznámení použité za účelem zkrácení lhůty pro podání nabídek – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:02:20+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Nájem osobních automobilů kategorie M1 VIP pro VP 2027-2031",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/5accd826-c1f1-48f0-bae9-ff60ee018b56",
+   "urad": "Ministerstvo obrany",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:01:27+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Speciální, studentské a tandemové padáky",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/039650ab-ed49-474a-a578-9ea5d9ee0d04",
+   "urad": "Ministerstvo obrany",
+   "detail": "18 Oznámení o zahájení zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti",
+   "cas": "2026-12-21T02:00:31+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "DNS - Předměty propagační a reklamní pro akce na veřejnosti",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/3de44307-b0a8-41d8-8160-148fcf2358b6",
+   "urad": "Ministerstvo obrany",
+   "detail": "Oznámení o změně nebo doplnění č. 2 - DNS - Předměty propagační a reklamní pro akce na veřejnosti · Předmětem VZ  je zavedení DNS na  pořízení propagačních a reklamních předmětů na veřejnosti k zabezpečení propagace organizačních celků AČR při veřejných akích, sportovních soutěžích, v rámci náboru a realizace projektu Připrava občanů k obraně státu (POKOS) v souladu s obdrženou specifikací nabývaného majetku, čj. MO 91711/2025-551200. Plnění bude probíhat na základě jednotlivých písemných výzev zadavatele, kde nabídky budou podávány formou elektronického katalogu. Doba dodání bude specifikována v rámci jednotlivých požadavků.",
+   "cas": "2026-12-21T02:00:20+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Chocerady - Edukační centrum, nábytek - nákup",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/a3df98ea-d560-47aa-9ebc-3fb1a409309f",
+   "urad": "Ministerstvo obrany",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:00:17+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Zajištění výkonu bezpečnostní role auditora kybernetické bezpečnosti jako služby",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/942ca942-2426-4f79-9925-210bca2cfc4a",
+   "urad": "Ministerstvo pro místní rozvoj",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:02:44+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Obnova subskripcí forenzního SW Magnet Automate Advanced",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/43dcdad9-5bec-4c73-b245-dd921117b7e0",
+   "urad": "Ministerstvo vnitra",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:01:56+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Rekonstrukce hangáru D pro Leteckou službu Policie ČR – Správce stavby ",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/1b867114-a664-4198-9dd2-19675953fe44",
+   "urad": "Ministerstvo vnitra",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-21T02:01:42+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Rámcová dohoda - Autobusy nad 30 osob meziměstské s policejní výbavou",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/2341fdbd-40e5-4f00-bb9c-7e0685a5d90d",
+   "urad": "Ministerstvo vnitra",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka ",
+   "cas": "2026-12-21T02:00:45+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Zajištění bezpečnostních služeb MZe",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/356fbf0f-a441-4aba-9455-fdf277cc5200",
+   "urad": "Ministerstvo zemědělství",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: INDUS PRAHA, spol. s r.o. · nabídek: 2 · cena 20,2 mil. Kč",
+   "cas": "2026-12-21T02:01:52+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "OL – Zajištění úklidových služeb pro Krajskou pobočku ÚP ČR v Olomouci (Kontaktní pracoviště Šumperk)",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/d2f5a8a5-ba65-4ce5-9200-4a48190b1c35",
+   "urad": "Úřad práce ČR",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: VKUS-BUSTAN s.r.o. · veřejná zakázka na služby zadávaná v otevřeném nadlimitním řízení · nabídek: 10 · cena 1,7 mil. Kč",
+   "cas": "2026-12-21T02:02:57+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-21",
+   "sekce": "Veřejné zakázky",
+   "titulek": "OL – Zajištění úklidových služeb pro Krajskou pobočku ÚP ČR v Olomouci (Kontaktní pracoviště Hanušovice)",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/de5963e3-43b1-425c-995f-f951a8a9c9e0",
+   "urad": "Úřad práce ČR",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Kamil Effenberger · veřejná zakázka na služby zadávaná v otevřeném nadlimitním řízení · nabídek: 5 · cena 311 760 Kč",
+   "cas": "2026-12-21T02:00:10+01:00",
+   "priznak": null
+  },
   {
    "den": "2026-12-19",
    "sekce": "K prověření",
