@@ -1,8 +1,313 @@
 {
  "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních 7 dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), 'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, nove = nově vyhlášený předpis. Sekce 'K prověření' = položky, které splnily automatická pravidla; 'proverit' = důvody, 'zdroj' = původní rubrika. Označení neznamená pochybení.",
- "vygenerovano": "2026-12-21T12:10+01:00",
- "pocet": 183,
+ "vygenerovano": "2026-12-22T11:46+01:00",
+ "pocet": 211,
  "polozky": [
+  {
+   "den": "2026-12-22",
+   "sekce": "K prověření",
+   "titulek": "Dynamický nákupní systém na vývoj aplikací v prostředí Microsoft PowerApps",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/9434074d-3a77-45d3-ba00-33129458c423",
+   "urad": "Ministerstvo zahraničních věcí",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Seyfor, a. s., Innovation One s.r.o., Aricoma Systems a.s., PricewaterhouseCoopers Slovensko, s.r.o. · Zadávání veřejných zakázek v DNS je rozděleno na dvě fáze. V první fázi zadavatel zavede DNS v nadlimitním režimu v zadávacím řízení podle § 138 odst. 1 zákona, ve kterém postupuje přiměřeně podle pravidel pro užší řízení (dále jen „zadávací řízení“). První fáze začíná zahájením zadávacího řízení na zavedení DNS a končí ukončením zadávacího řízení a zavedením DNS. Ve druhé fázi bude zadavatel v zavedeném DNS postupem podle § 141 zákona zadávat konkrétní veřejné zakázky, jejichž předmětem bude služba v této dokumentaci DNS vymezeného předmětu plnění. Druhá fáze začíná zavedením DNS a končí uplynutím stanovené doby trvání DNS. · nabídek: 5 · cena 1,20 mld. Kč",
+   "cas": "2026-12-22T08:03:43+01:00",
+   "priznak": null,
+   "proverit": [
+    "dodavatel Seyfor, a. s. (IČO 01572377) zároveň dostal dotace za 1,7 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo práce a sociálních věcí (1,7 mil. Kč)",
+    "dodavatel Innovation One s.r.o. (IČO 04734807) zároveň dostal dotace za 13,1 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (13,1 mil. Kč)"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "K prověření",
+   "titulek": "Tábor, Klokoty – výstavba parku techniky, garáže a dílen – II. etapa – realizace",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/9306ec96-6196-4e05-ad38-f03b294078c8",
+   "urad": "Ministerstvo obrany",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – Tábor, Klokoty - garáže II. etapa · dodavatel: SWIETELSKY stavební s.r.o. · nabídek: 4 · cena 53,4 mil. Kč",
+   "cas": "2026-12-22T11:10:01+01:00",
+   "priznak": null,
+   "proverit": [
+    "dodavatel SWIETELSKY stavební s.r.o. (IČO 48035599) zároveň dostal dotace za 21,7 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (20,6 mil. Kč)"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "K prověření",
+   "titulek": "Systémy záložního napájení – výstavba",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/55fd5eaa-5239-4032-8ee7-ae70d0c615fc",
+   "urad": "Ministerstvo obrany",
+   "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: \tDCI Czech a.s. · cena 84,7 mil. Kč",
+   "cas": "2026-12-22T08:01:16+01:00",
+   "priznak": null,
+   "proverit": [
+    "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "K prověření",
+   "titulek": "Libavá - Město Libavá - centrální skladiště zbraní - výstavba - PD",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/22860084-66f7-45ec-975d-2df436f8a975",
+   "urad": "Ministerstvo obrany",
+   "detail": "31 Oznámení o výsledku zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: JPROJEKCE a stavby s.r.o. · nabídek: 1 · cena 5,6 mil. Kč",
+   "cas": "2026-12-21T20:30:02+01:00",
+   "priznak": null,
+   "proverit": [
+    "přišla jediná nabídka – soutěž fakticky neproběhla"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "K prověření",
+   "titulek": "Prostějov LK – Rekonstrukce b. č. 31",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/d45f8cf0-d66d-4e11-afb4-81d12591d021",
+   "urad": "Ministerstvo obrany",
+   "detail": "E6 Oznámení o změně závazku ze smlouvy – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: STAEG Stavby, spol. s r.o.",
+   "cas": "2026-12-21T13:40:02+01:00",
+   "priznak": null,
+   "proverit": [
+    "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "K prověření",
+   "titulek": "Dodávka kancelářského papíru pro resort MPSV",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/0b76d6ac-a3e2-417b-9f48-e70dca78dc05",
+   "urad": "Ministerstvo práce a sociálních věcí",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: OFFICEO s.r.o. · nabídek: 5 · cena 23,9 mil. Kč",
+   "cas": "2026-12-22T08:03:36+01:00",
+   "priznak": null,
+   "proverit": [
+    "dodavatel OFFICEO s.r.o. (IČO 64942503) zároveň dostal dotace za 2,0 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (2,0 mil. Kč)"
+   ],
+   "zdroj": "Věstník veřejných zakázek"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Vláda",
+   "titulek": "Výsledky jednání vlády 21. prosince 2026",
+   "odkaz": "https://vlada.gov.cz/cz/media-centrum/aktualne/vysledky-jednani-vlady-21--prosince-2026-230784/",
+   "urad": "Vláda ČR",
+   "detail": null,
+   "cas": "2026-12-21T15:10:35+01:00",
+   "priznak": "pozor"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Vláda",
+   "titulek": "Tisková konference po jednání vlády, 21. prosince 2026",
+   "odkaz": "https://vlada.gov.cz/cz/media-centrum/tiskove-konference/tiskova-konference-po-jednani-vlady--21--prosince-2026-230812/",
+   "urad": "Vláda ČR",
+   "detail": null,
+   "cas": "2026-12-21T16:04:41+01:00",
+   "priznak": "pozor"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Vláda",
+   "titulek": "Zveřejnění podkladů pro přípravu závěrečné zprávy, vyúčtování dotace a finanční vypořádání dotace se státním rozpočtem za rok 2026",
+   "odkaz": "https://vlada.gov.cz/cz/ppov/rnno/aktuality/zverejneni-podkladu-pro-pripravu-zaverecne-zpravy--vyuctovani-dotace-a-financni-vyporadani-dotace-se-statnim-rozpoctem-za-rok-2026-230800/",
+   "urad": "Vláda ČR",
+   "detail": "Oddělení spolupráce s občanskou společností zveřejňuje podklady pro přípravu závěrečné zprávy, vyúčtování dotace a finanční vypořádání dotace se státním rozpočtem v programu Podpora celostátních mezioborových sítí nestátních neziskových organizací pro rok 2026, který byl vyhlášen…",
+   "cas": "2026-12-21T15:16:31+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Vláda",
+   "titulek": "Na řešení důsledků kybernetického útoku na systémy státu se budou podílet i armádní specialisté, rozhodla vláda",
+   "odkaz": "https://vlada.gov.cz/cz/media-centrum/aktualne/na-reseni-dusledku-kybernetickeho-utoku-na-systemy-statu-se-budou-podilet-i-armadni-specialiste--rozhodla-vlada-230827/",
+   "urad": "Vláda ČR",
+   "detail": "Až sedmdesát odborníků z řad vojáků Armády ČR dočasně pomůže resortu vnitra s odstraňováním následků a vyšetřováním příčin nedávného masivního kybernetického útoku na informační systémy Ministerstva vnitra. Rovněž Národní úřad pro kybernetickou a informační bezpečnost bude person…",
+   "cas": "2026-12-21T18:13:47+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Sdělení Ministerstva práce a sociálních věcí č. 284/2026 Sb., kterým se vyhlašuje normativní nájemné a normativní nájemné pro domácnost, jejíž všichni členové domácnosti jsou zranitelnými osobami, pro účely dávky státní sociální pomoci pro rok 2027",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/284",
+   "urad": "Sbírka zákonů",
+   "detail": null,
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Vyhláška č. 285/2026 Sb., kterou se mění vyhláška č. 226/2019 Sb., o zdravotní způsobilosti ke službě v bezpečnostních sborech, ve znění pozdějších předpisů",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/285",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2027-01-01",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Vyhláška č. 286/2026 Sb., kterou se mění vyhláška č. 227/2018 Sb., o charakteristice bonitovaných půdně ekologických jednotek a postupu pro jejich vedení a aktualizaci, ve znění vyhlášky č. 33/2024 Sb.",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/286",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2027-01-01",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Vyhláška č. 287/2026 Sb., kterou se mění vyhláška č. 298/2014 Sb., o stanovení seznamu katastrálních území s přiřazenými průměrnými základními cenami zemědělských pozemků, ve znění pozdějších předpisů",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/287",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2027-01-01",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Vyhláška č. 288/2026 Sb., kterou se mění vyhláška č. 167/2002 Sb., kterou se provádí zákon č. 247/2000 Sb., o získávání a zdokonalování odborné způsobilosti k řízení motorových vozidel a o změnách některých zákonů, ve znění zákona č. 478/2001 Sb., ve znění pozdějších předpisů",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/288",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2027-01-01",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Vyhláška č. 289/2026 Sb., o vzoru průkazu zaměstnance Národního lesnického institutu pověřeného výkonem kontroly podle zákona o dodávání na trh a vývozu dřeva, dřevařských výrobků a některých dalších komodit",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/289",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2027-01-01",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Nařízení vlády č. 290/2026 Sb., kterým se mění nařízení vlády č. 220/2019 Sb., o maximálním počtu žádostí o vízum k pobytu nad 90 dnů za účelem podnikání, žádostí o povolení k dlouhodobému pobytu za účelem investování a žádostí o zaměstnaneckou kartu, které lze podat na zastupitelském úřadu, ve znění pozdějších předpisů",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/290",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2027-01-01",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Vyhláška č. 291/2026 Sb., kterou se mění vyhláška č. 377/2022 Sb., o provedení některých ustanovení zákona o zdravotnických prostředcích a diagnostických zdravotnických prostředcích in vitro",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/291",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2026-12-22",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Vyhláška č. 292/2026 Sb., kterou se mění vyhláška č. 96/2023 Sb., kterou se mění vyhláška č. 259/2012 Sb., o podrobnostech výkonu spisové služby, ve znění pozdějších předpisů, ve znění vyhlášky č. 200/2024 Sb.",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/292",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2026-12-31",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Vyhláška č. 293/2026 Sb., kterou se mění vyhláška č. 343/2014 Sb., o registraci vozidel, ve znění pozdějších předpisů",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/293",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2027-01-01",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – nově vyhlášené",
+   "titulek": "Nařízení vlády č. 294/2026 Sb., o použití Armády České republiky k záchranným pracím při odvracení kybernetického útoku na informační systémy veřejné správy České republiky",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2026/294",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2026-12-22",
+   "cas": null,
+   "priznak": "nove"
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Sbírka zákonů – dnes účinné",
+   "titulek": "Vyhláška č. 377/2022 Sb., o provedení některých ustanovení zákona o zdravotnických prostředcích a diagnostických zdravotnických prostředcích in vitro",
+   "odkaz": "https://e-sbirka.gov.cz/sb/2022/377",
+   "urad": "Sbírka zákonů",
+   "detail": "účinnost od 2022-12-22 · dnes nabývá účinnosti nové znění",
+   "cas": null,
+   "priznak": null
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Implementace Informačního systému pro koordinaci veřejnosprávních kontrol II",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/ede5bdcf-77fe-4f08-bdab-8b1b3f906650",
+   "urad": "Ministerstvo financí",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-22T08:01:14+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Veřejné zakázky",
+   "titulek": "„Automatický granátomet 40 mm",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/2a8d185b-c846-489e-affe-3650f95adb80",
+   "urad": "Ministerstvo obrany",
+   "detail": "Kopie: 18 Oznámení o zahájení zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti",
+   "cas": "2026-12-22T08:03:44+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Vybavení akreditovaných laboratoří - centrální laboratoř PHM 2027",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e6f06487-7439-4d18-b795-c12698d8e067",
+   "urad": "Ministerstvo obrany",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-22T08:01:08+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Technická podpora a maintenance SW Trellix (McAfee)",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e53f4ac3-4b4f-4492-8c57-55c359a81f3a",
+   "urad": "Ministerstvo obrany",
+   "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Power Systems s.r.o. · viz. Zadávací dokumentace · nabídek: 2 · cena 89,9 mil. Kč",
+   "cas": "2026-12-22T08:00:06+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Pořízení IT vybavení",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/cea4e9ef-ff4b-42ac-8710-cf0d914bd878",
+   "urad": "Ministerstvo vnitra",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-22T08:01:28+01:00",
+   "priznak": null
+  },
+  {
+   "den": "2026-12-22",
+   "sekce": "Veřejné zakázky",
+   "titulek": "Opravy, servis a údržba vozidel zn. LAND ROVER",
+   "odkaz": "https://vvz.nipez.cz/vyhledat-formular/59358091-ba86-4dbd-aedd-7e9898396a1d",
+   "urad": "Ministerstvo vnitra",
+   "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+   "cas": "2026-12-22T08:00:12+01:00",
+   "priznak": null
+  },
   {
    "den": "2026-12-21",
    "sekce": "K prověření",
