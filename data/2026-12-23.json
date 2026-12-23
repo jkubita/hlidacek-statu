@@ -1,0 +1,549 @@
+{
+ "od": "2026-12-22T11:42:40.996085+01:00",
+ "do": "2026-12-23T11:48:16.025770+01:00",
+ "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+   "polozky": [
+    {
+     "titulek": "ADIS - podpora, údržba a vývoj 2023 - 2027 - Dodatek č. 3 k Prováděcí smlouvě č. 5",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/95742c08-5e20-492a-b50a-7126cd20de9f",
+     "urad": "Generální finanční ředitelství",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Aricoma Digital s.r.o. · cena 25,8 mil. Kč",
+     "cas": "2026-12-23T08:00:10+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)",
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Štěpánov - sklady a provozní objekty - rekonstrukce - realizace",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/fc0236e0-0bf5-47e6-a8f7-f19c3b1ad4a1",
+     "urad": "Ministerstvo obrany",
+     "detail": "Kopie: 38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Společnost \"HOCHTIEF a TRADE FIDES - ŠTĚPÁNOV - REKONSTRUKCE SKLADŮ\", vedoucí společník HOCHTIEF CZ a.s. · cena 343,7 mil. Kč",
+     "cas": "2026-12-23T08:01:26+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel Společnost \"HOCHTIEF a TRADE FIDES - ŠTĚPÁNOV - REKONSTRUKCE SKLADŮ\", vedoucí společník HOCHTIEF CZ a.s. (IČO 46678468) zároveň dostal dotace za 25,0 mil. Kč (za poslední 3 roky), nejvíc od: Technologická agentura České republiky (25,0 mil. Kč)",
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Služby EZ – Podpora rozvoje Interoperability",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6e4ddf78-0059-44ae-b976-3b6a0a5aaa71",
+     "urad": "Ministerstvo zdravotnictví",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka – Objednávka č. 15 - Služby údržby pro nástroje správy terminologií a testovacího rámce · dodavatel: Aricoma Digital s.r.o. · nabídek: 1 · cena 5,4 mil. Kč",
+     "cas": "2026-12-23T08:02:31+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Služby EZ – Podpora rozvoje Interoperability",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/8d13195d-4f6e-4b9a-a5ee-86ea30520a91",
+     "urad": "Ministerstvo zdravotnictví",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka – Objednávka č. 16 - Služby údržby nástroje pro správu NČLP – integrace SLP · dodavatel: Aricoma Digital s.r.o. · nabídek: 1 · cena 645 400 Kč",
+     "cas": "2026-12-23T08:00:46+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Zabezpečení činnosti projektového manažera pro přípravu a vlastní realizaci investiční akce „Celková rekonstrukce budovy MO-A“",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/97d9ea2b-dd31-4310-816f-f36facd8deba",
+     "urad": "Ministerstvo obrany",
+     "detail": "E6 Oznámení o změně závazku ze smlouvy – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: INTAR a.s.",
+     "cas": "2026-12-23T08:02:44+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Praha – Loretánská, kas. gen. Sochora, povrch nádvoří - rekonstrukce",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/bbb294ca-fc4d-4235-bb3b-77a6ca7cf9b9",
+     "urad": "Ministerstvo obrany",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Masák & Partner, s.r.o. · cena 2,6 mil. Kč",
+     "cas": "2026-12-23T08:02:33+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Vyškov - vysokonapěťové rozvody a trafostanice - rekonstrukce",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c9221e20-f5a5-4cce-b1ec-35b0e307dcc6",
+     "urad": "Ministerstvo obrany",
+     "detail": "E6 Oznámení o změně závazku ze smlouvy – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: STAEG Stavby, spol. s r.o.",
+     "cas": "2026-12-23T08:01:18+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Technická podpora a rozvoj informačního systému vstupu a výstupu (EES) a souvisejících systémů – RD",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/75b56d52-92b9-42bc-909f-6dcbc3564e5b",
+     "urad": "Ministerstvo vnitra",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: VÍTKOVICE IT SOLUTIONS a.s. · Nadlimitní otevřené řízení v souladu s ustanovením § 56 zákona č. 134/2016. · nabídek: 2 · cena 165,3 mil. Kč",
+     "cas": "2026-12-23T08:02:10+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel VÍTKOVICE IT SOLUTIONS a.s. (IČO 28606582) zároveň dostal dotace za 1,3 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (1,3 mil. Kč)"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Služby EZ – Příprava implementace EHDS II",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/0c569bc7-1622-49a5-b4ca-e1e930e6b3f0",
+     "urad": "Ministerstvo zdravotnictví",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka: Služby EZ – Objednávka 5 - VNITROSTÁTNÍ KATALOG DATOVÝCH SOUBORŮ PRO SEKUNDÁRNÍ VYUŽITÍ ZDRAVOTNÍCH DAT PŘECHOD NA HEALTHDCAT-AP RELEASE 7 A SOUVISEJÍCÍ PŘEKLENUJÍCÍ ÚPRAVY · dodavatel: Ernst & Young, s.r.o. · nabídek: 1 · cena 965 000 Kč",
+     "cas": "2026-12-23T08:01:38+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Pojištění vozidel v resortu MZe",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/f6f62b1c-b920-4a23-b51b-3362402d5ad5",
+     "urad": "Ministerstvo zemědělství",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Allianz pojišťovna, a.s. · nabídek: 1 · cena 79,5 mil. Kč",
+     "cas": "2026-12-23T08:01:14+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "VDIP-2026 – Předplatné licencí Omnissa Horizon 8 Enterprise",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6f775386-d70d-43f6-a917-bed193aa499e",
+     "urad": "Nejvyšší kontrolní úřad",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: ALWIL Trade, spol. s r.o. · nabídek: 1 · cena 7,9 mil. Kč",
+     "cas": "2026-12-23T08:00:10+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Vláda",
+   "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+   "polozky": [
+    {
+     "titulek": "Premiér Andrej Babiš žádá Evropskou komisi o odklad dražeb emisních povolenek ETS2",
+     "odkaz": "https://vlada.gov.cz/cz/media-centrum/aktualne/premier-andrej-babis-zada-evropskou-komisi-o-odklad-drazeb-emisnich-povolenek-ets2-230801/",
+     "urad": "Vláda ČR",
+     "detail": "Předseda vlády Andrej Babiš se v dopise z 21. prosince 2026 obrátil na předsedkyni Evropské komise Ursulu von der Leyenovou a eurokomisaře pro klima Wopkeho Hoekstru s žádostí o odklad prvních dražeb emisních povolenek pro budovy a silniční dopravu (ETS2), které mají začít v ledn…",
+     "cas": "2026-12-22T13:12:23+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Krásné Vánoce a šťastný rok 2027!",
+     "odkaz": "https://vlada.gov.cz/cz/media-centrum/aktualne/krasne-vanoce-a-stastny-rok-2027!-230791/",
+     "urad": "Vláda ČR",
+     "detail": "Úřad vlády České republiky vám přeje krásné a pokojné Vánoce, naplněné radostí, pohodou a vzácnými chvílemi s vašimi nejbližšími.\n\nDěkujeme všem, kteří svou každodenní prací přispívají k tomu, aby se v naší zemi žilo lépe. Naše poděkování patří také vám, kteří sledujete naši činn…",
+     "cas": "2026-12-23T08:26:10+01:00",
+     "priznak": null
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – ústní interpelace",
+   "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – písemné interpelace",
+   "popis": "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "NKÚ",
+   "popis": "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – nově vyhlášené",
+   "popis": "Předpisy vyhlášené od posledního běhu.",
+   "polozky": [
+    {
+     "titulek": "Zákon č. 295/2026 Sb., o státním rozpočtu České republiky na rok 2027",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/295",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Nařízení vlády č. 296/2026 Sb., o standardech pro akreditace ve vysokém školství",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/296",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Nařízení vlády č. 297/2026 Sb., kterým se mění nařízení vlády č. 595/2006 Sb., o způsobu výpočtu základní částky, která nesmí být sražena povinnému z měsíční mzdy při výkonu rozhodnutí, a o stanovení částky, nad kterou je mzda postižitelná srážkami bez omezení (nařízení o nezabavitelných částkách), ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/297",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 298/2026 Sb., kterou se mění vyhláška č. 226/2026 Sb., kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/298",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2026-12-23",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 299/2026 Sb., kterou se mění vyhláška č. 207/2001 Sb., kterou se provádí zákon č. 301/2000 Sb., o matrikách, jménu a příjmení a o změně některých souvisejících zákonů, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/299",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 300/2026 Sb., kterou se mění některé vyhlášky v souvislosti s odměňováním předsedů zkušebních komisí a komisařů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/300",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 301/2026 Sb., o změně sazby základní náhrady za používání silničních motorových vozidel a stravného a o stanovení průměrné ceny pohonných hmot pro účely poskytování cestovních náhrad pro rok 2027",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/301",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 302/2026 Sb., o stanovení výše paušální částky náhrady nákladů při práci na dálku pro rok 2027",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/302",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Nařízení vlády č. 303/2026 Sb., kterým se stanoví stupnice základních tarifů pro příslušníky bezpečnostních sborů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/303",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – dnes účinné",
+   "popis": "Předpisy, kterým dnes začíná platit nové znění.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Velké smlouvy",
+   "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Veřejné zakázky",
+   "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+   "polozky": [
+    {
+     "titulek": "ADIS - podpora, údržba a vývoj 2023 - 2027 - Dodatek č. 3 k Prováděcí smlouvě č. 5",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/95742c08-5e20-492a-b50a-7126cd20de9f",
+     "urad": "Generální finanční ředitelství",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Aricoma Digital s.r.o. · cena 25,8 mil. Kč",
+     "cas": "2026-12-23T08:00:10+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)",
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Zabezpečení činnosti projektového manažera pro přípravu a vlastní realizaci investiční akce „Celková rekonstrukce budovy MO-A“",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/97d9ea2b-dd31-4310-816f-f36facd8deba",
+     "urad": "Ministerstvo obrany",
+     "detail": "E6 Oznámení o změně závazku ze smlouvy – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: INTAR a.s.",
+     "cas": "2026-12-23T08:02:44+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Praha – Loretánská, kas. gen. Sochora, povrch nádvoří - rekonstrukce",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/bbb294ca-fc4d-4235-bb3b-77a6ca7cf9b9",
+     "urad": "Ministerstvo obrany",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Masák & Partner, s.r.o. · cena 2,6 mil. Kč",
+     "cas": "2026-12-23T08:02:33+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Štěpánov - sklady a provozní objekty - rekonstrukce - realizace",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/fc0236e0-0bf5-47e6-a8f7-f19c3b1ad4a1",
+     "urad": "Ministerstvo obrany",
+     "detail": "Kopie: 38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Společnost \"HOCHTIEF a TRADE FIDES - ŠTĚPÁNOV - REKONSTRUKCE SKLADŮ\", vedoucí společník HOCHTIEF CZ a.s. · cena 343,7 mil. Kč",
+     "cas": "2026-12-23T08:01:26+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel Společnost \"HOCHTIEF a TRADE FIDES - ŠTĚPÁNOV - REKONSTRUKCE SKLADŮ\", vedoucí společník HOCHTIEF CZ a.s. (IČO 46678468) zároveň dostal dotace za 25,0 mil. Kč (za poslední 3 roky), nejvíc od: Technologická agentura České republiky (25,0 mil. Kč)",
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Vyškov - vysokonapěťové rozvody a trafostanice - rekonstrukce",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c9221e20-f5a5-4cce-b1ec-35b0e307dcc6",
+     "urad": "Ministerstvo obrany",
+     "detail": "E6 Oznámení o změně závazku ze smlouvy – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: STAEG Stavby, spol. s r.o.",
+     "cas": "2026-12-23T08:01:18+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Technická podpora a rozvoj informačního systému vstupu a výstupu (EES) a souvisejících systémů – RD",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/75b56d52-92b9-42bc-909f-6dcbc3564e5b",
+     "urad": "Ministerstvo vnitra",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: VÍTKOVICE IT SOLUTIONS a.s. · Nadlimitní otevřené řízení v souladu s ustanovením § 56 zákona č. 134/2016. · nabídek: 2 · cena 165,3 mil. Kč",
+     "cas": "2026-12-23T08:02:10+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel VÍTKOVICE IT SOLUTIONS a.s. (IČO 28606582) zároveň dostal dotace za 1,3 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (1,3 mil. Kč)"
+     ]
+    },
+    {
+     "titulek": "Služby EZ – Podpora rozvoje Interoperability",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6e4ddf78-0059-44ae-b976-3b6a0a5aaa71",
+     "urad": "Ministerstvo zdravotnictví",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka – Objednávka č. 15 - Služby údržby pro nástroje správy terminologií a testovacího rámce · dodavatel: Aricoma Digital s.r.o. · nabídek: 1 · cena 5,4 mil. Kč",
+     "cas": "2026-12-23T08:02:31+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)"
+     ]
+    },
+    {
+     "titulek": "Služby EZ – Příprava implementace EHDS II",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/0c569bc7-1622-49a5-b4ca-e1e930e6b3f0",
+     "urad": "Ministerstvo zdravotnictví",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka: Služby EZ – Objednávka 5 - VNITROSTÁTNÍ KATALOG DATOVÝCH SOUBORŮ PRO SEKUNDÁRNÍ VYUŽITÍ ZDRAVOTNÍCH DAT PŘECHOD NA HEALTHDCAT-AP RELEASE 7 A SOUVISEJÍCÍ PŘEKLENUJÍCÍ ÚPRAVY · dodavatel: Ernst & Young, s.r.o. · nabídek: 1 · cena 965 000 Kč",
+     "cas": "2026-12-23T08:01:38+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "Služby EZ – Podpora rozvoje Interoperability",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/8d13195d-4f6e-4b9a-a5ee-86ea30520a91",
+     "urad": "Ministerstvo zdravotnictví",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka – Objednávka č. 16 - Služby údržby nástroje pro správu NČLP – integrace SLP · dodavatel: Aricoma Digital s.r.o. · nabídek: 1 · cena 645 400 Kč",
+     "cas": "2026-12-23T08:00:46+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)"
+     ]
+    },
+    {
+     "titulek": "Pojištění vozidel v resortu MZe",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/f6f62b1c-b920-4a23-b51b-3362402d5ad5",
+     "urad": "Ministerstvo zemědělství",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Allianz pojišťovna, a.s. · nabídek: 1 · cena 79,5 mil. Kč",
+     "cas": "2026-12-23T08:01:14+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "VDIP-2026 – Předplatné licencí Omnissa Horizon 8 Enterprise",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6f775386-d70d-43f6-a917-bed193aa499e",
+     "urad": "Nejvyšší kontrolní úřad",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: ALWIL Trade, spol. s r.o. · nabídek: 1 · cena 7,9 mil. Kč",
+     "cas": "2026-12-23T08:00:10+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "Společný nákup kancelářských potřeb MF 2027 – 2029",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/85357691-9fde-4e53-95ff-039813e55138",
+     "urad": "Ministerstvo financí",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – Společný nákup kancelářských potřeb MF 2027 - 2029",
+     "cas": "2026-12-23T08:02:30+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Průzkum a zpracování projektové dokumentace úpravy koryta a odklonu povrchových vod vodoteče Velké strouhy\nmimo oblast Sedimentační jímky č. 3 v areálu společnosti Synthesia, a.s.",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/b8361b7f-395f-4cfb-b93d-7ecbdb71a1ac",
+     "urad": "Ministerstvo financí",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:02:23+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Sanace, rekultivace a revitalizace území po těžbě štěrkopísku u Hlučína – II. etapa\n",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/8b0de093-fa01-4efa-8ccd-57e7d692fa79",
+     "urad": "Ministerstvo financí",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:02:12+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Informační systém standardizace - technická podpora",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/4bcd0aa6-cf1d-42e4-8652-df70f5a931c2",
+     "urad": "Ministerstvo obrany",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:02:43+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Hradec Králové - budova kateder 3.-5. NP, vybavení laboratoří a kanceláří",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/fa2db483-48fb-481e-a777-9247817036b8",
+     "urad": "Ministerstvo obrany",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:02:29+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Brno – kas. Šumavská, nová výuková budova VETC, střelnice – výstavba - PD",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6fd3af3f-87ae-4217-bd68-ed4fc51274b3",
+     "urad": "Ministerstvo obrany",
+     "detail": "18 Oznámení o zahájení zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti",
+     "cas": "2026-12-23T08:01:52+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Automobil s montážní plošinou",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/418d8ce6-26f8-4789-afb1-f065592e1686",
+     "urad": "Ministerstvo obrany",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:01:27+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Automobil nákladní nad 3,5 t - nákup II",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c45f8935-d3ce-4e6d-bcb6-82d99af1bac4",
+     "urad": "Ministerstvo obrany",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:01:04+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Přerov - Letiště Bochoř - budova 119 - rekonstrukce - PD",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/d14a4553-ced1-4925-8fa6-e68c02c596e7",
+     "urad": "Ministerstvo obrany",
+     "detail": "31 Oznámení o výsledku zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: Digitronic CZ s.r.o. · nabídek: 3 · cena 3,8 mil. Kč",
+     "cas": "2026-12-22T14:10:01+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Dodávky tiskáren a zajištění jejich provozu pro resort Ministerstva spravedlnosti",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/668caede-b91e-440c-8dbe-8f5ffde4f5f4",
+     "urad": "Ministerstvo spravedlnosti",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: OVISION CZ a.s. · nabídek: 7, 8, 8, 10 · cena 23,5 mil. Kč",
+     "cas": "2026-12-23T08:01:04+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Rámcová dohoda - Automobil účelový pro kynologii - pro přepravu čtyř osob a dvou psů",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/48e1cb47-c3bd-4bcc-8ad3-ee48796a80ad",
+     "urad": "Ministerstvo vnitra",
+     "detail": "VVZ F16 Ozn. o zahájení ZŘ - 53429-2026 RD kynolog. vozidla pro přepravu dvou psů",
+     "cas": "2026-12-23T08:02:09+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Rámcová dohoda - Bunda černá 23 PČR nepromokavá a Expandér do Bundy černé 23 PČR nepromokavé",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/57e48c6f-ebdb-4f20-9e05-06aad2f861d0",
+     "urad": "Ministerstvo vnitra",
+     "detail": "OPRAVA č. 4 - 16 Ozn. o zahájení ZŘ, PPR-34304/ČJ-2026-990640, RD -  Bunda černá 23 PČR nepromokavá a Expandér do Bundy černé 23 PČR nepromokavé",
+     "cas": "2026-12-23T08:01:53+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "„Rámcová dohoda na dodávky automobilů osobních silničních kombi v policejním provedení s pohonem 4x4\"",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/0c12452b-305b-42b1-b97a-df230529396e",
+     "urad": "Ministerstvo vnitra",
+     "detail": "4 Předběžné oznámení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:01:44+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Zařízení pro nepřetržité terénní monitorování ovzduší a odběr vzorků v reálném čase při biologické hrozbě.\nPřístroje slouží k vybudování kapacit pro detekci a identifikaci CBRNe hrozeb v rámci projektu Evropské komise s názvem rescEU-MED-CBRN-CZ.",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/f3cbd895-2451-42b8-b0b1-a116bc43ae1d",
+     "urad": "Ministerstvo vnitra",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:00:51+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Poradenské činnosti pro ÚP ČR – Pardubický kraj V",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/81f53e9e-6054-4cb5-a99a-8e7e5a41cd86",
+     "urad": "Úřad práce ČR",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-23T08:00:18+01:00",
+     "priznak": null
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Úřední desky",
+   "popis": "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": "HTTPError: HTTP 504"
+  }
+ ]
+}
