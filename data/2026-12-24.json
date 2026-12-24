@@ -1,0 +1,133 @@
+{
+ "od": "2026-12-23T11:48:16.025770+01:00",
+ "do": "2026-12-24T11:53:13.999110+01:00",
+ "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Vláda",
+   "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – ústní interpelace",
+   "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – písemné interpelace",
+   "popis": "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "NKÚ",
+   "popis": "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – nově vyhlášené",
+   "popis": "Předpisy vyhlášené od posledního běhu.",
+   "polozky": [
+    {
+     "titulek": "Vyhláška č. 304/2026 Sb., kterou se mění vyhláška č. 221/2002 Sb., kterou se stanoví sazebník náhrad nákladů za odborné a zkušební úkony vykonávané v působnosti Ústředního kontrolního a zkušebního ústavu zemědělského, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/304",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 305/2026 Sb., kterou se mění vyhláška č. 505/2006 Sb., kterou se provádějí některá ustanovení zákona o sociálních službách, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/305",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 306/2026 Sb., o bližších podmínkách pro poskytnutí, způsob určení výše a účel příspěvku Ústavu zdravotnických informací a poskytovatelům",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/306",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 307/2026 Sb., o zárukách původu energie, kreditech, stanovení emisí skleníkových plynů u účinných soustav zásobování tepelnou energií a zbytkovém energetickém mixu",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/307",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 308/2026 Sb., kterou se mění vyhláška č. 72/2022 Sb., o zajištění přiměřenosti poskytované provozní podpory zdrojů energie, ve znění vyhlášky č. 117/2025 Sb., a vyhláška č. 117/2025 Sb., kterou se mění vyhláška č. 72/2022 Sb., o zajištění přiměřenosti poskytované provozní podpory zdrojů energie",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/308",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Nařízení vlády č. 309/2026 Sb., kterým se mění nařízení vlády č. 11/2025 Sb., o seznamu zařazených psychoaktivních látek, ve znění pozdějších předpisů, a zrušuje nařízení vlády č. 456/2025 Sb., o seznamu psychomodulačních látek",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/309",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-07-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 310/2026 Sb., kterou se mění vyhláška č. 156/2005 Sb., o technických a provozních podmínkách amatérské radiokomunikační služby",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/310",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – dnes účinné",
+   "popis": "Předpisy, kterým dnes začíná platit nové znění.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Velké smlouvy",
+   "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Veřejné zakázky",
+   "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Úřední desky",
+   "popis": "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": "HTTPError: HTTP 504"
+  }
+ ]
+}
