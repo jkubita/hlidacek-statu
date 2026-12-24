@@ -1,6 +1,6 @@
 {
  "od": "2026-12-23T11:48:16.025770+01:00",
- "do": "2026-12-24T11:53:13.999110+01:00",
+ "do": "2026-12-24T18:18:51.543400+01:00",
  "sekce": [
   {
    "nazev": "K prověření",
@@ -113,7 +113,7 @@
    "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
    "polozky": [],
    "varovani": [],
-   "chyba": null
+   "chyba": "RuntimeError: v indexu registru smluv jsem nenašel dump pro hlídané období"
   },
   {
    "nazev": "Veřejné zakázky",
