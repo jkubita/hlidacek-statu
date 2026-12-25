@@ -1,0 +1,76 @@
+{
+ "od": "2026-12-24T18:18:51.543400+01:00",
+ "do": "2026-12-25T12:00:31.599918+01:00",
+ "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Vláda",
+   "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – ústní interpelace",
+   "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – písemné interpelace",
+   "popis": "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "NKÚ",
+   "popis": "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – nově vyhlášené",
+   "popis": "Předpisy vyhlášené od posledního běhu.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – dnes účinné",
+   "popis": "Předpisy, kterým dnes začíná platit nové znění.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Velké smlouvy",
+   "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Veřejné zakázky",
+   "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Úřední desky",
+   "popis": "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": "HTTPError: HTTP 504"
+  }
+ ]
+}
