@@ -1,8 +1,18 @@
 {
  "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních 7 dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), 'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, nove = nově vyhlášený předpis. Sekce 'K prověření' = položky, které splnily automatická pravidla; 'proverit' = důvody, 'zdroj' = původní rubrika. Označení neznamená pochybení.",
- "vygenerovano": "2026-12-26T11:36+01:00",
- "pocet": 100,
+ "vygenerovano": "2026-12-27T11:43+01:00",
+ "pocet": 101,
  "polozky": [
+  {
+   "den": "2026-12-27",
+   "sekce": "Vláda",
+   "titulek": "Vánoční projev předsedy vlády Andreje Babiše",
+   "odkaz": "https://vlada.gov.cz/cz/vlada/clenove-vlady/premier/projevy/vanocni-projev-predsedy-vlady-andrejebabise-230913/",
+   "urad": "Vláda ČR",
+   "detail": null,
+   "cas": "2026-12-26T20:15:07+01:00",
+   "priznak": null
+  },
   {
    "den": "2026-12-24",
    "sekce": "Sbírka zákonů – nově vyhlášené",
