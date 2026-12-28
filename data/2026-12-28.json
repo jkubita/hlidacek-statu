@@ -1,0 +1,235 @@
+{
+ "od": "2026-12-27T11:41:01.706120+01:00",
+ "do": "2026-12-28T13:19:48.346703+01:00",
+ "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+   "polozky": [
+    {
+     "titulek": "ADIS - podpora, údržba a vývoj 2023 - 2027 - Dodatek č. 7 k Prováděcí smlouvě č. 3",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/685c610a-81c7-4a11-bbe2-7c0a9a4cce3d",
+     "urad": "Generální finanční ředitelství",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Aricoma Digital s.r.o. · cena 228,9 mil. Kč",
+     "cas": "2026-12-28T02:02:01+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)",
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Vytváření formulářových řešení 602FormApps a jejich implementace do informačního systému Czech POINT II.",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/9ec518b1-1aa3-4464-bc4b-37b0481a8e73",
+     "urad": "Digitální a informační agentura",
+     "detail": "PD č. 5: 29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Software602 a.s.  · nabídek: 1 · cena 2,5 mil. Kč",
+     "cas": "2026-12-28T02:01:07+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Vytváření formulářových řešení 602FormApps a jejich implementace do informačního systému Czech POINT II.",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/ecca9cad-5e79-4559-aafd-6bc107a192dd",
+     "urad": "Digitální a informační agentura",
+     "detail": "Kopie: Kopie: 29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Software602 a.s.  · nabídek: 1 · cena 15,2 mil. Kč",
+     "cas": "2026-12-28T02:00:48+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Vytváření formulářových řešení 602FormApps a jejich implementace do informačního systému Czech POINT II.",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/18d1c082-84bd-4638-a009-0933b9bfc73c",
+     "urad": "Digitální a informační agentura",
+     "detail": "Kopie: 29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Software602 a.s.  · nabídek: 1 · cena 3,9 mil. Kč",
+     "cas": "2026-12-28T02:00:44+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Zavedení Dynamického nákupního systému na zajištění realizace českých oficiální účastí na mezinárodních veletrzích a výstavách",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e3c93de1-2fac-41ec-8fa2-608917e51997",
+     "urad": "Ministerstvo průmyslu a obchodu",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Rapid, akciová společnost, ARTEO CZ s.r.o., MAEP, s.r.o., Eventity s.r.o., Veletrhy Brno, a.s., EVENT PARTNER CORP s.r.o. · cena 16,5 mil. Kč",
+     "cas": "2026-12-28T02:00:20+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Vláda",
+   "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – ústní interpelace",
+   "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – písemné interpelace",
+   "popis": "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "NKÚ",
+   "popis": "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – nově vyhlášené",
+   "popis": "Předpisy vyhlášené od posledního běhu.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – dnes účinné",
+   "popis": "Předpisy, kterým dnes začíná platit nové znění.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Velké smlouvy",
+   "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Veřejné zakázky",
+   "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+   "polozky": [
+    {
+     "titulek": "Vytváření formulářových řešení 602FormApps a jejich implementace do informačního systému Czech POINT II.",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/9ec518b1-1aa3-4464-bc4b-37b0481a8e73",
+     "urad": "Digitální a informační agentura",
+     "detail": "PD č. 5: 29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Software602 a.s.  · nabídek: 1 · cena 2,5 mil. Kč",
+     "cas": "2026-12-28T02:01:07+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "Vytváření formulářových řešení 602FormApps a jejich implementace do informačního systému Czech POINT II.",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/ecca9cad-5e79-4559-aafd-6bc107a192dd",
+     "urad": "Digitální a informační agentura",
+     "detail": "Kopie: Kopie: 29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Software602 a.s.  · nabídek: 1 · cena 15,2 mil. Kč",
+     "cas": "2026-12-28T02:00:48+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "Vytváření formulářových řešení 602FormApps a jejich implementace do informačního systému Czech POINT II.",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/18d1c082-84bd-4638-a009-0933b9bfc73c",
+     "urad": "Digitální a informační agentura",
+     "detail": "Kopie: 29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Software602 a.s.  · nabídek: 1 · cena 3,9 mil. Kč",
+     "cas": "2026-12-28T02:00:44+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "ADIS - podpora, údržba a vývoj 2023 - 2027 - Dodatek č. 7 k Prováděcí smlouvě č. 3",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/685c610a-81c7-4a11-bbe2-7c0a9a4cce3d",
+     "urad": "Generální finanční ředitelství",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Aricoma Digital s.r.o. · cena 228,9 mil. Kč",
+     "cas": "2026-12-28T02:02:01+01:00",
+     "priznak": null,
+     "proverit": [
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)",
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Zavedení Dynamického nákupního systému na zajištění realizace českých oficiální účastí na mezinárodních veletrzích a výstavách",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e3c93de1-2fac-41ec-8fa2-608917e51997",
+     "urad": "Ministerstvo průmyslu a obchodu",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: Rapid, akciová společnost, ARTEO CZ s.r.o., MAEP, s.r.o., Eventity s.r.o., Veletrhy Brno, a.s., EVENT PARTNER CORP s.r.o. · cena 16,5 mil. Kč",
+     "cas": "2026-12-28T02:00:20+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Úklid vnitřních prostorů budov a venkovní údržba - Jižní Čechy",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e04ecb4b-5256-4291-99bf-d52672564af3",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Aseta Cleaning a.s. · nabídek: 3 · cena 22,0 mil. Kč",
+     "cas": "2026-12-28T02:01:26+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Odvoz a likvidace odpadů pomocí velkoobjemových kontejnerů 2028 - 2031",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/12aa54a5-1c69-4176-b6dd-aa79d9245687",
+     "urad": "Ministerstvo obrany",
+     "detail": "7 Předběžné oznámení použité za účelem zkrácení lhůty pro podání nabídek – obecná veřejná zakázka",
+     "cas": "2026-12-28T02:00:39+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Přístrojové vybavení OLZSUM pro vzdušné odsuny - 2. etapa II",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e858094d-827b-458e-8bf2-af26c8b7f788",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: HELAGO-CZ, s.r.o., B. Braun Medical s.r.o. · zakázka zrušena · nabídek: 0, 1, 1 · cena 3,2 mil. Kč",
+     "cas": "2026-12-28T02:00:34+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Rámcová dohoda na dodávky xerografického papíru 2026",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/775c142d-3087-4afb-8069-94308528600b",
+     "urad": "Ministerstvo vnitra",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · zakázka zrušena · Účelem tohoto zadávacího řízení je uzavření rámcové dohody s jedním dodavatelem. Zadávací řízení není rozděleno na části. Rámcová dohoda bude uzavřena na dobu 12 měsíců ode dne nabytí její účinnosti zveřejněním v registru smluv nebo na dobu do vyčerpání limitu rámcové dohody odpovídajícímu předpokládané hodnotě této rámcové dohody stanovené v čl. 3 této ZD, podle toho, která z těchto skutečností nastane dříve. · nabídek: 8",
+     "cas": "2026-12-28T02:01:28+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Zajištění úklidových služeb v budově Ministerstva zdravotnictví",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/fd16c603-d92c-47a8-8b1b-670a05d52c1f",
+     "urad": "Ministerstvo zdravotnictví",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: TREKVILA s.r.o, TREKVILA NÁHRADNÍ PLNĚNÍ s.r.o  · nabídek: 13 · cena 16,5 mil. Kč",
+     "cas": "2026-12-28T02:01:58+01:00",
+     "priznak": null
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Úřední desky",
+   "popis": "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": "HTTPError: HTTP 504"
+  }
+ ]
+}
