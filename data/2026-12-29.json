@@ -1,0 +1,199 @@
+{
+ "od": "2026-12-28T13:19:48.346703+01:00",
+ "do": "2026-12-29T12:33:28.631424+01:00",
+ "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+   "polozky": [
+    {
+     "titulek": "Rámcová dohoda na dodávky originálního spotřebního materiálu pro zařízení Kyocera 2024+\n",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/ba149da8-f925-4fa5-8d29-bbda9ae0f7dd",
+     "urad": "Ministerstvo financí",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – souhrnné oznámení 3Q 2025 OPRAVA · dodavatel: KYOCERA Document Solutions Czech, s.r.o. · nabídek: 1 · cena 25 993 Kč",
+     "cas": "2026-12-29T08:00:13+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel KYOCERA Document Solutions Czech, s.r.o. (IČO 05324165) zároveň dostal dotace za 1,4 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo práce a sociálních věcí (1,4 mil. Kč)"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Poskytování komplexních úklidových služeb v budovách MZV ČR",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c188e8f9-18e1-45a7-8ea5-0aa670c25b1d",
+     "urad": "Ministerstvo zahraničních věcí",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: PROPRETTE s.r.o. · zakázka zrušena · nabídek: 1, 1, 4, 4, 4 · cena 13,2 mil. Kč",
+     "cas": "2026-12-29T08:00:50+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Vláda",
+   "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – ústní interpelace",
+   "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – písemné interpelace",
+   "popis": "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "NKÚ",
+   "popis": "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – nově vyhlášené",
+   "popis": "Předpisy vyhlášené od posledního běhu.",
+   "polozky": [
+    {
+     "titulek": "Vyhláška č. 311/2026 Sb., kterou se mění některé vyhlášky v oblasti účetního výkaznictví státu",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/311",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 312/2026 Sb., kterou se mění vyhláška č. 29/2004 Sb., kterou se provádí zákon č. 149/2003 Sb., o obchodu s reprodukčním materiálem lesních dřevin, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/312",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Nařízení vlády č. 313/2026 Sb., o informačním systému výzkumu, vývoje a inovací",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/313",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Nařízení vlády č. 314/2026 Sb., kterým se mění nařízení vlády č. 361/2007 Sb., kterým se stanoví podmínky ochrany zdraví při práci, ve znění\npozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/314",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 315/2026 Sb., kterou se mění vyhláška č. 432/2003 Sb., kterou se stanoví podmínky pro zařazování prací do kategorií, limitní hodnoty ukazatelů biologických expozičních testů, podmínky odběru biologického materiálu pro provádění biologických expozičních testů a náležitosti hlášení prací s azbestem a biologickými činiteli, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/315",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Nařízení vlády č. 316/2026 Sb., kterým se mění nařízení vlády č. 59/2015 Sb., o služebních tarifech a o zvláštním příplatku pro vojáky z povolání, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/316",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 317/2026 Sb., o údajích vedených v celostátním dopravním informačním systému",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/317",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2026-12-31",
+     "cas": null,
+     "priznak": "nove"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – dnes účinné",
+   "popis": "Předpisy, kterým dnes začíná platit nové znění.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Velké smlouvy",
+   "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Veřejné zakázky",
+   "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+   "polozky": [
+    {
+     "titulek": "Rámcová dohoda na dodávky originálního spotřebního materiálu pro zařízení Kyocera 2024+\n",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/ba149da8-f925-4fa5-8d29-bbda9ae0f7dd",
+     "urad": "Ministerstvo financí",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – souhrnné oznámení 3Q 2025 OPRAVA · dodavatel: KYOCERA Document Solutions Czech, s.r.o. · nabídek: 1 · cena 25 993 Kč",
+     "cas": "2026-12-29T08:00:13+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel KYOCERA Document Solutions Czech, s.r.o. (IČO 05324165) zároveň dostal dotace za 1,4 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo práce a sociálních věcí (1,4 mil. Kč)"
+     ]
+    },
+    {
+     "titulek": "Poskytování komplexních úklidových služeb v budovách MZV ČR",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c188e8f9-18e1-45a7-8ea5-0aa670c25b1d",
+     "urad": "Ministerstvo zahraničních věcí",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: PROPRETTE s.r.o. · zakázka zrušena · nabídek: 1, 1, 4, 4, 4 · cena 13,2 mil. Kč",
+     "cas": "2026-12-29T08:00:50+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "DNS - nákup velkých a malých elektro spotřebičů",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e58f8c0e-641a-4fd3-bd7e-102abecbcf14",
+     "urad": "Ministerstvo vnitra",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka · Zavedení DNS (dynamického nákupního systému)",
+     "cas": "2026-12-29T08:00:07+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": " „Pořízení multifukčních zařízení A4 černobílých tiskáren a multifunkčních tiskových zařízení, včetně spotřebního materiálu pro Úřad práce“",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/5bc5287a-6ed7-43c4-94bf-b5961acfc4a7",
+     "urad": "Úřad práce ČR",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-29T08:00:03+01:00",
+     "priznak": null
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Úřední desky",
+   "popis": "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": "HTTPError: HTTP 504"
+  }
+ ]
+}
