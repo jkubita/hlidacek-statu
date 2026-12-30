@@ -1,0 +1,236 @@
+{
+ "od": "2026-12-29T12:33:28.631424+01:00",
+ "do": "2026-12-30T12:12:17.538620+01:00",
+ "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+   "polozky": [
+    {
+     "titulek": "ADIS - podpora, údržba a vývoj 2023 - 2027 - Prováděcí smlouva č. 14",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/beeb5923-980c-48ba-998d-b11c5695332d",
+     "urad": "Generální finanční ředitelství",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Aricoma Digital s.r.o. · nabídek: 1 · cena 27,5 mil. Kč",
+     "cas": "2026-12-30T08:00:40+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "ADIS - podpora, údržba a vývoj 2023 - 2027 - Prováděcí smlouva č. 13",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/4cb3a844-dfea-476c-9e95-f6b655211168",
+     "urad": "Generální finanční ředitelství",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Aricoma Digital s.r.o. · nabídek: 1 · cena 73,7 mil. Kč",
+     "cas": "2026-12-30T08:00:10+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": " SEZ – Ochranné čerpání podzemních vod - kontaminační mrak č. 11 společnosti ORLEN Unipetrol a.s. Litvínov",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/409f7d66-1293-4458-ab05-cc8729f1f95c",
+     "urad": "Ministerstvo financí",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: VODNÍ ZDROJE, a.s. · nabídek: 1 · cena 29,9 mil. Kč",
+     "cas": "2026-12-30T08:00:53+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Jaroměř - budova č. 30 - vnitřní rekonstrukce",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e614cfd0-6758-4bb0-9ea8-ee207a1ec31b",
+     "urad": "Ministerstvo obrany",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: INGBAU CZ s.r.o. · cena 63,3 mil. Kč",
+     "cas": "2026-12-29T14:20:01+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Servis přístrojů vč. nákupu nezbytného spotřebního materiálu pro potřeby odd. chemie a fyziky",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c99916f5-26e5-412d-b7c6-bb2c16944b41",
+     "urad": "Ministerstvo vnitra",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Altium International s.r.o. · nabídek: 1 · cena 6,0 mil. Kč",
+     "cas": "2026-12-30T08:00:48+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Zajištění komunikace a zabezpečení přebíracích míst (VOLBY 4) ",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/3bb3b1e8-d2fa-4f24-b2d2-3444765c58c9",
+     "urad": "Český statistický úřad",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: O2 Czech Republic a.s. · nabídek: 1 · cena 49,2 mil. Kč",
+     "cas": "2026-12-30T08:00:36+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Vláda",
+   "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – ústní interpelace",
+   "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – písemné interpelace",
+   "popis": "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "NKÚ",
+   "popis": "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – nově vyhlášené",
+   "popis": "Předpisy vyhlášené od posledního běhu.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – dnes účinné",
+   "popis": "Předpisy, kterým dnes začíná platit nové znění.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Velké smlouvy",
+   "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Veřejné zakázky",
+   "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+   "polozky": [
+    {
+     "titulek": "ADIS - podpora, údržba a vývoj 2023 - 2027 - Prováděcí smlouva č. 14",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/beeb5923-980c-48ba-998d-b11c5695332d",
+     "urad": "Generální finanční ředitelství",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Aricoma Digital s.r.o. · nabídek: 1 · cena 27,5 mil. Kč",
+     "cas": "2026-12-30T08:00:40+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)"
+     ]
+    },
+    {
+     "titulek": "ADIS - podpora, údržba a vývoj 2023 - 2027 - Prováděcí smlouva č. 13",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/4cb3a844-dfea-476c-9e95-f6b655211168",
+     "urad": "Generální finanční ředitelství",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Aricoma Digital s.r.o. · nabídek: 1 · cena 73,7 mil. Kč",
+     "cas": "2026-12-30T08:00:10+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel Aricoma Digital s.r.o. (IČO 47117087) zároveň dostal dotace za 2,9 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo školství, mládeže a tělovýchovy (2,9 mil. Kč)"
+     ]
+    },
+    {
+     "titulek": " SEZ – Ochranné čerpání podzemních vod - kontaminační mrak č. 11 společnosti ORLEN Unipetrol a.s. Litvínov",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/409f7d66-1293-4458-ab05-cc8729f1f95c",
+     "urad": "Ministerstvo financí",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: VODNÍ ZDROJE, a.s. · nabídek: 1 · cena 29,9 mil. Kč",
+     "cas": "2026-12-30T08:00:53+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "Jaroměř - budova č. 30 - vnitřní rekonstrukce",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e614cfd0-6758-4bb0-9ea8-ee207a1ec31b",
+     "urad": "Ministerstvo obrany",
+     "detail": "38 Oznámení o změně závazku ze smlouvy – obecná veřejná zakázka · dodavatel: INGBAU CZ s.r.o. · cena 63,3 mil. Kč",
+     "cas": "2026-12-29T14:20:01+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Servis přístrojů vč. nákupu nezbytného spotřebního materiálu pro potřeby odd. chemie a fyziky",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c99916f5-26e5-412d-b7c6-bb2c16944b41",
+     "urad": "Ministerstvo vnitra",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: Altium International s.r.o. · nabídek: 1 · cena 6,0 mil. Kč",
+     "cas": "2026-12-30T08:00:48+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "Zajištění komunikace a zabezpečení přebíracích míst (VOLBY 4) ",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/3bb3b1e8-d2fa-4f24-b2d2-3444765c58c9",
+     "urad": "Český statistický úřad",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: O2 Czech Republic a.s. · nabídek: 1 · cena 49,2 mil. Kč",
+     "cas": "2026-12-30T08:00:36+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "Kontejner na PHM výdejna v různých velikostech – nákup II",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/d05bcbfc-ef26-4752-905d-e4ed48377367",
+     "urad": "Ministerstvo obrany",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-30T08:00:32+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Technická podpora diskových polí HUAWEI",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/a10ae1b2-1bb6-4d72-8701-77bf4103f50f",
+     "urad": "Ministerstvo vnitra",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-30T08:00:18+01:00",
+     "priznak": null
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Úřední desky",
+   "popis": "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": "HTTPError: HTTP 504"
+  }
+ ]
+}
