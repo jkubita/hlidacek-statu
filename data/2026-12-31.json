@@ -1,0 +1,240 @@
+{
+ "od": "2026-12-30T12:12:17.538620+01:00",
+ "do": "2026-12-31T12:29:51.701218+01:00",
+ "sekce": [
+  {
+   "nazev": "K prověření",
+   "popis": "Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.",
+   "polozky": [
+    {
+     "titulek": "Vybavení učeben laboratoří Vivária",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/450b7528-280c-4b1d-9421-69fdbdcc89bf",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: MERCI, s.r.o. · nabídek: 1 · cena 32,8 mil. Kč",
+     "cas": "2026-12-31T08:00:03+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel MERCI, s.r.o. (IČO 46966447) zároveň dostal dotace za 2,5 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (2,5 mil. Kč)"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Kabely a kabelové svazky zbraňové stanice",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/be644059-d0b3-4b42-a3b0-31a9c71bedbd",
+     "urad": "Ministerstvo obrany",
+     "detail": "E6 Oznámení o změně závazku ze smlouvy – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: QUITTNER & SCHIMEK s.r.o.",
+     "cas": "2026-12-31T08:00:24+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    },
+    {
+     "titulek": "Zajištění a podpora průběžného vzdělávání cizími jazyky příslušníků bezpečnostních složek - Rámcová dohoda",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/86d16960-cfd4-4a3a-b821-85824d7c2983",
+     "urad": "Ministerstvo vnitra",
+     "detail": "4/4 2026: 29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: GLOSSA, s.r.o., HOPE Jazykový servis s.r.o., PRO EDUCATION International LANGUAGE EDUCATION &CONSULTING CENTRE s.r.o., Agentura Parole s.r.o. · nabídek: 1, 1, 1, 1 · cena 88 360 Kč",
+     "cas": "2026-12-31T08:00:13+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ],
+     "zdroj": "Věstník veřejných zakázek"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Vláda",
+   "popis": "Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.",
+   "polozky": [
+    {
+     "titulek": "4. ledna 2027: Schůze vlády",
+     "odkaz": "https://vlada.gov.cz/cz/media-centrum/ocekavane-udalosti/4--ledna-2027-schuze-vlady-230928/",
+     "urad": "Vláda ČR",
+     "detail": null,
+     "cas": "2026-12-31T08:30:25+01:00",
+     "priznak": "pozor"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – ústní interpelace",
+   "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sněmovna – písemné interpelace",
+   "popis": "Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "NKÚ",
+   "popis": "Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.",
+   "polozky": [
+    {
+     "titulek": "Věstník NKÚ, částka 5/2026",
+     "odkaz": "https://www.nku.cz/cz/publikace-a-dokumenty/vestnik/vestnik-nku--castka-5-2026-id16196/",
+     "urad": "Nejvyšší kontrolní úřad",
+     "detail": "ostatní · Obsahuje změny plánu kontrolní činnosti na rok 2026, pět kontrolních závěrů z kontrolních akcí (25/19, 25/23, 25/27, 25/30, 26/02) a informaci o ukončení kontrolní akce č. 25/25",
+     "cas": "2026-12-31",
+     "priznak": null
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – nově vyhlášené",
+   "popis": "Předpisy vyhlášené od posledního běhu.",
+   "polozky": [
+    {
+     "titulek": "Nařízení vlády č. 318/2026 Sb., kterým se mění nařízení vlády č. 240/2014 Sb., o výši sazeb mýtného, slevě na mýtném a výši odměny za poskytování evropské služby elektronického mýtného, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/318",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 319/2026 Sb., o údajích týkajících se zastávek, stanic, nástupišť, přístavů, přístavišť a letišť",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/319",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2026-12-31",
+     "cas": null,
+     "priznak": "nove"
+    },
+    {
+     "titulek": "Vyhláška č. 320/2026 Sb., o stanovení seznamu zvláště chráněných druhů rostlin a živočichů a jejich zařazení do příslušné kategorie ochrany a o změně vyhlášky č. 395/1992 Sb., kterou se provádějí některá ustanovení zákona České národní rady č. 114/1992 Sb., o ochraně přírody a krajiny, ve znění pozdějších předpisů",
+     "odkaz": "https://e-sbirka.gov.cz/sb/2026/320",
+     "urad": "Sbírka zákonů",
+     "detail": "účinnost od 2027-01-01",
+     "cas": null,
+     "priznak": "nove"
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Sbírka zákonů – dnes účinné",
+   "popis": "Předpisy, kterým dnes začíná platit nové znění.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Velké smlouvy",
+   "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Veřejné zakázky",
+   "popis": "Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.",
+   "polozky": [
+    {
+     "titulek": "Kabely a kabelové svazky zbraňové stanice",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/be644059-d0b3-4b42-a3b0-31a9c71bedbd",
+     "urad": "Ministerstvo obrany",
+     "detail": "E6 Oznámení o změně závazku ze smlouvy – veřejná zakázka v oblasti obrany nebo bezpečnosti · dodavatel: QUITTNER & SCHIMEK s.r.o.",
+     "cas": "2026-12-31T08:00:24+01:00",
+     "priznak": null,
+     "proverit": [
+      "změna závazku ze smlouvy – dodatek, ověřit, o kolik se mění cena a proč"
+     ]
+    },
+    {
+     "titulek": "Vybavení učeben laboratoří Vivária",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/450b7528-280c-4b1d-9421-69fdbdcc89bf",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: MERCI, s.r.o. · nabídek: 1 · cena 32,8 mil. Kč",
+     "cas": "2026-12-31T08:00:03+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla",
+      "dodavatel MERCI, s.r.o. (IČO 46966447) zároveň dostal dotace za 2,5 mil. Kč (za poslední 3 roky), nejvíc od: Ministerstvo průmyslu a obchodu (2,5 mil. Kč)"
+     ]
+    },
+    {
+     "titulek": "Zajištění a podpora průběžného vzdělávání cizími jazyky příslušníků bezpečnostních složek - Rámcová dohoda",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/86d16960-cfd4-4a3a-b821-85824d7c2983",
+     "urad": "Ministerstvo vnitra",
+     "detail": "4/4 2026: 29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: GLOSSA, s.r.o., HOPE Jazykový servis s.r.o., PRO EDUCATION International LANGUAGE EDUCATION &CONSULTING CENTRE s.r.o., Agentura Parole s.r.o. · nabídek: 1, 1, 1, 1 · cena 88 360 Kč",
+     "cas": "2026-12-31T08:00:13+01:00",
+     "priznak": null,
+     "proverit": [
+      "přišla jediná nabídka – soutěž fakticky neproběhla"
+     ]
+    },
+    {
+     "titulek": "Speciální, studentské a tandemové padáky",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/e355d130-e30d-4fc1-b3c4-3abecc5bb4d1",
+     "urad": "Ministerstvo obrany",
+     "detail": "18 Oznámení o zahájení zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti",
+     "cas": "2026-12-31T08:00:47+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Maska CBRN",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/f65aa9de-cc23-42a3-9d1d-fb50b6360a59",
+     "urad": "Ministerstvo obrany",
+     "detail": "18 Oznámení o zahájení zadávacího řízení – veřejná zakázka v oblasti obrany nebo bezpečnosti",
+     "cas": "2026-12-31T08:00:38+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Kurzy IT odborností na rok 2027 - 1. část",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/efb91781-04ac-470a-8626-1cebf07fe3a1",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: GOPAS, a.s. · nabídek: 2 · cena 8,7 mil. Kč",
+     "cas": "2026-12-31T08:00:37+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Kurzy IT odborností na rok 2027 - 4. část",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6ae73956-be85-4a8f-8399-857bcb79841c",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: OKsystem, a.s.  · nabídek: 2 · cena 1,2 mil. Kč",
+     "cas": "2026-12-31T08:00:29+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Kovový nábytek 2025-2028",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/c837f758-5f04-46fe-8cd4-bcc857274aed",
+     "urad": "Ministerstvo obrany",
+     "detail": "29 Oznámení o výsledku zadávacího řízení – obecná veřejná zakázka · dodavatel: ENPRAG, s.r.o. · nabídek: 2 · cena 98 316 Kč",
+     "cas": "2026-12-31T08:00:20+01:00",
+     "priznak": null
+    },
+    {
+     "titulek": "Rámcová dohoda na dodávky automobilových plošin pro HZS ČR",
+     "odkaz": "https://vvz.nipez.cz/vyhledat-formular/6aec6ffa-8785-4773-b513-c61edfa6a620",
+     "urad": "Ministerstvo vnitra",
+     "detail": "16 Oznámení o zahájení zadávacího řízení – obecná veřejná zakázka",
+     "cas": "2026-12-31T08:00:40+01:00",
+     "priznak": null
+    }
+   ],
+   "varovani": [],
+   "chyba": null
+  },
+  {
+   "nazev": "Úřední desky",
+   "popis": "Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.",
+   "polozky": [],
+   "varovani": [],
+   "chyba": "HTTPError: HTTP 504"
+  }
+ ]
+}

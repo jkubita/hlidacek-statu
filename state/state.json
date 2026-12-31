@@ -1,17 +1,17 @@
 {
  "posledni_uspech": {
-  "Vláda": "2026-12-30T12:12:17.538620+01:00",
-  "Sbírka zákonů – nově vyhlášené": "2026-12-30T12:12:17.538620+01:00",
-  "Sbírka zákonů – dnes účinné": "2026-12-30T12:12:17.538620+01:00",
-  "Veřejné zakázky": "2026-12-30T12:12:17.538620+01:00",
-  "Sněmovna – ústní interpelace": "2026-12-30T12:12:17.538620+01:00",
-  "Sněmovna – písemné interpelace": "2026-12-30T12:12:17.538620+01:00",
-  "NKÚ": "2026-12-30T12:12:17.538620+01:00",
-  "Velké smlouvy": "2026-12-30T12:12:17.538620+01:00"
+  "Vláda": "2026-12-31T12:29:51.701218+01:00",
+  "Sbírka zákonů – nově vyhlášené": "2026-12-31T12:29:51.701218+01:00",
+  "Sbírka zákonů – dnes účinné": "2026-12-31T12:29:51.701218+01:00",
+  "Veřejné zakázky": "2026-12-31T12:29:51.701218+01:00",
+  "Sněmovna – ústní interpelace": "2026-12-31T12:29:51.701218+01:00",
+  "Sněmovna – písemné interpelace": "2026-12-31T12:29:51.701218+01:00",
+  "NKÚ": "2026-12-31T12:29:51.701218+01:00",
+  "Velké smlouvy": "2026-12-31T12:29:51.701218+01:00"
  },
- "esbirka_posledni_2026": 317,
+ "esbirka_posledni_2026": 320,
  "desky_videno": {},
- "posledni_beh": "2026-12-30T12:12:17.538620+01:00",
+ "posledni_beh": "2026-12-31T12:29:51.701218+01:00",
  "ares_vznik": {
   "07333366": "2018-08-01",
   "26407345": "2006-03-27",
@@ -77,7 +77,16 @@
   "45274428": "1992-05-05",
   "25791079": "1999-08-24",
   "60193336": "1994-01-01",
-  "25941127": "2000-08-21"
+  "25941127": "2000-08-21",
+  "63911035": "1996-04-01",
+  "27373665": "2005-09-07",
+  "60111461": "1993-12-16",
+  "62743741": "1995-05-05",
+  "26172062": "2000-04-21",
+  "03545849": "2014-11-27",
+  "35730111": null,
+  "27285359": "2006-01-26",
+  "46966447": "1992-07-27"
  },
  "interpelace_hotovo": [
   "10/37/20261217"
@@ -142,6 +151,7 @@
   "https://www.nku.cz/cz/pro-media/jednani-kolegia/14--jednani-kolegia-nku-dne-5-10-2026-id15956/",
   "https://www.nku.cz/cz/pro-media/zahajovane-kontroly/kontroly-zahajovane-v-rijnu-2026-id15926/",
   "https://www.nku.cz/cz/pro-media/tiskove-zpravy/prezident-nku-ocenil-olhu-piscanskou-za-reformy-ukrajinske-kontrolni-instituce-a-posileni-jeji-nezavislosti-v-dobe-valky-id15961/",
-  "https://www.nku.cz/cz/pro-media/tiskove-zpravy/presun-lidi-se-zdravotnim-postizenim-z-ustavu-do-komunit-vazne--mpsv-za-13-let-nezajistilo-ucelenou-podporu-tem--kteri-o-sve-blizke-pecuji-doma-id16179/"
+  "https://www.nku.cz/cz/pro-media/tiskove-zpravy/presun-lidi-se-zdravotnim-postizenim-z-ustavu-do-komunit-vazne--mpsv-za-13-let-nezajistilo-ucelenou-podporu-tem--kteri-o-sve-blizke-pecuji-doma-id16179/",
+  "https://www.nku.cz/cz/publikace-a-dokumenty/vestnik/vestnik-nku--castka-5-2026-id16196/"
  ]
 }
