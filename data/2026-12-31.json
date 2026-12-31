@@ -1,6 +1,6 @@
 {
  "od": "2026-12-30T12:12:17.538620+01:00",
- "do": "2026-12-31T12:29:51.701218+01:00",
+ "do": "2026-12-31T18:56:24.416144+01:00",
  "sekce": [
   {
    "nazev": "K prověření",
@@ -68,7 +68,7 @@
    "popis": "Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.",
    "polozky": [],
    "varovani": [],
-   "chyba": null
+   "chyba": "ReadTimeout: HTTPSConnectionPool(host='www.psp.cz', port=443): Read timed out. (read timeout=60)"
   },
   {
    "nazev": "Sněmovna – písemné interpelace",
@@ -137,7 +137,7 @@
    "popis": "Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.",
    "polozky": [],
    "varovani": [],
-   "chyba": null
+   "chyba": "RuntimeError: v indexu registru smluv jsem nenašel dump pro hlídané období"
   },
   {
    "nazev": "Veřejné zakázky",
