@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang='cs'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Hlídáček státu – pátek 1. ledna 2027</title><style>
+body{overflow-wrap:anywhere;font-family:Georgia,'Times New Roman',serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#1a1a1a;background:#fbfaf7;line-height:1.45}
+h1{font-size:30px;margin:0}
+.sub{color:#666;font-family:Arial,sans-serif;font-size:14px;margin:4px 0 24px}
+details.sek{border-top:2px solid #1a1a1a}
+details.sek:last-of-type{border-bottom:2px solid #1a1a1a}
+summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:13px 2px;font-size:19px;font-weight:bold}
+summary::-webkit-details-marker{display:none}
+summary::before{content:'▸';font-size:14px;color:#8a6d1f;width:12px}
+details[open]>summary::before{content:'▾'}
+summary:hover .t{text-decoration:underline}
+summary .n{font-family:Arial,sans-serif;font-size:13px;color:#888;font-weight:normal;margin-left:auto}
+summary .c{font-family:Arial,sans-serif;font-size:12px;font-weight:normal;color:#fff;background:#c0392b;border-radius:10px;padding:1px 7px}
+summary .x{font-family:Arial,sans-serif;font-size:12px;font-weight:normal;color:#a33;background:#fbeaea;border-radius:10px;padding:1px 7px}
+details[open]>summary{border-bottom:1px solid #e4e1d8}
+details.sek>:last-child{margin-bottom:18px}
+.popis{font-family:Arial,sans-serif;font-size:13px;color:#777;margin:10px 0}
+.ovl{display:flex;gap:8px;margin:-12px 0 18px}
+.ovl button{font-family:Arial,sans-serif;font-size:12px;background:none;border:1px solid #bbb;border-radius:4px;padding:4px 10px;cursor:pointer;color:#555}
+.ovl button:hover{border-color:#1a1a1a;color:#1a1a1a}
+.it{padding:9px 0;border-bottom:1px solid #e4e1d8}
+.it a{color:#1a1a1a;text-decoration:none;font-weight:bold}
+.it a:hover{text-decoration:underline}
+.meta{font-family:Arial,sans-serif;font-size:13px;color:#555;margin-top:2px}
+.urad{font-family:Arial,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#8a6d1f}
+.p-pozor{border-left:4px solid #c0392b;padding-left:9px}
+.p-velka{border-left:4px solid #8a6d1f;padding-left:9px}
+.p-nove{border-left:4px solid #2c6e49;padding-left:9px}
+.chyba{font-family:Arial,sans-serif;font-size:13px;color:#a33;background:#fbeaea;padding:8px;border-radius:4px}
+.var{font-family:Arial,sans-serif;font-size:12px;color:#8a6d1f}
+.duvod{font-family:Arial,sans-serif;font-size:13px;color:#a3301f;margin-top:3px}
+.nic{font-family:Arial,sans-serif;font-size:13px;color:#999;font-style:italic}
+footer{margin-top:40px;font-family:Arial,sans-serif;font-size:12px;color:#888}
+footer a{color:#888}
+</style></head><body>
+<h1>Hlídáček státu</h1><div class='sub'>Co stát zveřejnil od 31. 12. 18:56 do 1. 1. 12:46 · pátek 1. ledna 2027 · 60 položek</div><div class='ovl'><button type='button' onclick='vse(true)'>Rozbalit vše</button><button type='button' onclick='vse(false)'>Sbalit vše</button></div>
+<details class='sek' id='k-provereni'><summary><span class='t'>K prověření</span><span class='n'>0</span></summary><div class='popis'>Automaticky označené smlouvy a zakázky. Označení neznamená pochybení – jen důvod podívat se blíž: zakázka bez soutěže nebo s jedinou nabídkou, dodavatel, který zároveň dostává dotace, pozdě zveřejněná smlouva, dodatek, čerstvě založený dodavatel.</div>
+<div class='nic'>Nic nového.</div>
+</details>
+<details class='sek' id='vlada'><summary><span class='t'>Vláda</span><span class='n'>0</span></summary><div class='popis'>Tiskové zprávy vlády od posledního běhu; výsledky a program jednání jsou nahoře.</div>
+<div class='nic'>Nic nového.</div>
+</details>
+<details class='sek' id='snemovna-ustni-interpelace'><summary><span class='t'>Sněmovna – ústní interpelace</span><span class='n'>0</span></summary><div class='popis'>Na co se poslanci ptali premiéra a ministrů při čtvrtečních ústních interpelacích (vylosované pořadí a stav projednání; přednesené odkazují do stenozáznamu). Červeně: člen vlády nepřítomen, odpoví písemně.</div>
+<div class='nic'>Nic nového.</div>
+</details>
+<details class='sek' id='snemovna-pisemne-interpelace'><summary><span class='t'>Sněmovna – písemné interpelace</span><span class='n'>0</span></summary><div class='popis'>Nové sněmovní tisky: písemné interpelace s odpověďmi členů vlády zařazené k projednání ve Sněmovně.</div>
+<div class='nic'>Nic nového.</div>
+</details>
+<details class='sek' id='nku'><summary><span class='t'>NKÚ</span><span class='n'>0</span></summary><div class='popis'>Nové výsledky kontrol Nejvyššího kontrolního úřadu (tiskové zprávy ke kontrolním závěrům), zahajované kontroly a jednání Kolegia. Červeně: zpráva mluví o závažných nedostatcích či porušení pravidel.</div>
+<div class='nic'>Nic nového.</div>
+</details>
+<details class='sek' id='sbirka-zakonu-nove-vyhlasene'><summary><span class='t'>Sbírka zákonů – nově vyhlášené</span><span class='n'>0</span></summary><div class='popis'>Předpisy vyhlášené od posledního běhu.</div>
+<div class='nic'>Nic nového.</div>
+</details>
+<details class='sek' id='sbirka-zakonu-dnes-ucinne'><summary><span class='t'>Sbírka zákonů – dnes účinné</span><span class='n'>60</span></summary><div class='popis'>Předpisy, kterým dnes začíná platit nové znění.</div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/114'>Zákon České národní rady č. 114/1992 Sb., o ochraně přírody a krajiny</a><div class='meta'>účinnost od 1992-06-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1985/133'>Zákon České národní rady č. 133/1985 Sb., o požární ochraně</a><div class='meta'>účinnost od 1986-07-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1969/2'>Zákon České národní rady č. 2/1969 Sb., o zřízení ministerstev a jiných ústředních orgánů státní správy České socialistické republiky</a><div class='meta'>účinnost od 1969-01-08 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1987/20'>Zákon České národní rady č. 20/1987 Sb., o státní památkové péči</a><div class='meta'>účinnost od 1988-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/246'>Zákon České národní rady č. 246/1992 Sb., na ochranu zvířat proti týrání</a><div class='meta'>účinnost od 1992-05-29 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/283'>Zákon České národní rady č. 283/1992 Sb., o Akademii věd České republiky</a><div class='meta'>účinnost od 1992-12-28 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/334'>Zákon České národní rady č. 334/1992 Sb., o ochraně zemědělského půdního fondu</a><div class='meta'>účinnost od 1992-07-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/338'>Zákon České národní rady č. 338/1992 Sb., o dani z nemovitých věcí</a><div class='meta'>účinnost od 1993-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/360'>Zákon České národní rady č. 360/1992 Sb., o výkonu povolání autorizovaných architektů a o výkonu povolání autorizovaných inženýrů a techniků činných ve výstavbě (autorizační zákon)</a><div class='meta'>účinnost od 1992-07-07 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1991/582'>Zákon České národní rady č. 582/1991 Sb., o organizaci a provádění sociálního zabezpečení</a><div class='meta'>účinnost od 1992-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/586'>Zákon České národní rady č. 586/1992 Sb., o daních z příjmů</a><div class='meta'>účinnost od 1993-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/589'>Zákon České národní rady č. 589/1992 Sb., o pojistném na sociální zabezpečení a příspěvku na státní politiku zaměstnanosti</a><div class='meta'>účinnost od 1993-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1988/61'>Zákon České národní rady č. 61/1988 Sb., o hornické činnosti, výbušninách a o státní báňské správě</a><div class='meta'>účinnost od 1988-07-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1988/62'>Zákon České národní rady č. 62/1988 Sb., o geologických pracích</a><div class='meta'>účinnost od 1988-07-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2001/100'>Zákon č. 100/2001 Sb., o posuzování vlivů na životní prostředí a o změně některých souvisejících zákonů (zákon o posuzování vlivů na životní prostředí)</a><div class='meta'>účinnost od 2002-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1998/111'>Zákon č. 111/1998 Sb., o vysokých školách a o změně a doplnění dalších zákonů (zákon o vysokých školách)</a><div class='meta'>účinnost od 1998-07-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1995/117'>Zákon č. 117/1995 Sb., o státní sociální podpoře</a><div class='meta'>účinnost od 1995-10-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2000/128'>Zákon č. 128/2000 Sb., o obcích (obecní zřízení)</a><div class='meta'>účinnost od 2000-11-12 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1961/141'>Zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád)</a><div class='meta'>účinnost od 1962-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1995/155'>Zákon č. 155/1995 Sb., o důchodovém pojištění</a><div class='meta'>účinnost od 1996-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2018/170'>Zákon č. 170/2018 Sb., o distribuci pojištění a zajištění</a><div class='meta'>účinnost od 2018-12-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1994/200'>Zákon č. 200/1994 Sb., o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením</a><div class='meta'>účinnost od 1995-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2000/211'>Zákon č. 211/2000 Sb., o Státním fondu podpory investic</a><div class='meta'>účinnost od 2000-07-21 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2004/235'>Zákon č. 235/2004 Sb., o dani z přidané hodnoty</a><div class='meta'>účinnost od 2004-05-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2000/239'>Zákon č. 239/2000 Sb., o integrovaném záchranném systému a o změně některých zákonů</a><div class='meta'>účinnost od 2001-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2025/250'>Zákon č. 250/2025 Sb., kterým se mění zákon č. 289/1995 Sb., o lesích a o změně a doplnění některých zákonů (lesní zákon), ve znění pozdějších předpisů, zákon č. 114/1992 Sb., o ochraně přírody a krajiny, ve znění pozdějších předpisů, a zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů</a><div class='meta'>účinnost od 2026-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2001/254'>Zákon č. 254/2001 Sb., o vodách a o změně některých zákonů (vodní zákon)</a><div class='meta'>účinnost od 2002-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2000/256'>Zákon č. 256/2000 Sb., o Státním zemědělském intervenčním fondu a o změně některých dalších zákonů (zákon o Státním zemědělském intervenčním fondu)</a><div class='meta'>účinnost od 2000-08-11 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2016/257'>Zákon č. 257/2016 Sb., o spotřebitelském úvěru</a><div class='meta'>účinnost od 2016-12-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2006/262'>Zákon č. 262/2006 Sb., zákoník práce</a><div class='meta'>účinnost od 2007-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1994/266'>Zákon č. 266/1994 Sb., o dráhách</a><div class='meta'>účinnost od 1995-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2001/274'>Zákon č. 274/2001 Sb., o vodovodech a kanalizacích pro veřejnou potřebu a o změně některých zákonů (zákon o vodovodech a kanalizacích)</a><div class='meta'>účinnost od 2002-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2021/283'>Zákon č. 283/2021 Sb., stavební zákon</a><div class='meta'>účinnost od 2024-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1995/289'>Zákon č. 289/1995 Sb., o lesích a o změně a doplnění některých zákonů (lesní zákon)</a><div class='meta'>účinnost od 1996-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1999/359'>Zákon č. 359/1999 Sb., o sociálně-právní ochraně dětí</a><div class='meta'>účinnost od 2000-04-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2000/361'>Zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu) (zákon o silničním provozu)</a><div class='meta'>účinnost od 2001-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2021/37'>Zákon č. 37/2021 Sb., o evidenci skutečných majitelů</a><div class='meta'>účinnost od 2021-06-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2000/406'>Zákon č. 406/2000 Sb., o hospodaření energií</a><div class='meta'>účinnost od 2001-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1988/44'>Zákon č. 44/1988 Sb., o ochraně a využití nerostného bohatství (horní zákon)</a><div class='meta'>účinnost od 1988-07-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1991/455'>Zákon č. 455/1991 Sb., o živnostenském podnikání (živnostenský zákon)</a><div class='meta'>účinnost od 1992-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2000/458'>Zákon č. 458/2000 Sb., o podmínkách podnikání a o výkonu státní správy v energetických odvětvích a o změně některých zákonů (energetický zákon)</a><div class='meta'>účinnost od 2001-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1997/49'>Zákon č. 49/1997 Sb., o civilním letectví</a><div class='meta'>účinnost od 1997-04-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/634'>Zákon č. 634/1992 Sb., o ochraně spotřebitele</a><div class='meta'>účinnost od 1992-12-31 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2019/220'>Nařízení vlády č. 220/2019 Sb., o maximálním počtu žádostí o vízum k pobytu nad 90 dnů za účelem podnikání, žádostí o povolení k dlouhodobému pobytu za účelem investování a žádostí o zaměstnaneckou kartu, které lze podat na zastupitelském úřadu</a><div class='meta'>účinnost od 2019-09-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2026/290'>Nařízení vlády č. 290/2026 Sb., kterým se mění nařízení vlády č. 220/2019 Sb., o maximálním počtu žádostí o vízum k pobytu nad 90 dnů za účelem podnikání, žádostí o povolení k dlouhodobému pobytu za účelem investování a žádostí o zaměstnaneckou kartu, které lze podat na zastupitelském úřadu, ve znění pozdějších předpisů</a><div class='meta'>účinnost od 2027-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2026/316'>Nařízení vlády č. 316/2026 Sb., kterým se mění nařízení vlády č. 59/2015 Sb., o služebních tarifech a o zvláštním příplatku pro vojáky z povolání, ve znění pozdějších předpisů</a><div class='meta'>účinnost od 2027-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2015/59'>Nařízení vlády č. 59/2015 Sb., o služebních tarifech a o zvláštním příplatku pro vojáky z povolání</a><div class='meta'>účinnost od 2015-07-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1995/177'>Vyhláška Ministerstva dopravy č. 177/1995 Sb., kterou se vydává stavební a technický řád drah</a><div class='meta'>účinnost od 1995-12-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/1992/395'>Vyhláška Ministerstva životního prostředí České republiky č. 395/1992 Sb., kterou se provádějí některá ustanovení zákona České národní rady č. 114/1992 Sb., o ochraně přírody a krajiny</a><div class='meta'>účinnost od 1992-08-13 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2019/226'>Vyhláška č. 226/2019 Sb., o zdravotní způsobilosti ke službě v bezpečnostních sborech</a><div class='meta'>účinnost od 2019-10-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2026/264'>Vyhláška č. 264/2026 Sb., kterou se mění vyhláška č. 36/2006 Sb., o ověřování shody opisu nebo kopie s listinou a o ověřování pravosti podpisu, ve znění pozdějších předpisů</a><div class='meta'>účinnost od 2027-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2026/265'>Vyhláška č. 265/2026 Sb., kterou se mění vyhláška č. 48/2023 Sb., kterou se vymezují činnosti vykonávané členy posádky plavidla a stanoví podrobnosti týkající se ověřování odborné způsobilosti osob k vedení plavidel, jejich obsluze a k výkonu dalších činností ve vnitrozemské plavbě, ve znění vyhlášky č. 393/2024 Sb.</a><div class='meta'>účinnost od 2027-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2026/267'>Vyhláška č. 267/2026 Sb., kterou se mění vyhláška č. 362/2016 Sb., o podmínkách poskytnutí dotace ze státního rozpočtu v některých existujících expozičních situacích</a><div class='meta'>účinnost od 2027-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2026/285'>Vyhláška č. 285/2026 Sb., kterou se mění vyhláška č. 226/2019 Sb., o zdravotní způsobilosti ke službě v bezpečnostních sborech, ve znění pozdějších předpisů</a><div class='meta'>účinnost od 2027-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2026/293'>Vyhláška č. 293/2026 Sb., kterou se mění vyhláška č. 343/2014 Sb., o registraci vozidel, ve znění pozdějších předpisů</a><div class='meta'>účinnost od 2027-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2026/320'>Vyhláška č. 320/2026 Sb., o stanovení seznamu zvláště chráněných druhů rostlin a živočichů a jejich zařazení do příslušné kategorie ochrany a o změně vyhlášky č. 395/1992 Sb., kterou se provádějí některá ustanovení zákona České národní rady č. 114/1992 Sb., o ochraně přírody a krajiny, ve znění pozdějších předpisů</a><div class='meta'>účinnost od 2027-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2014/343'>Vyhláška č. 343/2014 Sb., o registraci vozidel</a><div class='meta'>účinnost od 2015-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2006/36'>Vyhláška č. 36/2006 Sb., o ověřování shody opisu nebo kopie s listinou a o ověřování pravosti podpisu</a><div class='meta'>účinnost od 2006-03-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2016/362'>Vyhláška č. 362/2016 Sb., o podmínkách poskytnutí dotace ze státního rozpočtu v některých existujících expozičních situacích</a><div class='meta'>účinnost od 2017-01-01 · dnes nabývá účinnosti nové znění</div></div>
+<div class='it'><div class='urad'>Sbírka zákonů</div><a href='https://e-sbirka.gov.cz/sb/2023/48'>Vyhláška č. 48/2023 Sb., kterou se vymezují činnosti vykonávané členy posádky plavidla a stanoví podrobnosti týkající se ověřování odborné způsobilosti osob k vedení plavidel, jejich obsluze a k výkonu dalších činností ve vnitrozemské plavbě</a><div class='meta'>účinnost od 2023-03-01 · dnes nabývá účinnosti nové znění</div></div>
+</details>
+<details class='sek' id='velke-smlouvy'><summary><span class='t'>Velké smlouvy</span><span class='n'>0</span></summary><div class='popis'>Smlouvy hlídaných úřadů od 10 mil. Kč zveřejněné v registru smluv.</div>
+<div class='nic'>Nic nového.</div>
+</details>
+<details class='sek' id='verejne-zakazky'><summary><span class='t'>Veřejné zakázky</span><span class='n'>0</span></summary><div class='popis'>Formuláře ve Věstníku veřejných zakázek, kde je zadavatelem hlídaný úřad.</div>
+<div class='nic'>Nic nového.</div>
+</details>
+<details class='sek' id='uredni-desky'><summary><span class='t'>Úřední desky</span><span class='n'>0</span><span class='x'>chyba zdroje</span></summary><div class='popis'>Nově vyvěšené dokumenty na úředních deskách hlídaných úřadů.</div>
+<div class='chyba'>Zdroj se nepodařilo načíst: server zdroje vrátil chybu nebo není dostupný. Další běh to zkusí znovu a zmeškané doplní.</div>
+</details>
+<footer>Automatický přehled z otevřených dat státu: Věstník veřejných zakázek, registr smluv, e-Sbírka, úřední desky (NKOD), RSS vlády, psp.cz (interpelace), RSS NKÚ. Před použitím ověřte u zdroje. <a href='./'>Archiv</a> · Jan Kubita s pomocí Claude AI</footer><script>
+function vse(o){document.querySelectorAll('details.sek').forEach(d=>d.open=o)}
+function zKotvy(){var d=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));
+ if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
+window.addEventListener('hashchange',zKotvy);zKotvy();
+document.querySelectorAll('details.sek').forEach(function(d){d.addEventListener('toggle',function(){
+ if(d.open&&history.replaceState)history.replaceState(null,'','#'+d.id)})});
+</script></body></html>
