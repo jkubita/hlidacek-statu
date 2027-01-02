@@ -1,6 +1,6 @@
 {
  "popis": "Hlídáček státu – položky z otevřených dat ústředních úřadů za posledních 7 dní. 'den' = den přehledu, 'cas' = čas zveřejnění u zdroje (je-li znám), 'priznak': pozor = zakázka bez uveřejnění / jednání vlády, velka = smlouva nad 100 mil. Kč, nove = nově vyhlášený předpis. Sekce 'K prověření' = položky, které splnily automatická pravidla; 'proverit' = důvody, 'zdroj' = původní rubrika. Označení neznamená pochybení.",
- "vygenerovano": "2027-01-01T12:49+01:00",
+ "vygenerovano": "2027-01-02T11:47+01:00",
  "pocet": 102,
  "polozky": [
   {
